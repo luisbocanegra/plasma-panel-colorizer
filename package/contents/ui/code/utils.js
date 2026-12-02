@@ -958,6 +958,7 @@ function applyFgColor(
     wRecolorCfg,
     fgColorModified,
     fontCfg,
+    fgActive,
 ) {
     let count = 0;
     let maxDepth = depth;
@@ -965,20 +966,11 @@ function applyFgColor(
     const forceEffect = wRecolorCfg?.method?.multiEffect ?? false;
     const targetTypes = [Text, ToolButton, Label, Canvas, Kirigami.Icon];
 
-    if (isForegroundThemeBoundary(target)) {
-        return {
-            count: count,
-            depth: maxDepth,
-        };
-    }
-    applyForegroundTheme(target, newColor, fgColorCfg);
-
     for (var i = 0; i < target.visibleChildren.length; i++) {
         var child = target.visibleChildren[i];
-        if (isForegroundThemeBoundary(child)) {
+        if (child.luisbocanegraPanelColorizerBgManaged) {
             continue;
         }
-        applyForegroundTheme(child, newColor, fgColorCfg);
         if (
             targetTypes.some(function (type) {
                 return child instanceof type;
@@ -990,6 +982,13 @@ function applyFgColor(
             // requires restarting plasma but is better than nothing
             if (fgColorModified && "color" in child) {
                 child.color = newColor;
+            }
+            if (fgColorModified && child.Kirigami?.Theme) {
+                child.Kirigami.Theme.textColor = fgActive ? newColor : undefined;
+                if (fgActive) {
+                    child.Kirigami.Theme.colorSet =
+                        main.Kirigami.Theme[fgColorCfg.systemColorSet];
+                }
             }
             if ("isMask" in child && forceMask) {
                 child.isMask = true;
@@ -1047,6 +1046,7 @@ function applyFgColor(
                 wRecolorCfg,
                 fgColorModified,
                 fontCfg,
+                fgActive,
             );
             count += result.count;
             if (result.depth > maxDepth) {
@@ -1058,19 +1058,6 @@ function applyFgColor(
         count: count,
         depth: maxDepth,
     };
-}
-
-function isForegroundThemeBoundary(item) {
-    return item.Kirigami?.Theme && item.Kirigami.Theme.inherit === false;
-}
-
-function applyForegroundTheme(item, newColor, fgColorCfg) {
-    if (!item.Kirigami?.Theme) {
-        return;
-    }
-
-    item.Kirigami.Theme.textColor = newColor;
-    item.Kirigami.Theme.colorSet = main.Kirigami.Theme[fgColorCfg.systemColorSet];
 }
 
 /**

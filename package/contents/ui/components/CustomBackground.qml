@@ -218,6 +218,64 @@ Rectangle {
         }
         return defaultColorHolder.Kirigami.Theme.textColor.toString();
     }
+    readonly property string effectiveFgColorSet: {
+        if (inTray && (!fgEnabled || !cfgEnabled) && main.trayWidgetBgItem?.cfgEnabled && main.trayWidgetBgItem?.fgColorCfg?.enabled) {
+            return main.trayWidgetBgItem.fgColorCfg.systemColorSet;
+        }
+        return fgColorCfg.systemColorSet;
+    }
+    readonly property bool targetFgThemeActive: {
+        if (!rect.target || rect.isPanel) {
+            return false;
+        }
+        if (rect.isTray && rect.main.trayWidgetSettings.normal.foregroundColor.enabled) {
+            return false;
+        }
+        if (rect.wRecolorCfg?.keepOriginal ?? false) {
+            return false;
+        }
+        if (rect.inTray) {
+            return (rect.fgEnabled && rect.cfgEnabled) || (rect.main.trayWidgetBgItem?.cfgEnabled && rect.main.trayWidgetBgItem?.fgColorCfg?.enabled) || false;
+        }
+        return rect.isWidget && rect.fgEnabled && rect.cfgEnabled;
+    }
+
+    readonly property var targetKirigamiTheme: {
+        if (!rect.targetFgThemeActive && !rect.fgColorModified) {
+            return null;
+        }
+        const targetItem = rect.target as Item;
+        return targetItem ? targetItem.Kirigami.Theme : null;
+    }
+
+    Binding {
+        target: rect.targetKirigamiTheme
+        property: "inherit"
+        value: false
+        when: rect.targetFgThemeActive
+        restoreMode: Binding.RestoreBindingOrValue
+    }
+    Binding {
+        target: rect.targetKirigamiTheme
+        property: "colorSet"
+        value: Kirigami.Theme[rect.effectiveFgColorSet]
+        when: rect.targetFgThemeActive
+        restoreMode: Binding.RestoreBindingOrValue
+    }
+    Binding {
+        target: rect.targetKirigamiTheme
+        property: "textColor"
+        value: rect.fgColor
+        when: rect.targetFgThemeActive
+        restoreMode: Binding.RestoreNone
+    }
+    onTargetFgThemeActiveChanged: {
+        if (rect.targetFgThemeActive) {
+            rect.fgColorModified = true;
+        } else if (rect.targetKirigamiTheme) {
+            rect.targetKirigamiTheme.textColor = undefined;
+        }
+    }
 
     property bool throttleMaskUpdate: false
     // `visible: false` breaks in Plasma 6.3.4, so we use `opacity: 0` instead
@@ -268,6 +326,7 @@ Rectangle {
         }
     }
 
+    Kirigami.Theme.inherit: false
     Kirigami.Theme.colorSet: Kirigami.Theme[bgColorCfg.systemColorSet]
     color: {
         if (bgEnabled && rect.bgColorCfg.sourceType < 5) {
@@ -361,7 +420,7 @@ Rectangle {
                 return;
             if (rect.wRecolorCfg?.keepOriginal)
                 return;
-            const result = Utils.applyFgColor(rect.target, rect.fgColor, rect.fgColorCfg, 0, rect.wRecolorCfg, rect.fgColorModified, rect.fontCfg, defaultColorHolder);
+            const result = Utils.applyFgColor(rect.target, rect.fgColor, rect.fgColorCfg, 0, rect.wRecolorCfg, rect.fgColorModified, rect.fontCfg, rect.targetFgThemeActive);
             if (result) {
                 rect.itemCount = result.count;
                 rect.maxDepth = result.depth;
@@ -392,6 +451,9 @@ Rectangle {
     }
 
     Component.onDestruction: {
+        if (rect.targetFgThemeActive && rect.targetKirigamiTheme) {
+            rect.targetKirigamiTheme.textColor = undefined;
+        }
         if (main.panelColorizer) {
             main.panelColorizer.removeMaskRegion(maskIndex);
         }
