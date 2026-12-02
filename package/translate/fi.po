@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: colorizer\n"
 "Report-Msgid-Bugs-To: https://github.com/luisbocanegra/plasma-panel-"
 "colorizer\n"
-"POT-Creation-Date: 2026-06-23 01:32+0000\n"
+"POT-Creation-Date: 2026-11-25 05:37+0000\n"
 "PO-Revision-Date: 2025-12-25 13:03+0200\n"
 "Last-Translator: \n"
 "Language-Team: Finnish\n"
@@ -101,6 +101,10 @@ msgid "Panel not found, this widget must be placed on a panel to work"
 msgstr ""
 "Paneelia ei löytynyt; tämän pienoisohjelman on oltava paneelissa toimiakseen"
 
+#: ../contents/ui/components/FontFamilyChooser.qml
+msgid "Search fonts"
+msgstr ""
+
 #: ../contents/ui/components/FormBorder.qml
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Border"
@@ -130,8 +134,7 @@ msgstr "Leveys:"
 #: ../contents/ui/components/FormBorder.qml
 msgid ""
 "Use an integer when using <strong>Widget Islands</strong> to avoid rendering "
-"issues! <a href=\"https://github.com/luisbocanegra/plasma-panel-colorizer/"
-"issues/64\">See #64</a>"
+"issues! See <a href=\"%1\">#64</a>."
 msgstr ""
 
 #: ../contents/ui/components/FormBorder.qml
@@ -229,7 +232,7 @@ msgstr ""
 "Korkearesoluutioiset kuvat voivat hidastaa työpöytää, kun paneelin tai "
 "pienoisohjelman koko muuttuu!"
 
-#: ../contents/ui/components/FormColors.qml ../contents/ui/configAppearance.qml
+#: ../contents/ui/components/FormColors.qml
 msgid "Element:"
 msgstr "Elementti:"
 
@@ -467,6 +470,28 @@ msgid "When there are no widgets visible"
 msgstr ""
 
 #: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Distance from screen edge:"
+msgstr ""
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid ""
+"Plasma 6.4 and newer only supports adjacent panels in the same screen edge, "
+"if two or more panels share the same space they will overlap.<br>By "
+"increasing this distance you can avoid that, simulating a stacked layout. "
+"Works best with panels that can hide."
+msgstr ""
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Requires a Wayland session."
+msgstr ""
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid ""
+"C++ plugin not found. Install the plugin and restart plasmashell to use this "
+"feature. See <a href=\"%1\">install instructions</a>."
+msgstr ""
+
+#: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Customization"
 msgstr "Mukautus"
 
@@ -497,10 +522,8 @@ msgstr "Varattu"
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid ""
 "Change element appearance based on their state, configuration is stacked on "
-"top of the current appearance"
+"top of the Normal appearance"
 msgstr ""
-"Muuta elementin ulkoasua sen tilan perusteella. Asetukset lisätään nykyisen "
-"ulkoasun päälle."
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Blur custom background (Beta)"
@@ -547,8 +570,14 @@ msgstr "Välistys:"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid ""
-"<strong>Odd spacing</strong> values will be automatically converted to "
-"<strong>evens</strong> if <strong>Widget Islands</strong> feature is used."
+"<strong>Odd spacing</strong> value will be automatically converted to "
+"<strong>even</strong> when <strong>Widget Islands</strong> feature is used."
+msgstr ""
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid ""
+"Spacing of 0 on Plasma 6.8.2 and older may cause plasmashell to freeze when "
+"dragging things on it outside of edit mode, see <a href=\"%1\">#593</a>."
 msgstr ""
 
 #: ../contents/ui/components/FormWidgetSettings.qml
@@ -724,8 +753,8 @@ msgid ""
 "Export these settings to the default configuration folder and import them in "
 "other instances of Panel Colorizer"
 msgstr ""
-"Vie nämä asetukset oletusasetuskansioon ja tuo ne muihin Panel Colorizer -"
-"instansseihin"
+"Vie nämä asetukset oletusasetuskansioon ja tuo ne muihin Panel Colorizer "
+"-instansseihin"
 
 #: ../contents/ui/components/SettingImportExport.qml
 msgid "Export current settings?"
@@ -749,11 +778,8 @@ msgstr ""
 
 #: ../contents/ui/components/SupportMe.qml
 msgid ""
-"If you enjoy using the plugin please consider sponsoring or donating so I "
-"can dedicate more time to maintain and improve this and <a href=\"https://"
-"github.com/luisbocanegra?"
-"tab=repositories&q=&type=source&language=&sort=stargazers\">my other "
-"projects</a>."
+"Consider sponsoring or donating to support the continued maintenance of this "
+"and <a href=\"%1\">my other projects</a>."
 msgstr ""
 
 #: ../contents/ui/components/SupportMe.qml
@@ -784,6 +810,10 @@ msgid "Blacklist"
 msgstr ""
 
 #: ../contents/ui/components/WidgetCardConfig.qml
+msgid "Clear"
+msgstr ""
+
+#: ../contents/ui/components/WidgetCardConfig.qml
 msgid "Add"
 msgstr "Lisää"
 
@@ -801,6 +831,10 @@ msgid "Delete"
 msgstr "Poista"
 
 #: ../contents/ui/components/WidgetCardTextIconFixes.qml
+msgid "Keep original"
+msgstr ""
+
+#: ../contents/ui/components/WidgetCardTextIconFixes.qml
 msgid "Mask"
 msgstr "Maski"
 
@@ -816,15 +850,8 @@ msgstr "Päivitä"
 msgid ""
 "Not getting the expected result? Make sure you're editing the correct "
 "element.<br>Custom blur not working? Try reinstalling/rebuilding the C++ "
-"plugin using the latest source, <a href=\"https://github.com/luisbocanegra/"
-"plasma-panel-colorizer#build-from-source-with-c-plugin\">see instructions</"
-"a>."
+"plugin using the latest source, <a href=\"%1\">see instructions</a>."
 msgstr ""
-"Etkö saa odotettua tulosta? Varmista, että muokkaat oikeaa elementtiä."
-"<br>Eikö mukautettu sumennus toimi? Kokeile asentaa C++-liitännäinen "
-"uudelleen uusimmasta lähdekoodista, <a href=\"https://github.com/"
-"luisbocanegra/plasma-panel-colorizer#build-from-source-with-c-plugin\">katso "
-"ohjeet</a>."
 
 #: ../contents/ui/configAppearance.qml
 msgid "Restore default (removes all customizations)"
@@ -841,26 +868,22 @@ msgid "Widgets"
 msgstr "Pienoisohjelmat"
 
 #: ../contents/ui/configAppearance.qml
-msgid "Tray widgets"
-msgstr "Ilmoitusalueen pienoisohjelmat"
-
-#: ../contents/ui/configAppearance.qml
-msgid "Part of the panel on which the options below will be applied."
-msgstr "Paneelin osa, johon alla olevia asetuksia sovelletaan."
-
-#: ../contents/ui/configBlacklistWidgets.qml
-msgid ""
-"Blacklist widgets to keep their default appearance. A logout may be required "
-"for some widgets to fully restore their default appearance."
+msgid "Tray Widgets"
 msgstr ""
 
 #: ../contents/ui/configBlacklistWidgets.qml
-msgid "Blacklist spacers"
+msgid ""
+"Blacklist widgets to exclude them from customization. A logout may be "
+"required for some widgets to fully restore their original appearance."
 msgstr ""
 
 #: ../contents/ui/configBlacklistWidgets.qml
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "Remove all"
+msgstr ""
+
+#: ../contents/ui/configBlacklistWidgets.qml
+msgid "Blacklist spacers"
 msgstr ""
 
 #: ../contents/ui/configGeneral.qml
@@ -1221,6 +1244,10 @@ msgid "Refresh presets"
 msgstr "Päivitä esiasetukset"
 
 #: ../contents/ui/configPresets.qml
+msgid "Search presets"
+msgstr ""
+
+#: ../contents/ui/configPresets.qml
 msgid "Built-in"
 msgstr "Sisäänrakennettu"
 
@@ -1242,24 +1269,17 @@ msgstr "Päivitä esikatselu"
 
 #: ../contents/ui/configStockPanelSettings.qml
 msgid ""
-"Changing panel position is currently unstable and may cause Plasma to crash "
-"when moving panels between non-parallel edges (e.g from top to left)."
+"Changing panel position may cause Plasma to crash when moving panels between "
+"perpendicular edges (e.g from top to left)."
 msgstr ""
-"Paneelin sijainnin muuttaminen on tällä hetkellä epävakaata ja voi kaataa "
-"Plasman, kun paneelia siirretään kohtisuorien reunojen välillä (esim. "
-"ylhäältä vasemmalle)."
 
 #: ../contents/ui/configStockPanelSettings.qml
 msgid ""
-"Opacity and Screen options require <b>Plasma 6.3</b> or newer.<br>Opacity "
-"depends on the current Plasma Theme, for finer control or full transparency "
-"use <b>Panel Opacity</b> and <b>Native panel background</b> options in "
-"<b>Appearance</b> tab instead."
+"Screen option requires <b>Plasma 6.3</b> or newer.<br>Opacity option "
+"requires Plasma <b>6.6</b> or newer and depends on the current Plasma Theme. "
+"For finer control or full transparency use <b>Panel Opacity</b> and "
+"<b>Native panel background</b> options in <b>Appearance</b> tab instead."
 msgstr ""
-"Peittävyys- ja Näyttö-asetukset vaativat <b>Plasma 6.3</b> -version tai "
-"uudemman.<br>Peittävyys riippuu nykyisestä Plasma-teemasta. Tarkempaa säätöä "
-"tai täyttä läpinäkyvyyttä varten käytä <b>Paneelin peittävyys</b> ja "
-"<b>Alkuperäinen paneelin tausta</b> -asetuksia <b>Ulkoasu</b>-välilehdellä."
 
 #: ../contents/ui/configStockPanelSettings.qml
 msgid "Screen"
@@ -1378,39 +1398,11 @@ msgid "Show/Hide"
 msgstr "Näytä/Piilota"
 
 #: ../contents/ui/configStockPanelSettings.qml
-msgid "Show:"
-msgstr "Näytä:"
-
-#: ../contents/ui/configStockPanelSettings.qml
-msgid ""
-"WARNING: Use Show/Hide with caution, if you hide the panel and have not "
-"configured preset auto-loading or know how to switch presets using D-Bus (or "
-"have disabled it), you will have no way to make it visible again without "
-"manually removing the configuration or Panel Colorizer, use the command "
-"below in terminal/tty then log out or reboot, it will remove the "
-"configuration from all Panel Colorizer instances so make sure to save the "
-"others first"
+msgid "Hide:"
 msgstr ""
 
 #: ../contents/ui/configStockPanelSettings.qml
-msgid ""
-"If you have D-Bus enabled is it recommended that you use that with shortcuts "
-"instead. Consult the README to learn more or see the General tab for some "
-"examples."
-msgstr ""
-"Jos D-Bus on käytössä, on suositeltavaa käyttää sitä pikanäppäinten kanssa. "
-"Lue README-tiedosto tai katso esimerkkejä Yleiset-välilehdeltä."
-
-#: ../contents/ui/configTextIconFix.qml
-msgid ""
-"Fix text and icon colors/font for widgets where the normal method doesn't "
-"work or is reset by the widget.<br> - <strong>Mask</strong>: Force color on "
-"SVG icons, useful for symbolic icons.<br> - <strong>Color Effect</strong>: "
-"Force color on text and icons using post-processing effect, useful for non-"
-"symbolic icons.<br> - <strong>Refresh</strong>: Re-apply color/font at a "
-"fixed interval, useful for widgets that recreate or recolor content "
-"themselves.<br>To restore the <strong>Mask<strong> and <strong>Color Effect</"
-"strong> disable and restart Plasma or logout."
+msgid "Hidden panels are visible in Edit Mode."
 msgstr ""
 
 #: ../contents/ui/configTextIconFix.qml
@@ -1418,12 +1410,29 @@ msgid "Restore default (removes all icon and text fixes)"
 msgstr "Palauta oletukset (poistaa kaikki ikoni- ja tekstikorjaukset)"
 
 #: ../contents/ui/configTextIconFix.qml
-msgid "Force Text/Icon color"
-msgstr "Pakota tekstin/ikonin väri"
-
-#: ../contents/ui/configTextIconFix.qml
 msgid "Refresh interval:"
 msgstr "Päivitysväli:"
+
+#: ../contents/ui/configTextIconFix.qml
+msgid ""
+"Fix text and icon colors/font for widgets where the normal method doesn't "
+"work or is reset by the widget.<br> <strong>Mask</strong>: Force color on "
+"SVG icons, useful for symbolic icons.<br><strong>Color Effect</strong>: "
+"Force color on text and icons using post-processing effect, useful for non-"
+"symbolic icons.<br><strong>Refresh</strong>: Re-apply color/font at a fixed "
+"interval, useful for widgets that recreate or recolor content themselves."
+"<br><strong>Keep original</strong>: Do not change the text/icon color, "
+"useful for widgets that manage their own colors."
+msgstr ""
+
+#: ../contents/ui/configTextIconFix.qml
+msgid ""
+"Apply the changes and restart plasmashell for changes to take full effect."
+msgstr ""
+
+#: ../contents/ui/configTextIconFix.qml
+msgid "Restart plasmashell"
+msgstr ""
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "Add new"
@@ -1436,24 +1445,22 @@ msgstr ""
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid ""
 "Replace System Tray icons with icons from the current icon theme or a local "
-"file. The built-in rules icons are part of <a href=\"https://github.com/"
-"PapirusDevelopmentTeam/papirus-icon-theme\">Papirus icon theme</a>."
+"file. The built-in rules icons are part of <a href=\"%1\">Papirus icon "
+"theme</a>."
 msgstr ""
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid ""
 "C++ plugin not found, this feature will not work. Install the plugin and "
-"reboot or restart plasmashell to be able to use it <a href=\"https://github."
-"com/luisbocanegra/plasma-panel-colorizer?tab=readme-ov-"
-"file#manually\">Install instructions</a>."
+"reboot or restart plasmashell to be able to use it <a href=\"%1\">Install "
+"instructions</a>."
 msgstr ""
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid ""
 "The installed version of the C++ plugin doesn't support this feature, update "
 "the plugin and reboot or restart plasmashell to be able to use it <a "
-"href=\"https://github.com/luisbocanegra/plasma-panel-colorizer?tab=readme-ov-"
-"file#manually\">Install instructions</a>."
+"href=\"%1\">Install instructions</a>."
 msgstr ""
 
 #: ../contents/ui/configTrayIconsReplacer.qml
@@ -1474,6 +1481,43 @@ msgstr ""
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "How to use"
+msgstr ""
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid ""
+"1. Enable <b>Log icon changes</b> above<br>2. Run <b>journalctl -f</b> from "
+"terminal<br>3. Hover the System tray entry or trigger an icon change<br>4. "
+"Copy one of the properties: icon SHA1, icon name, name or title<br>5. Add a "
+"new rule with the matching property you choose and specify the replacement "
+"icon name or file"
+msgstr ""
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid ""
+"<b>Note</b>: There are some rules without icon as there was no matching one "
+"in Papirus, you can override those with your own icons by copying the rule "
+"to <b>User Replacements</b>"
+msgstr ""
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid ""
+"<b>Note</b>: Some applications like Signal are missing accumulated "
+"notification icons, contribution of missing icons via GitHub pull request or "
+"issue is very welcome, please do so by providing the the description + icon "
+"SHA1/icon name/title/name + icon-name from Papirus (panel/status icons only "
+"if no matching icon exists, otherwise it can be omitted)"
+msgstr ""
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid ""
+"<b>Note</b>: Matching properties (especially the SHA1) may change when "
+"applications get updated, rules will need to be updated when that happens."
+msgstr ""
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid ""
+"<b>Note</b>: Plasma widgets in the system tray are not supported by this "
+"feature as widgets provide their own visual content and logic."
 msgstr ""
 
 #: ../contents/ui/configTrayIconsReplacer.qml
@@ -1531,7 +1575,7 @@ msgid "Copy to User Rules"
 msgstr ""
 
 #: ../contents/ui/configTrayIconsReplacer.qml
-msgid "Copy rule"
+msgid "Duplicate rule"
 msgstr ""
 
 #: ../contents/ui/configWidgetIslands.qml
@@ -1595,6 +1639,10 @@ msgid "Disable customization from separator widgets"
 msgstr ""
 
 #: ../contents/ui/main.qml
+msgid "This widget must be placed in a panel to work!"
+msgstr ""
+
+#: ../contents/ui/main.qml
 msgid "Hide widget (visible in panel Edit Mode)"
 msgstr "Piilota pienoisohjelma (näkyvissä paneelin muokkaustilassa)"
 
@@ -1604,6 +1652,67 @@ msgid ""
 "%1. Run systemctl restart --user plasma-plasmashell or log out and log back "
 "in."
 msgstr ""
+
+#~ msgid ""
+#~ "Change element appearance based on their state, configuration is stacked "
+#~ "on top of the current appearance"
+#~ msgstr ""
+#~ "Muuta elementin ulkoasua sen tilan perusteella. Asetukset lisätään "
+#~ "nykyisen ulkoasun päälle."
+
+#~ msgid "Tray widgets"
+#~ msgstr "Ilmoitusalueen pienoisohjelmat"
+
+#~ msgid "Part of the panel on which the options below will be applied."
+#~ msgstr "Paneelin osa, johon alla olevia asetuksia sovelletaan."
+
+#~ msgid ""
+#~ "Changing panel position is currently unstable and may cause Plasma to "
+#~ "crash when moving panels between non-parallel edges (e.g from top to "
+#~ "left)."
+#~ msgstr ""
+#~ "Paneelin sijainnin muuttaminen on tällä hetkellä epävakaata ja voi kaataa "
+#~ "Plasman, kun paneelia siirretään kohtisuorien reunojen välillä (esim. "
+#~ "ylhäältä vasemmalle)."
+
+#~ msgid ""
+#~ "Opacity and Screen options require <b>Plasma 6.3</b> or newer.<br>Opacity "
+#~ "depends on the current Plasma Theme, for finer control or full "
+#~ "transparency use <b>Panel Opacity</b> and <b>Native panel background</b> "
+#~ "options in <b>Appearance</b> tab instead."
+#~ msgstr ""
+#~ "Peittävyys- ja Näyttö-asetukset vaativat <b>Plasma 6.3</b> -version tai "
+#~ "uudemman.<br>Peittävyys riippuu nykyisestä Plasma-teemasta. Tarkempaa "
+#~ "säätöä tai täyttä läpinäkyvyyttä varten käytä <b>Paneelin peittävyys</b> "
+#~ "ja <b>Alkuperäinen paneelin tausta</b> -asetuksia <b>Ulkoasu</b>-"
+#~ "välilehdellä."
+
+#~ msgid "Show:"
+#~ msgstr "Näytä:"
+
+#~ msgid ""
+#~ "If you have D-Bus enabled is it recommended that you use that with "
+#~ "shortcuts instead. Consult the README to learn more or see the General "
+#~ "tab for some examples."
+#~ msgstr ""
+#~ "Jos D-Bus on käytössä, on suositeltavaa käyttää sitä pikanäppäinten "
+#~ "kanssa. Lue README-tiedosto tai katso esimerkkejä Yleiset-välilehdeltä."
+
+#~ msgid "Force Text/Icon color"
+#~ msgstr "Pakota tekstin/ikonin väri"
+
+#~ msgid ""
+#~ "Not getting the expected result? Make sure you're editing the correct "
+#~ "element.<br>Custom blur not working? Try reinstalling/rebuilding the C++ "
+#~ "plugin using the latest source, <a href=\"https://github.com/"
+#~ "luisbocanegra/plasma-panel-colorizer#build-from-source-with-c-"
+#~ "plugin\">see instructions</a>."
+#~ msgstr ""
+#~ "Etkö saa odotettua tulosta? Varmista, että muokkaat oikeaa elementtiä."
+#~ "<br>Eikö mukautettu sumennus toimi? Kokeile asentaa C++-liitännäinen "
+#~ "uudelleen uusimmasta lähdekoodista, <a href=\"https://github.com/"
+#~ "luisbocanegra/plasma-panel-colorizer#build-from-source-with-c-"
+#~ "plugin\">katso ohjeet</a>."
 
 #~ msgid "Disable"
 #~ msgstr "Poista käytöstä"
@@ -1696,8 +1805,8 @@ msgstr ""
 #~ "strong> if <strong>Unified Background</strong> feature is used."
 #~ msgstr ""
 #~ "<strong>Parittomat</strong> arvot muutetaan automaattisesti "
-#~ "<strong>parillisiksi</strong>, jos <strong>Yhdistetty tausta</strong> -"
-#~ "ominaisuus on käytössä."
+#~ "<strong>parillisiksi</strong>, jos <strong>Yhdistetty tausta</strong> "
+#~ "-ominaisuus on käytössä."
 
 #~ msgid "Remove all unified areas"
 #~ msgstr "Poista kaikki yhdistetyt alueet"

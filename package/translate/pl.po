@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: colorizer\n"
 "Report-Msgid-Bugs-To: https://github.com/luisbocanegra/plasma-panel-"
 "colorizer\n"
-"POT-Creation-Date: 2026-06-23 01:32+0000\n"
+"POT-Creation-Date: 2026-11-25 05:37+0000\n"
 "PO-Revision-Date: 2026-02-07 12:00+0100\n"
 "Last-Translator: RygorrMortis <rygorrmortis@github.com>\n"
 "Language-Team: Polish <kde-i18n-doc@kde.org>\n"
@@ -105,6 +105,10 @@ msgid "Panel not found, this widget must be placed on a panel to work"
 msgstr ""
 "Nie znaleziono panelu, ten widżet musi być umieszczony na panelu, aby działał"
 
+#: ../contents/ui/components/FontFamilyChooser.qml
+msgid "Search fonts"
+msgstr ""
+
 #: ../contents/ui/components/FormBorder.qml
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Border"
@@ -134,12 +138,8 @@ msgstr "Szerokość:"
 #: ../contents/ui/components/FormBorder.qml
 msgid ""
 "Use an integer when using <strong>Widget Islands</strong> to avoid rendering "
-"issues! <a href=\"https://github.com/luisbocanegra/plasma-panel-colorizer/"
-"issues/64\">See #64</a>"
+"issues! See <a href=\"%1\">#64</a>."
 msgstr ""
-"Użyj liczby całkowitej przy użyciu <strong>Wysp widżetów</strong>, aby "
-"uniknąć problemów z renderowaniem! <a href=\"https://github.com/"
-"luisbocanegra/plasma-panel-colorizer/issues/64\">Zobacz #64</a>"
 
 #: ../contents/ui/components/FormBorder.qml
 msgid "Custom widths:"
@@ -236,7 +236,7 @@ msgstr ""
 "Obrazy o wysokiej rozdzielczości mogą spowolnić pulpit przy zmianie rozmiaru "
 "panelu lub widżetu!"
 
-#: ../contents/ui/components/FormColors.qml ../contents/ui/configAppearance.qml
+#: ../contents/ui/components/FormColors.qml
 msgid "Element:"
 msgstr "Element:"
 
@@ -473,6 +473,28 @@ msgid "When there are no widgets visible"
 msgstr ""
 
 #: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Distance from screen edge:"
+msgstr ""
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid ""
+"Plasma 6.4 and newer only supports adjacent panels in the same screen edge, "
+"if two or more panels share the same space they will overlap.<br>By "
+"increasing this distance you can avoid that, simulating a stacked layout. "
+"Works best with panels that can hide."
+msgstr ""
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Requires a Wayland session."
+msgstr ""
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid ""
+"C++ plugin not found. Install the plugin and restart plasmashell to use this "
+"feature. See <a href=\"%1\">install instructions</a>."
+msgstr ""
+
+#: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Customization"
 msgstr "Personalizacja"
 
@@ -503,10 +525,8 @@ msgstr "Zajęty"
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid ""
 "Change element appearance based on their state, configuration is stacked on "
-"top of the current appearance"
+"top of the Normal appearance"
 msgstr ""
-"Zmieniaj wygląd elementów na podstawie ich stanu, konfiguracja jest "
-"nakładana na bieżący wygląd"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Blur custom background (Beta)"
@@ -553,12 +573,15 @@ msgstr "Odstęp:"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid ""
-"<strong>Odd spacing</strong> values will be automatically converted to "
-"<strong>evens</strong> if <strong>Widget Islands</strong> feature is used."
+"<strong>Odd spacing</strong> value will be automatically converted to "
+"<strong>even</strong> when <strong>Widget Islands</strong> feature is used."
 msgstr ""
-"<strong>Nieparzyste wartości odstępu</strong> będą automatycznie "
-"konwertowane na <strong>parzyste</strong>, jeśli używana jest funkcja "
-"<strong>Wysp widżetów</strong>."
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid ""
+"Spacing of 0 on Plasma 6.8.2 and older may cause plasmashell to freeze when "
+"dragging things on it outside of edit mode, see <a href=\"%1\">#593</a>."
+msgstr ""
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Custom font:"
@@ -761,17 +784,9 @@ msgstr "Dziękuję za używanie %1!"
 
 #: ../contents/ui/components/SupportMe.qml
 msgid ""
-"If you enjoy using the plugin please consider sponsoring or donating so I "
-"can dedicate more time to maintain and improve this and <a href=\"https://"
-"github.com/luisbocanegra?"
-"tab=repositories&q=&type=source&language=&sort=stargazers\">my other "
-"projects</a>."
+"Consider sponsoring or donating to support the continued maintenance of this "
+"and <a href=\"%1\">my other projects</a>."
 msgstr ""
-"Jeśli podoba Ci się używanie tej wtyczki, rozważ sponsoring lub darowiznę, "
-"abym mógł poświęcić więcej czasu na utrzymanie i ulepszanie tej oraz <a "
-"href=\"https://github.com/luisbocanegra?"
-"tab=repositories&q=&type=source&language=&sort=stargazers\">moich innych "
-"projektów</a>."
 
 #: ../contents/ui/components/SupportMe.qml
 msgid "You can also"
@@ -801,6 +816,10 @@ msgid "Blacklist"
 msgstr ""
 
 #: ../contents/ui/components/WidgetCardConfig.qml
+msgid "Clear"
+msgstr ""
+
+#: ../contents/ui/components/WidgetCardConfig.qml
 msgid "Add"
 msgstr "Dodaj"
 
@@ -818,6 +837,10 @@ msgid "Delete"
 msgstr "Usuń"
 
 #: ../contents/ui/components/WidgetCardTextIconFixes.qml
+msgid "Keep original"
+msgstr ""
+
+#: ../contents/ui/components/WidgetCardTextIconFixes.qml
 msgid "Mask"
 msgstr "Maska"
 
@@ -833,15 +856,8 @@ msgstr "Odśwież"
 msgid ""
 "Not getting the expected result? Make sure you're editing the correct "
 "element.<br>Custom blur not working? Try reinstalling/rebuilding the C++ "
-"plugin using the latest source, <a href=\"https://github.com/luisbocanegra/"
-"plasma-panel-colorizer#build-from-source-with-c-plugin\">see instructions</"
-"a>."
+"plugin using the latest source, <a href=\"%1\">see instructions</a>."
 msgstr ""
-"Nie uzyskujesz oczekiwanego rezultatu? Upewnij się, że edytujesz poprawny "
-"element.<br>Niestandardowe rozmycie nie działa? Spróbuj ponownie "
-"zainstalować/odbudować wtyczkę C++ używając najnowszego źródła, <a "
-"href=\"https://github.com/luisbocanegra/plasma-panel-colorizer#build-from-"
-"source-with-c-plugin\">zobacz instrukcje</a>."
 
 #: ../contents/ui/configAppearance.qml
 msgid "Restore default (removes all customizations)"
@@ -858,27 +874,23 @@ msgid "Widgets"
 msgstr ""
 
 #: ../contents/ui/configAppearance.qml
-msgid "Tray widgets"
-msgstr ""
-
-#: ../contents/ui/configAppearance.qml
-msgid "Part of the panel on which the options below will be applied."
+msgid "Tray Widgets"
 msgstr ""
 
 #: ../contents/ui/configBlacklistWidgets.qml
 msgid ""
-"Blacklist widgets to keep their default appearance. A logout may be required "
-"for some widgets to fully restore their default appearance."
-msgstr ""
-
-#: ../contents/ui/configBlacklistWidgets.qml
-msgid "Blacklist spacers"
+"Blacklist widgets to exclude them from customization. A logout may be "
+"required for some widgets to fully restore their original appearance."
 msgstr ""
 
 #: ../contents/ui/configBlacklistWidgets.qml
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "Remove all"
 msgstr "Usuń wszystkie"
+
+#: ../contents/ui/configBlacklistWidgets.qml
+msgid "Blacklist spacers"
+msgstr ""
 
 #: ../contents/ui/configGeneral.qml
 msgid "Hide widget:"
@@ -1236,6 +1248,10 @@ msgid "Refresh presets"
 msgstr "Odśwież presety"
 
 #: ../contents/ui/configPresets.qml
+msgid "Search presets"
+msgstr ""
+
+#: ../contents/ui/configPresets.qml
 msgid "Built-in"
 msgstr "Wbudowane"
 
@@ -1257,24 +1273,17 @@ msgstr "Aktualizuj podgląd"
 
 #: ../contents/ui/configStockPanelSettings.qml
 msgid ""
-"Changing panel position is currently unstable and may cause Plasma to crash "
-"when moving panels between non-parallel edges (e.g from top to left)."
+"Changing panel position may cause Plasma to crash when moving panels between "
+"perpendicular edges (e.g from top to left)."
 msgstr ""
-"Zmiana pozycji panelu jest obecnie niestabilna i może powodować awarię "
-"Plasma przy przesuwaniu paneli między nie-równoległymi krawędziami (np. z "
-"góry na lewo)."
 
 #: ../contents/ui/configStockPanelSettings.qml
 msgid ""
-"Opacity and Screen options require <b>Plasma 6.3</b> or newer.<br>Opacity "
-"depends on the current Plasma Theme, for finer control or full transparency "
-"use <b>Panel Opacity</b> and <b>Native panel background</b> options in "
-"<b>Appearance</b> tab instead."
+"Screen option requires <b>Plasma 6.3</b> or newer.<br>Opacity option "
+"requires Plasma <b>6.6</b> or newer and depends on the current Plasma Theme. "
+"For finer control or full transparency use <b>Panel Opacity</b> and "
+"<b>Native panel background</b> options in <b>Appearance</b> tab instead."
 msgstr ""
-"Opcje nieprzezroczystości i ekranu wymagają <b>Plasma 6.3</b> lub nowszej."
-"<br>Nieprzezroczystość zależy od bieżącego motywu Plasma, dla dokładniejszej "
-"kontroli lub pełnej przezroczystości użyj opcji <b>Nieprzezroczystość "
-"panelu</b> i <b>Domyślne tło panelu</b> na karcie <b>Wygląd</b> zamiast tego."
 
 #: ../contents/ui/configStockPanelSettings.qml
 msgid "Screen"
@@ -1393,63 +1402,41 @@ msgid "Show/Hide"
 msgstr "Pokaż/Ukryj"
 
 #: ../contents/ui/configStockPanelSettings.qml
-msgid "Show:"
-msgstr "Pokaż:"
-
-#: ../contents/ui/configStockPanelSettings.qml
-msgid ""
-"WARNING: Use Show/Hide with caution, if you hide the panel and have not "
-"configured preset auto-loading or know how to switch presets using D-Bus (or "
-"have disabled it), you will have no way to make it visible again without "
-"manually removing the configuration or Panel Colorizer, use the command "
-"below in terminal/tty then log out or reboot, it will remove the "
-"configuration from all Panel Colorizer instances so make sure to save the "
-"others first"
+msgid "Hide:"
 msgstr ""
 
 #: ../contents/ui/configStockPanelSettings.qml
-msgid ""
-"If you have D-Bus enabled is it recommended that you use that with shortcuts "
-"instead. Consult the README to learn more or see the General tab for some "
-"examples."
+msgid "Hidden panels are visible in Edit Mode."
 msgstr ""
-"Jeśli masz włączony D-Bus, zaleca się używanie go ze skrótami zamiast tego. "
-"Skonsultuj README, aby dowiedzieć się więcej lub zobacz kartę Ogólne dla "
-"niektórych przykładów."
-
-#: ../contents/ui/configTextIconFix.qml
-msgid ""
-"Fix text and icon colors/font for widgets where the normal method doesn't "
-"work or is reset by the widget.<br> - <strong>Mask</strong>: Force color on "
-"SVG icons, useful for symbolic icons.<br> - <strong>Color Effect</strong>: "
-"Force color on text and icons using post-processing effect, useful for non-"
-"symbolic icons.<br> - <strong>Refresh</strong>: Re-apply color/font at a "
-"fixed interval, useful for widgets that recreate or recolor content "
-"themselves.<br>To restore the <strong>Mask<strong> and <strong>Color Effect</"
-"strong> disable and restart Plasma or logout."
-msgstr ""
-"Naprawia kolory tekstu i ikon oraz czcionkę w widżetach, w których zwykła "
-"metoda nie działa lub jest przez widżet resetowana.<br> - <strong>Maska</"
-"strong>: Wymusza kolor na ikonach SVG – przydatne zwłaszcza dla ikon "
-"symbolicznych.<br> - <strong>Efekt koloru</strong>: Wymusza kolor na tekście "
-"i ikonach za pomocą efektu post-processingu – przydatne dla ikon "
-"niesymbolicznych.<br> - <strong>Odświeżanie</strong>: Cyklicznie ponownie "
-"nakłada kolor/czcionkę – przydatne dla widżetów, które same odtwarzają lub "
-"przekolorowują zawartość.<br>Aby przywrócić działanie <strong>Maski</strong> "
-"oraz <strong>Efektu koloru</strong>, wyłącz te opcje i zrestartuj Plasmę "
-"albo się wyloguj."
 
 #: ../contents/ui/configTextIconFix.qml
 msgid "Restore default (removes all icon and text fixes)"
 msgstr "Przywróć domyślne (usuwa wszystkie poprawki ikon i tekstu)"
 
 #: ../contents/ui/configTextIconFix.qml
-msgid "Force Text/Icon color"
-msgstr "Wymuś kolor tekstu/ikony"
-
-#: ../contents/ui/configTextIconFix.qml
 msgid "Refresh interval:"
 msgstr "Interwał odświeżania:"
+
+#: ../contents/ui/configTextIconFix.qml
+msgid ""
+"Fix text and icon colors/font for widgets where the normal method doesn't "
+"work or is reset by the widget.<br> <strong>Mask</strong>: Force color on "
+"SVG icons, useful for symbolic icons.<br><strong>Color Effect</strong>: "
+"Force color on text and icons using post-processing effect, useful for non-"
+"symbolic icons.<br><strong>Refresh</strong>: Re-apply color/font at a fixed "
+"interval, useful for widgets that recreate or recolor content themselves."
+"<br><strong>Keep original</strong>: Do not change the text/icon color, "
+"useful for widgets that manage their own colors."
+msgstr ""
+
+#: ../contents/ui/configTextIconFix.qml
+msgid ""
+"Apply the changes and restart plasmashell for changes to take full effect."
+msgstr ""
+
+#: ../contents/ui/configTextIconFix.qml
+msgid "Restart plasmashell"
+msgstr ""
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "Add new"
@@ -1462,36 +1449,23 @@ msgstr "Sortuj"
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid ""
 "Replace System Tray icons with icons from the current icon theme or a local "
-"file. The built-in rules icons are part of <a href=\"https://github.com/"
-"PapirusDevelopmentTeam/papirus-icon-theme\">Papirus icon theme</a>."
+"file. The built-in rules icons are part of <a href=\"%1\">Papirus icon "
+"theme</a>."
 msgstr ""
-"Zamienia ikony tacki systemowej na ikony z bieżącego motywu ikon lub pliku "
-"lokalnego. Ikony wbudowanych reguł są częścią <a href=\"https://github.com/"
-"PapirusDevelopmentTeam/papirus-icon-theme\">motywu ikon Papirus</a>."
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid ""
 "C++ plugin not found, this feature will not work. Install the plugin and "
-"reboot or restart plasmashell to be able to use it <a href=\"https://github."
-"com/luisbocanegra/plasma-panel-colorizer?tab=readme-ov-"
-"file#manually\">Install instructions</a>."
+"reboot or restart plasmashell to be able to use it <a href=\"%1\">Install "
+"instructions</a>."
 msgstr ""
-"Wtyczka C++ nie znaleziona, ta funkcja nie będzie działać. Zainstaluj "
-"wtyczkę i uruchom ponownie komputer lub zrestartuj plasmashell, aby móc z "
-"niej korzystać <a href=\"https://github.com/luisbocanegra/plasma-panel-"
-"colorizer?tab=readme-ov-file#manually\">Instrukcje instalacji</a>."
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid ""
 "The installed version of the C++ plugin doesn't support this feature, update "
 "the plugin and reboot or restart plasmashell to be able to use it <a "
-"href=\"https://github.com/luisbocanegra/plasma-panel-colorizer?tab=readme-ov-"
-"file#manually\">Install instructions</a>."
+"href=\"%1\">Install instructions</a>."
 msgstr ""
-"Zainstalowana wersja wtyczki C++ nie obsługuje tej funkcji, zaktualizuj "
-"wtyczkę i uruchom ponownie komputer lub zrestartuj plasmashell, aby móc z "
-"niej korzystać <a href=\"https://github.com/luisbocanegra/plasma-panel-"
-"colorizer?tab=readme-ov-file#manually\">Instrukcje instalacji</a>."
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "Log icon changes:"
@@ -1512,6 +1486,43 @@ msgstr "Pokaż"
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "How to use"
 msgstr "Jak używać"
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid ""
+"1. Enable <b>Log icon changes</b> above<br>2. Run <b>journalctl -f</b> from "
+"terminal<br>3. Hover the System tray entry or trigger an icon change<br>4. "
+"Copy one of the properties: icon SHA1, icon name, name or title<br>5. Add a "
+"new rule with the matching property you choose and specify the replacement "
+"icon name or file"
+msgstr ""
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid ""
+"<b>Note</b>: There are some rules without icon as there was no matching one "
+"in Papirus, you can override those with your own icons by copying the rule "
+"to <b>User Replacements</b>"
+msgstr ""
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid ""
+"<b>Note</b>: Some applications like Signal are missing accumulated "
+"notification icons, contribution of missing icons via GitHub pull request or "
+"issue is very welcome, please do so by providing the the description + icon "
+"SHA1/icon name/title/name + icon-name from Papirus (panel/status icons only "
+"if no matching icon exists, otherwise it can be omitted)"
+msgstr ""
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid ""
+"<b>Note</b>: Matching properties (especially the SHA1) may change when "
+"applications get updated, rules will need to be updated when that happens."
+msgstr ""
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid ""
+"<b>Note</b>: Plasma widgets in the system tray are not supported by this "
+"feature as widgets provide their own visual content and logic."
+msgstr ""
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "Built-in Rules (read only)"
@@ -1568,8 +1579,8 @@ msgid "Copy to User Rules"
 msgstr "Kopiuj do reguł użytkownika"
 
 #: ../contents/ui/configTrayIconsReplacer.qml
-msgid "Copy rule"
-msgstr "Kopiuj regułę"
+msgid "Duplicate rule"
+msgstr ""
 
 #: ../contents/ui/configWidgetIslands.qml
 msgid "Create widget islands by placing separator widgets around them."
@@ -1632,6 +1643,10 @@ msgid "Disable customization from separator widgets"
 msgstr ""
 
 #: ../contents/ui/main.qml
+msgid "This widget must be placed in a panel to work!"
+msgstr ""
+
+#: ../contents/ui/main.qml
 msgid "Hide widget (visible in panel Edit Mode)"
 msgstr "Ukryj widżet (widoczny w trybie edycji panelu)"
 
@@ -1641,6 +1656,149 @@ msgid ""
 "%1. Run systemctl restart --user plasma-plasmashell or log out and log back "
 "in."
 msgstr ""
+
+#~ msgid ""
+#~ "Change element appearance based on their state, configuration is stacked "
+#~ "on top of the current appearance"
+#~ msgstr ""
+#~ "Zmieniaj wygląd elementów na podstawie ich stanu, konfiguracja jest "
+#~ "nakładana na bieżący wygląd"
+
+#~ msgid ""
+#~ "Changing panel position is currently unstable and may cause Plasma to "
+#~ "crash when moving panels between non-parallel edges (e.g from top to "
+#~ "left)."
+#~ msgstr ""
+#~ "Zmiana pozycji panelu jest obecnie niestabilna i może powodować awarię "
+#~ "Plasma przy przesuwaniu paneli między nie-równoległymi krawędziami (np. z "
+#~ "góry na lewo)."
+
+#~ msgid ""
+#~ "Opacity and Screen options require <b>Plasma 6.3</b> or newer.<br>Opacity "
+#~ "depends on the current Plasma Theme, for finer control or full "
+#~ "transparency use <b>Panel Opacity</b> and <b>Native panel background</b> "
+#~ "options in <b>Appearance</b> tab instead."
+#~ msgstr ""
+#~ "Opcje nieprzezroczystości i ekranu wymagają <b>Plasma 6.3</b> lub nowszej."
+#~ "<br>Nieprzezroczystość zależy od bieżącego motywu Plasma, dla "
+#~ "dokładniejszej kontroli lub pełnej przezroczystości użyj opcji "
+#~ "<b>Nieprzezroczystość panelu</b> i <b>Domyślne tło panelu</b> na karcie "
+#~ "<b>Wygląd</b> zamiast tego."
+
+#~ msgid "Show:"
+#~ msgstr "Pokaż:"
+
+#~ msgid ""
+#~ "If you have D-Bus enabled is it recommended that you use that with "
+#~ "shortcuts instead. Consult the README to learn more or see the General "
+#~ "tab for some examples."
+#~ msgstr ""
+#~ "Jeśli masz włączony D-Bus, zaleca się używanie go ze skrótami zamiast "
+#~ "tego. Skonsultuj README, aby dowiedzieć się więcej lub zobacz kartę "
+#~ "Ogólne dla niektórych przykładów."
+
+#~ msgid "Force Text/Icon color"
+#~ msgstr "Wymuś kolor tekstu/ikony"
+
+#~ msgid ""
+#~ "<strong>Odd spacing</strong> values will be automatically converted to "
+#~ "<strong>evens</strong> if <strong>Widget Islands</strong> feature is used."
+#~ msgstr ""
+#~ "<strong>Nieparzyste wartości odstępu</strong> będą automatycznie "
+#~ "konwertowane na <strong>parzyste</strong>, jeśli używana jest funkcja "
+#~ "<strong>Wysp widżetów</strong>."
+
+#~ msgid ""
+#~ "Fix text and icon colors/font for widgets where the normal method doesn't "
+#~ "work or is reset by the widget.<br> - <strong>Mask</strong>: Force color "
+#~ "on SVG icons, useful for symbolic icons.<br> - <strong>Color Effect</"
+#~ "strong>: Force color on text and icons using post-processing effect, "
+#~ "useful for non-symbolic icons.<br> - <strong>Refresh</strong>: Re-apply "
+#~ "color/font at a fixed interval, useful for widgets that recreate or "
+#~ "recolor content themselves.<br>To restore the <strong>Mask<strong> and "
+#~ "<strong>Color Effect</strong> disable and restart Plasma or logout."
+#~ msgstr ""
+#~ "Naprawia kolory tekstu i ikon oraz czcionkę w widżetach, w których zwykła "
+#~ "metoda nie działa lub jest przez widżet resetowana.<br> - <strong>Maska</"
+#~ "strong>: Wymusza kolor na ikonach SVG – przydatne zwłaszcza dla ikon "
+#~ "symbolicznych.<br> - <strong>Efekt koloru</strong>: Wymusza kolor na "
+#~ "tekście i ikonach za pomocą efektu post-processingu – przydatne dla ikon "
+#~ "niesymbolicznych.<br> - <strong>Odświeżanie</strong>: Cyklicznie ponownie "
+#~ "nakłada kolor/czcionkę – przydatne dla widżetów, które same odtwarzają "
+#~ "lub przekolorowują zawartość.<br>Aby przywrócić działanie <strong>Maski</"
+#~ "strong> oraz <strong>Efektu koloru</strong>, wyłącz te opcje i zrestartuj "
+#~ "Plasmę albo się wyloguj."
+
+#~ msgid ""
+#~ "Use an integer when using <strong>Widget Islands</strong> to avoid "
+#~ "rendering issues! <a href=\"https://github.com/luisbocanegra/plasma-panel-"
+#~ "colorizer/issues/64\">See #64</a>"
+#~ msgstr ""
+#~ "Użyj liczby całkowitej przy użyciu <strong>Wysp widżetów</strong>, aby "
+#~ "uniknąć problemów z renderowaniem! <a href=\"https://github.com/"
+#~ "luisbocanegra/plasma-panel-colorizer/issues/64\">Zobacz #64</a>"
+
+#~ msgid ""
+#~ "If you enjoy using the plugin please consider sponsoring or donating so I "
+#~ "can dedicate more time to maintain and improve this and <a href=\"https://"
+#~ "github.com/luisbocanegra?"
+#~ "tab=repositories&q=&type=source&language=&sort=stargazers\">my other "
+#~ "projects</a>."
+#~ msgstr ""
+#~ "Jeśli podoba Ci się używanie tej wtyczki, rozważ sponsoring lub "
+#~ "darowiznę, abym mógł poświęcić więcej czasu na utrzymanie i ulepszanie "
+#~ "tej oraz <a href=\"https://github.com/luisbocanegra?"
+#~ "tab=repositories&q=&type=source&language=&sort=stargazers\">moich innych "
+#~ "projektów</a>."
+
+#~ msgid ""
+#~ "Not getting the expected result? Make sure you're editing the correct "
+#~ "element.<br>Custom blur not working? Try reinstalling/rebuilding the C++ "
+#~ "plugin using the latest source, <a href=\"https://github.com/"
+#~ "luisbocanegra/plasma-panel-colorizer#build-from-source-with-c-"
+#~ "plugin\">see instructions</a>."
+#~ msgstr ""
+#~ "Nie uzyskujesz oczekiwanego rezultatu? Upewnij się, że edytujesz poprawny "
+#~ "element.<br>Niestandardowe rozmycie nie działa? Spróbuj ponownie "
+#~ "zainstalować/odbudować wtyczkę C++ używając najnowszego źródła, <a "
+#~ "href=\"https://github.com/luisbocanegra/plasma-panel-colorizer#build-from-"
+#~ "source-with-c-plugin\">zobacz instrukcje</a>."
+
+#~ msgid ""
+#~ "Replace System Tray icons with icons from the current icon theme or a "
+#~ "local file. The built-in rules icons are part of <a href=\"https://"
+#~ "github.com/PapirusDevelopmentTeam/papirus-icon-theme\">Papirus icon "
+#~ "theme</a>."
+#~ msgstr ""
+#~ "Zamienia ikony tacki systemowej na ikony z bieżącego motywu ikon lub "
+#~ "pliku lokalnego. Ikony wbudowanych reguł są częścią <a href=\"https://"
+#~ "github.com/PapirusDevelopmentTeam/papirus-icon-theme\">motywu ikon "
+#~ "Papirus</a>."
+
+#~ msgid ""
+#~ "C++ plugin not found, this feature will not work. Install the plugin and "
+#~ "reboot or restart plasmashell to be able to use it <a href=\"https://"
+#~ "github.com/luisbocanegra/plasma-panel-colorizer?tab=readme-ov-"
+#~ "file#manually\">Install instructions</a>."
+#~ msgstr ""
+#~ "Wtyczka C++ nie znaleziona, ta funkcja nie będzie działać. Zainstaluj "
+#~ "wtyczkę i uruchom ponownie komputer lub zrestartuj plasmashell, aby móc z "
+#~ "niej korzystać <a href=\"https://github.com/luisbocanegra/plasma-panel-"
+#~ "colorizer?tab=readme-ov-file#manually\">Instrukcje instalacji</a>."
+
+#~ msgid ""
+#~ "The installed version of the C++ plugin doesn't support this feature, "
+#~ "update the plugin and reboot or restart plasmashell to be able to use it "
+#~ "<a href=\"https://github.com/luisbocanegra/plasma-panel-colorizer?"
+#~ "tab=readme-ov-file#manually\">Install instructions</a>."
+#~ msgstr ""
+#~ "Zainstalowana wersja wtyczki C++ nie obsługuje tej funkcji, zaktualizuj "
+#~ "wtyczkę i uruchom ponownie komputer lub zrestartuj plasmashell, aby móc z "
+#~ "niej korzystać <a href=\"https://github.com/luisbocanegra/plasma-panel-"
+#~ "colorizer?tab=readme-ov-file#manually\">Instrukcje instalacji</a>."
+
+#~ msgid "Copy rule"
+#~ msgstr "Kopiuj regułę"
 
 #~ msgid "Disable"
 #~ msgstr "Wyłącz"

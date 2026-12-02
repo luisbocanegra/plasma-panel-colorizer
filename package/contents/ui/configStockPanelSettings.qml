@@ -37,14 +37,14 @@ KCM.SimpleKCM {
     ColumnLayout {
         Kirigami.InlineMessage {
             Layout.fillWidth: true
-            text: i18n("Changing panel position is currently unstable and may cause Plasma to crash when moving panels between non-parallel edges (e.g from top to left).")
+            text: i18n("Changing panel position may cause Plasma to crash when moving panels between perpendicular edges (e.g from top to left).")
             visible: true
             type: Kirigami.MessageType.Warning
         }
 
         Kirigami.InlineMessage {
             Layout.fillWidth: true
-            text: i18n("Opacity and Screen options require <b>Plasma 6.3</b> or newer.<br>Opacity depends on the current Plasma Theme, for finer control or full transparency use <b>Panel Opacity</b> and <b>Native panel background</b> options in <b>Appearance</b> tab instead.")
+            text: i18n("Screen option requires <b>Plasma 6.3</b> or newer.<br>Opacity option requires Plasma <b>6.6</b> or newer and depends on the current Plasma Theme. For finer control or full transparency use <b>Panel Opacity</b> and <b>Native panel background</b> options in <b>Appearance</b> tab instead.")
             visible: true
             type: Kirigami.MessageType.Information
         }
@@ -420,33 +420,22 @@ KCM.SimpleKCM {
                 }
             }
 
-            CheckBox {
-                id: visible
+            RowLayout {
+                Kirigami.FormData.label: i18n("Hide:")
+                CheckBox {
+                    id: visible
 
-                Kirigami.FormData.label: i18n("Show:")
-                checked: config.visible.value
-                onCheckedChanged: {
-                    config.visible.value = checked;
-                    updateConfig();
-                }
-                enabled: visibleEnabled.checked
-            }
-        }
-
-        Kirigami.InlineMessage {
-            Layout.fillWidth: true
-            text: i18n("WARNING: Use Show/Hide with caution, if you hide the panel and have not configured preset auto-loading or know how to switch presets using D-Bus (or have disabled it), you will have no way to make it visible again without manually removing the configuration or Panel Colorizer, use the command below in terminal/tty then log out or reboot, it will remove the configuration from all Panel Colorizer instances so make sure to save the others first") + ":<br><strong><code>sed -i '/^globalSettings={\"panel\"/d' \"$HOME/.config/plasma-org.kde.plasma.desktop-appletsrc\"</code></strong> " + i18n("If you have D-Bus enabled is it recommended that you use that with shortcuts instead. Consult the README to learn more or see the General tab for some examples.")
-            visible: true
-            type: Kirigami.MessageType.Warning
-            actions: [
-                Kirigami.Action {
-                    icon.name: "view-readermode-symbolic"
-                    text: "D-Bus usage"
-                    onTriggered: {
-                        Qt.openUrlExternally("https://github.com/luisbocanegra/plasma-panel-colorizer?tab=readme-ov-file#advanced-commandline-usage-with-d-bus-version-200-or-later");
+                    checked: !config.visible.value
+                    onCheckedChanged: {
+                        config.visible.value = !checked;
+                        updateConfig();
                     }
+                    enabled: visibleEnabled.checked
                 }
-            ]
+                Kirigami.ContextualHelpButton {
+                    toolTipText: i18n("Hidden panels are visible in Edit Mode.")
+                }
+            }
         }
     }
 

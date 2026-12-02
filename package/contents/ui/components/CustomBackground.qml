@@ -53,21 +53,26 @@ Rectangle {
                 "needsAttention": false,
                 "busy": false,
                 "trayIconHash": "",
-                "title": ""
+                "title": "",
+                "iconName": ""
             };
         } else {
-            return Utils.getWidgetProperties(target, PlasmaCore.Types, hovered, main.plasmaVersion, inTray, main.panelColorizer, main.logSystemTrayIconChanges && rect.hovered);
+            return Utils.getWidgetProperties(target, PlasmaCore.Types, hovered, main.plasmaVersion, inTray, main.panelColorizer);
         }
     }
     property string widgetName: widgetProperties.name
     property string widgetTitle: widgetProperties.title
     property int widgetId: widgetProperties.id
     property string trayIconHash: widgetProperties.trayIconHash
-    onTrayIconHashChanged: {
+    property string iconName: widgetProperties.iconName
+    function logTrayIcon() {
         if (main.logSystemTrayIconChanges) {
-            console.log("Tray icon changed, title:", rect.widgetTitle, "name:", rect.widgetName, "\nSHA1:", rect.trayIconHash, "\nReplacement:", rect.customIcon);
+            console.log("Tray icon, title:", rect.widgetTitle, "name:", rect.widgetName, "\nSHA1:", rect.trayIconHash, "\nIcon Name:", rect.iconName, "\nReplacement:", rect.customIcon);
         }
     }
+    onTrayIconHashChanged: Qt.callLater(logTrayIcon)
+
+    onIconNameChanged: Qt.callLater(logTrayIcon)
 
     property string customIcon: {
         if (!main.systemTrayIconsReplacementEnabled || !main.isEnabled) {
@@ -91,7 +96,7 @@ Rectangle {
         when: rect.customIcon !== ""
     }
     property var wRecolorCfg: Utils.getForceFgWidgetConfig(widgetId, widgetName, main.forceRecolorList)
-    property bool requiresRefresh: wRecolorCfg?.reload ?? false
+    property bool requiresRefresh: (wRecolorCfg?.reload ?? false) && !(wRecolorCfg?.keepOriginal ?? false)
 
     // 0: default | 1: start | 2: middle | 3: end
     property int unifyBgType: main.islandWidgetTypes.find(item => item.id === widgetId)?.type ?? Enum.IslandSectionType.Default
@@ -223,12 +228,14 @@ Rectangle {
         height: 6
         width: height
         opacity: 0
+        Kirigami.Theme.inherit: false
     }
     Rectangle {
         id: fgColorHolder
         height: 6
         width: height
         opacity: 0
+        Kirigami.Theme.inherit: false
         Kirigami.Theme.colorSet: Kirigami.Theme[rect.fgColorCfg.systemColorSet]
     }
 
@@ -263,7 +270,7 @@ Rectangle {
 
     Kirigami.Theme.colorSet: Kirigami.Theme[bgColorCfg.systemColorSet]
     color: {
-        if (bgEnabled && rect.bgColorCfg.sourceType !== 5) {
+        if (bgEnabled && rect.bgColorCfg.sourceType < 5) {
             return Utils.getColor(bgColorCfg, targetIndex, null, itemType, rect);
         } else {
             return "transparent";
@@ -280,6 +287,7 @@ Rectangle {
             "bottomLeftRadius": rect.bottomLeftRadius,
             "bottomRightRadius": rect.bottomRightRadius
         }
+        opacity: rect.bgColorCfg.alpha
     }
 
     ImageRoundedRectangle {
@@ -304,6 +312,7 @@ Rectangle {
                 playing = true;
             }
         }
+        opacity: rect.bgColorCfg.alpha
     }
 
     Behavior on color {
@@ -350,7 +359,9 @@ Rectangle {
                 return;
             if (rect.isTray && rect.main.trayWidgetSettings.normal.foregroundColor.enabled)
                 return;
-            const result = Utils.applyFgColor(rect.target, rect.fgColor, rect.fgColorCfg, 0, rect.wRecolorCfg, rect.fgColorModified, rect.fontCfg);
+            if (rect.wRecolorCfg?.keepOriginal)
+                return;
+            const result = Utils.applyFgColor(rect.target, rect.fgColor, rect.fgColorCfg, 0, rect.wRecolorCfg, rect.fgColorModified, rect.fontCfg, defaultColorHolder);
             if (result) {
                 rect.itemCount = result.count;
                 rect.maxDepth = result.depth;
@@ -382,7 +393,7 @@ Rectangle {
 
     Component.onDestruction: {
         if (main.panelColorizer) {
-            main.panelColorizer.popLastVisibleMaskRegion();
+            main.panelColorizer.removeMaskRegion(maskIndex);
         }
         main.recolorCountChanged.disconnect(recolorTimer.restart);
         main.updateMasks.disconnect(updateMaskDebounced);
@@ -1094,8 +1105,8 @@ Rectangle {
 
     property bool hovered: hoverHandler.hovered
     onHoveredChanged: {
-        if (main.logSystemTrayIconChanges && hovered && rect.inTray && rect.trayIconHash) {
-            console.log("Hovered tray item, title:", rect.widgetTitle, "name:", rect.widgetName, "\nSHA1:", rect.trayIconHash, "\nReplacement:", rect.customIcon);
+        if (hovered && rect.inTray && (rect.iconName || rect.trayIconHash)) {
+            logTrayIcon();
         }
     }
     HoverHandler {

@@ -1,5 +1,84 @@
 # Changelog
 
+## [8.2.0](https://github.com/luisbocanegra/plasma-panel-colorizer/compare/v8.1.0...v8.2.0) (2026-11-25)
+
+
+### Features
+
+* improve Appearance settings page ([2fd7863](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/2fd786373d12fd28a0f62aa47aa63db4b0e856af))
+* search prests by name ([f5031a4](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/f5031a4b7aa295fc0457356b9df1ed5f9303c771))
+* stock panel settings &gt; opacity requires plasma 6.6 or newer ([6f40aa2](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/6f40aa29bbe70f7983a395dc348fd39bb6dee303))
+
+
+### Bug Fixes
+
+* binding loop on cfg whenever stored settings need migrating ([ad928a4](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/ad928a42bfc0b929afffcfa552e98aa880b736db))
+* hidden panel does not hide on startup ([c3952ec](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/c3952ec81020a44d08f172dfa4fafc307d2f16c1)), closes [#609](https://github.com/luisbocanegra/plasma-panel-colorizer/issues/609)
+* plasmashell crash when parent window changes ([f6f4882](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/f6f4882ecc738e165df55e671d570179cbbdf690))
+* restore screen edge spacing and visibility when outputs change ([f681df5](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/f681df56f4eb73a5025b81195807dc488e9a574c))
+* signal handler warnings ([e3c71af](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/e3c71af640bf93c291be0843924821c891221c7e))
+
+## [8.1.0](https://github.com/luisbocanegra/plasma-panel-colorizer/compare/v8.0.0...v8.1.0) (2026-11-11)
+
+
+### Features
+
+* add option to keep original text/icon colors per widget ([d26f873](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/d26f8733e1fee4d51e021d342591bc480864596b)), closes [#586](https://github.com/luisbocanegra/plasma-panel-colorizer/issues/586)
+* add Vietnamese (vi) translation ([affde78](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/affde78ea7458294fd9b626fe87c085c6d68cb8f))
+* option to change distance between panel and screen edge ([d3f6a98](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/d3f6a9866afe81187b9ce563b5df3ca41002671e)), closes [#514](https://github.com/luisbocanegra/plasma-panel-colorizer/issues/514)
+* update Russian translation ([#581](https://github.com/luisbocanegra/plasma-panel-colorizer/issues/581)) ([7428695](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/742869501ba4589f50ffd035d7cff170420e9e46))
+* update Simplified Chinese (zh) translation ([#588](https://github.com/luisbocanegra/plasma-panel-colorizer/issues/588)) ([11e1d9d](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/11e1d9d5f509a0fefaf4cc007d5e7276d102b119))
+* update Spanish translation ([1f9b575](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/1f9b57531b02183d793a402234f319dd5c62d187))
+
+
+### Bug Fixes
+
+* don't inherit the background colorSet to the foreground color ([74390e0](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/74390e013217cdcad1bca55f01fec197a6584698)), closes [#576](https://github.com/luisbocanegra/plasma-panel-colorizer/issues/576)
+* less chance of hang when spacing is 0 on Plasma 6.8.2 and older ([af0fdf7](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/af0fdf757fe9788f4bc7a90d9cda5ff4e1ce9394))
+* preset management regressions after [#585](https://github.com/luisbocanegra/plasma-panel-colorizer/issues/585) ([22ad228](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/22ad228cf6aafbb774276c4b22328c8de6d9dd89))
+* preset not saving when it gets too big ([5986a7c](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/5986a7c017db1acb641eeb8c4f54f5a0d8f2c0c2)), closes [#241](https://github.com/luisbocanegra/plasma-panel-colorizer/issues/241)
+* remove problematic workaround for panel length bug 489086 ([906fd35](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/906fd351c48576bacad3dc04ad5cb1faa73617cf)), closes [#100](https://github.com/luisbocanegra/plasma-panel-colorizer/issues/100)
+
+## [8.0.0](https://github.com/luisbocanegra/plasma-panel-colorizer/compare/v7.3.0...v8.0.0) (2026-08-09)
+
+
+### ⚠ BREAKING CHANGES
+
+* The C++ plugins needs to be rebuilt if it was installed manually from source, see https://github.com/luisbocanegra/plasma-panel-colorizer#build-from-source-with-c-plugin
+
+### Features
+
+* remove animation from configuring indicator ([ca95713](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/ca95713f59de1dbc4ec088bdaf3c096d08bcd8a8))
+* Update Catalan translation ([7d27d40](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/7d27d4064d588dfa92b20abd81b61238379715d3))
+
+
+### Bug Fixes
+
+* disable state customization by default for overrides ([548eac0](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/548eac080172df9c5b72c970d3103fe5f2422eb2))
+* don't track last active window by default ([ba6e369](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/ba6e369946d1e5c60eb46d620dcbb8a61e0603e5))
+* panel colorizer visibility not changing in Edit Mode ([51757fd](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/51757fd668c5bea66d36b58f70e8523317c3c842))
+* remove stale blur regions by id ([15c4935](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/15c493541b975b3aca0cc8163291082a769b4e0a))
+* widget hover state not working ([da86206](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/da86206a501597c767220181b9687bdb6b7ba18a))
+
+## [7.3.0](https://github.com/luisbocanegra/plasma-panel-colorizer/compare/v7.2.0...v7.3.0) (2026-07-14)
+
+
+### Features
+
+* Add Brazilian Portuguese translation ([#549](https://github.com/luisbocanegra/plasma-panel-colorizer/issues/549)) ([a449aab](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/a449aab0abc8c862aa02398cd399eb191926b5bd))
+* allow replacing icons of background apps ([968d6d6](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/968d6d66e9b865624c7db936c01165f20129709d))
+* allow setting opacity for gradient and image background types ([38b5669](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/38b5669dcb24b1fbf2494ce4c5f074f5ac4f3d1a))
+* allow to replace system tray icons by icon name ([e91ecf5](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/e91ecf5b25dc4bdd322170d59aad7c0078cf37e1))
+
+
+### Bug Fixes
+
+* active window fallback when there is only one window in the stack ([fbd604d](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/fbd604ddc2a20dc4abc13f9adeb01e39518cab83))
+* active window preset auto-loading ([5b74889](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/5b7488931b97df40f65fb2f62f0b13a1aecf321f))
+* black background when using images with alpha channel ([a2a6502](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/a2a6502664b08db62f5e5620a167ceb8115faf8c))
+* support Plasma 6.7 per-output virtual desktops ([8de0714](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/8de0714d15cc5c80ceb8c09003987bef461ae9dc))
+* typo in Plasmashell restart message ([1be31fd](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/1be31fd075678947a09532e0dbc064cd2e351f58))
+
 ## [7.2.0](https://github.com/luisbocanegra/plasma-panel-colorizer/compare/v7.1.0...v7.2.0) (2026-05-23)
 
 

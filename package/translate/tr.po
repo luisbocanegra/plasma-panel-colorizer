@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: colorizer\n"
 "Report-Msgid-Bugs-To: https://github.com/luisbocanegra/plasma-panel-colorizer\n"
-"POT-Creation-Date: 2026-06-23 01:32+0000\n"
+"POT-Creation-Date: 2026-11-25 05:37+0000\n"
 "PO-Revision-Date: 2026-05-21 13:40+0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Turkish <tr@li.org>\n"
@@ -92,6 +92,10 @@ msgstr "Araç takımı arka planı"
 msgid "Panel not found, this widget must be placed on a panel to work"
 msgstr "Panel bulunamadı, bu araç takımının çalışması için bir panele yerleştirilmesi gerekir"
 
+#: ../contents/ui/components/FontFamilyChooser.qml
+msgid "Search fonts"
+msgstr ""
+
 #: ../contents/ui/components/FormBorder.qml ../contents/ui/components/FormWidgetSettings.qml
 msgid "Border"
 msgstr "Kenarlık"
@@ -109,8 +113,8 @@ msgid "Width:"
 msgstr "Genişlik:"
 
 #: ../contents/ui/components/FormBorder.qml
-msgid "Use an integer when using <strong>Widget Islands</strong> to avoid rendering issues! <a href=\"https://github.com/luisbocanegra/plasma-panel-colorizer/issues/64\">See #64</a>"
-msgstr "Oluşturma (rendering) sorunlarını önlemek için <strong>Araç Takımı Adaları</strong> kullanırken bir tam sayı (integer) kullanın! <a href=\"https://github.com/luisbocanegra/plasma-panel-colorizer/issues/64\">Bkz: #64</a>"
+msgid "Use an integer when using <strong>Widget Islands</strong> to avoid rendering issues! See <a href=\"%1\">#64</a>."
+msgstr ""
 
 #: ../contents/ui/components/FormBorder.qml
 msgid "Custom widths:"
@@ -196,7 +200,7 @@ msgstr "Görsel"
 msgid "High resolution images can slow down the desktop when the panel or widget size changes!"
 msgstr "Yüksek çözünürlüklü görseller, panel veya araç takımı boyutu değiştiğinde masaüstünü yavaşlatabilir!"
 
-#: ../contents/ui/components/FormColors.qml ../contents/ui/configAppearance.qml
+#: ../contents/ui/components/FormColors.qml
 msgid "Element:"
 msgstr "Öge:"
 
@@ -405,6 +409,22 @@ msgid "When there are no widgets visible"
 msgstr "Görünür hiçbir araç takımı olmadığında"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Distance from screen edge:"
+msgstr ""
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Plasma 6.4 and newer only supports adjacent panels in the same screen edge, if two or more panels share the same space they will overlap.<br>By increasing this distance you can avoid that, simulating a stacked layout. Works best with panels that can hide."
+msgstr ""
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Requires a Wayland session."
+msgstr ""
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "C++ plugin not found. Install the plugin and restart plasmashell to use this feature. See <a href=\"%1\">install instructions</a>."
+msgstr ""
+
+#: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Customization"
 msgstr "Özelleştirme"
 
@@ -433,8 +453,8 @@ msgid "Busy"
 msgstr "Meşgul"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
-msgid "Change element appearance based on their state, configuration is stacked on top of the current appearance"
-msgstr "Ögelerin görünümlerini durumlarına göre değiştirin, yapılandırma mevcut görünümün üzerine eklenir"
+msgid "Change element appearance based on their state, configuration is stacked on top of the Normal appearance"
+msgstr ""
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Blur custom background (Beta)"
@@ -469,8 +489,12 @@ msgid "Spacing:"
 msgstr "Boşluk:"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
-msgid "<strong>Odd spacing</strong> values will be automatically converted to <strong>evens</strong> if <strong>Widget Islands</strong> feature is used."
-msgstr "<strong>Araç Takımı Adaları</strong> özelliği kullanılırsa <strong>Tek (odd) boşluk</strong> değerleri otomatik olarak <strong>çift (even)</strong> değerlere dönüştürülür."
+msgid "<strong>Odd spacing</strong> value will be automatically converted to <strong>even</strong> when <strong>Widget Islands</strong> feature is used."
+msgstr ""
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Spacing of 0 on Plasma 6.8.2 and older may cause plasmashell to freeze when dragging things on it outside of edit mode, see <a href=\"%1\">#593</a>."
+msgstr ""
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Custom font:"
@@ -657,8 +681,8 @@ msgid "Thank you for using %1!"
 msgstr "%1 kullandığınız için teşekkürler!"
 
 #: ../contents/ui/components/SupportMe.qml
-msgid "If you enjoy using the plugin please consider sponsoring or donating so I can dedicate more time to maintain and improve this and <a href=\"https://github.com/luisbocanegra?tab=repositories&q=&type=source&language=&sort=stargazers\">my other projects</a>."
-msgstr "Eğer eklentiyi kullanmaktan keyif alıyorsanız, lütfen buna ve <a href=\"https://github.com/luisbocanegra?tab=repositories&q=&type=source&language=&sort=stargazers\">diğer projelerime</a> bakım yapmak ve geliştirmek için daha fazla zaman ayırabilmem için sponsor olmayı veya bağış yapmayı düşünün."
+msgid "Consider sponsoring or donating to support the continued maintenance of this and <a href=\"%1\">my other projects</a>."
+msgstr ""
 
 #: ../contents/ui/components/SupportMe.qml
 msgid "You can also"
@@ -685,6 +709,10 @@ msgid "Blacklist"
 msgstr "Kara Liste"
 
 #: ../contents/ui/components/WidgetCardConfig.qml
+msgid "Clear"
+msgstr ""
+
+#: ../contents/ui/components/WidgetCardConfig.qml
 msgid "Add"
 msgstr "Ekle"
 
@@ -701,6 +729,10 @@ msgid "Delete"
 msgstr "Sil"
 
 #: ../contents/ui/components/WidgetCardTextIconFixes.qml
+msgid "Keep original"
+msgstr ""
+
+#: ../contents/ui/components/WidgetCardTextIconFixes.qml
 msgid "Mask"
 msgstr "Maskele"
 
@@ -713,8 +745,8 @@ msgid "Refresh"
 msgstr "Yenile"
 
 #: ../contents/ui/configAppearance.qml
-msgid "Not getting the expected result? Make sure you're editing the correct element.<br>Custom blur not working? Try reinstalling/rebuilding the C++ plugin using the latest source, <a href=\"https://github.com/luisbocanegra/plasma-panel-colorizer#build-from-source-with-c-plugin\">see instructions</a>."
-msgstr "Beklenen sonucu alamıyor musunuz? Doğru ögeyi düzenlediğinizden emin olun.<br>Özel bulanıklık çalışmıyor mu? En son kaynağı kullanarak C++ eklentisini yeniden yüklemeyi/oluşturmayı deneyin, <a href=\"https://github.com/luisbocanegra/plasma-panel-colorizer#build-from-source-with-c-plugin\">talimatlara bakın</a>."
+msgid "Not getting the expected result? Make sure you're editing the correct element.<br>Custom blur not working? Try reinstalling/rebuilding the C++ plugin using the latest source, <a href=\"%1\">see instructions</a>."
+msgstr ""
 
 #: ../contents/ui/configAppearance.qml
 msgid "Restore default (removes all customizations)"
@@ -729,24 +761,20 @@ msgid "Widgets"
 msgstr "Araç Takımları"
 
 #: ../contents/ui/configAppearance.qml
-msgid "Tray widgets"
-msgstr "Tepsi araç takımları"
-
-#: ../contents/ui/configAppearance.qml
-msgid "Part of the panel on which the options below will be applied."
-msgstr "Aşağıdaki seçeneklerin uygulanacağı panel bölümü."
+msgid "Tray Widgets"
+msgstr ""
 
 #: ../contents/ui/configBlacklistWidgets.qml
-msgid "Blacklist widgets to keep their default appearance. A logout may be required for some widgets to fully restore their default appearance."
-msgstr "Araç takımlarını varsayılan görünümlerinde tutmak için kara listeye alın. Bazı araç takımlarının varsayılan görünümünü tamamen geri yüklemek için oturumu kapatmak gerekebilir."
-
-#: ../contents/ui/configBlacklistWidgets.qml
-msgid "Blacklist spacers"
-msgstr "Boşlukları (spacers) kara listeye al"
+msgid "Blacklist widgets to exclude them from customization. A logout may be required for some widgets to fully restore their original appearance."
+msgstr ""
 
 #: ../contents/ui/configBlacklistWidgets.qml ../contents/ui/configTrayIconsReplacer.qml
 msgid "Remove all"
 msgstr "Tümünü kaldır"
+
+#: ../contents/ui/configBlacklistWidgets.qml
+msgid "Blacklist spacers"
+msgstr "Boşlukları (spacers) kara listeye al"
 
 #: ../contents/ui/configGeneral.qml
 msgid "Hide widget:"
@@ -1043,6 +1071,10 @@ msgid "Refresh presets"
 msgstr "Ön ayarları yenile"
 
 #: ../contents/ui/configPresets.qml
+msgid "Search presets"
+msgstr ""
+
+#: ../contents/ui/configPresets.qml
 msgid "Built-in"
 msgstr "Yerleşik"
 
@@ -1063,12 +1095,12 @@ msgid "Update preview"
 msgstr "Önizlemeyi güncelle"
 
 #: ../contents/ui/configStockPanelSettings.qml
-msgid "Changing panel position is currently unstable and may cause Plasma to crash when moving panels between non-parallel edges (e.g from top to left)."
-msgstr "Panel konumunu değiştirmek şu anda kararsızdır ve panelleri paralel olmayan kenarlar arasında taşırken (ör. üstten sola) Plasma'nın çökmesine neden olabilir."
+msgid "Changing panel position may cause Plasma to crash when moving panels between perpendicular edges (e.g from top to left)."
+msgstr ""
 
 #: ../contents/ui/configStockPanelSettings.qml
-msgid "Opacity and Screen options require <b>Plasma 6.3</b> or newer.<br>Opacity depends on the current Plasma Theme, for finer control or full transparency use <b>Panel Opacity</b> and <b>Native panel background</b> options in <b>Appearance</b> tab instead."
-msgstr "Opaklık ve Ekran seçenekleri <b>Plasma 6.3</b> veya daha yenisini gerektirir.<br>Opaklık mevcut Plasma Temasına bağlıdır, daha ince kontrol veya tam şeffaflık için bunun yerine <b>Görünüm</b> sekmesindeki <b>Panel Opaklığı</b> ve <b>Yerel panel arka planı</b> seçeneklerini kullanın."
+msgid "Screen option requires <b>Plasma 6.3</b> or newer.<br>Opacity option requires Plasma <b>6.6</b> or newer and depends on the current Plasma Theme. For finer control or full transparency use <b>Panel Opacity</b> and <b>Native panel background</b> options in <b>Appearance</b> tab instead."
+msgstr ""
 
 #: ../contents/ui/configStockPanelSettings.qml
 msgid "Screen"
@@ -1187,40 +1219,34 @@ msgid "Show/Hide"
 msgstr "Göster/Gizle"
 
 #: ../contents/ui/configStockPanelSettings.qml
-msgid "Show:"
-msgstr "Göster:"
+msgid "Hide:"
+msgstr ""
 
 #: ../contents/ui/configStockPanelSettings.qml
-msgid ""
-"WARNING: Use Show/Hide with caution, if you hide the panel and have not configured preset auto-loading or know how to switch presets using D-Bus (or have disabled it), you will have no way to make it visible again without manually removing the configuration or Panel Colorizer, use the command below in terminal/tty then log out or reboot, it will remove the configuration from all Panel Colorizer "
-"instances so make sure to save the others first"
+msgid "Hidden panels are visible in Edit Mode."
 msgstr ""
-"UYARI: Göster/Gizle'yi dikkatli kullanın, paneli gizlerseniz ve otomatik ön ayar yüklemesini yapılandırmadıysanız veya D-Bus kullanarak ön ayarları nasıl değiştireceğinizi bilmiyorsanız (veya devre dışı bıraktıysanız), yapılandırmayı veya Panel Renklendiriciyi manuel olarak kaldırmadan paneli tekrar görünür hale getirmenin hiçbir yolu olmayacaktır. Terminalde/tty'de aşağıdaki komutu kullanıp "
-"oturumu kapatın veya yeniden başlatın; bu işlem yapılandırmayı tüm Panel Renklendirici örneklerinden kaldıracaktır, bu nedenle önce diğerlerini kaydettiğinizden emin olun"
-
-#: ../contents/ui/configStockPanelSettings.qml
-msgid "If you have D-Bus enabled is it recommended that you use that with shortcuts instead. Consult the README to learn more or see the General tab for some examples."
-msgstr "D-Bus etkinse, bunun yerine onu kısayollarla kullanmanız önerilir. Daha fazla bilgi edinmek için README dosyasına başvurun veya bazı örnekler için Genel sekmesine bakın."
-
-#: ../contents/ui/configTextIconFix.qml
-msgid ""
-"Fix text and icon colors/font for widgets where the normal method doesn't work or is reset by the widget.<br> - <strong>Mask</strong>: Force color on SVG icons, useful for symbolic icons.<br> - <strong>Color Effect</strong>: Force color on text and icons using post-processing effect, useful for non-symbolic icons.<br> - <strong>Refresh</strong>: Re-apply color/font at a fixed interval, useful "
-"for widgets that recreate or recolor content themselves.<br>To restore the <strong>Mask<strong> and <strong>Color Effect</strong> disable and restart Plasma or logout."
-msgstr ""
-"Normal yöntemin çalışmadığı veya araç takımı tarafından sıfırlandığı araç takımları için metin ve simge renklerini/yazı tipini düzeltin.<br> - <strong>Maskele</strong>: Sembolik simgeler için yararlı olan SVG simgelerinde rengi zorla.<br> - <strong>Renk Efekti</strong>: Sembolik olmayan simgeler için yararlı olan sonradan işleme (post-processing) efektini kullanarak metin ve simgeler üzerinde "
-"rengi zorla.<br> - <strong>Yenile</strong>: Kendi içeriğini yeniden oluşturan veya yeniden renklendiren araç takımları için yararlı olan sabit bir aralıkla rengi/yazı tipini yeniden uygula.<br><strong>Maskele<strong> ve <strong>Renk Efekti</strong> özelliklerini eski haline getirmek için devre dışı bırakın ve Plasma'yı yeniden başlatın veya oturumu kapatın."
 
 #: ../contents/ui/configTextIconFix.qml
 msgid "Restore default (removes all icon and text fixes)"
 msgstr "Varsayılana geri yükle (tüm simge ve metin düzeltmelerini kaldırır)"
 
 #: ../contents/ui/configTextIconFix.qml
-msgid "Force Text/Icon color"
-msgstr "Metin/Simge rengini zorla"
-
-#: ../contents/ui/configTextIconFix.qml
 msgid "Refresh interval:"
 msgstr "Yenileme aralığı:"
+
+#: ../contents/ui/configTextIconFix.qml
+msgid ""
+"Fix text and icon colors/font for widgets where the normal method doesn't work or is reset by the widget.<br> <strong>Mask</strong>: Force color on SVG icons, useful for symbolic icons.<br><strong>Color Effect</strong>: Force color on text and icons using post-processing effect, useful for non-symbolic icons.<br><strong>Refresh</strong>: Re-apply color/font at a fixed interval, useful for "
+"widgets that recreate or recolor content themselves.<br><strong>Keep original</strong>: Do not change the text/icon color, useful for widgets that manage their own colors."
+msgstr ""
+
+#: ../contents/ui/configTextIconFix.qml
+msgid "Apply the changes and restart plasmashell for changes to take full effect."
+msgstr ""
+
+#: ../contents/ui/configTextIconFix.qml
+msgid "Restart plasmashell"
+msgstr ""
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "Add new"
@@ -1231,16 +1257,16 @@ msgid "Sort"
 msgstr "Sırala"
 
 #: ../contents/ui/configTrayIconsReplacer.qml
-msgid "Replace System Tray icons with icons from the current icon theme or a local file. The built-in rules icons are part of <a href=\"https://github.com/PapirusDevelopmentTeam/papirus-icon-theme\">Papirus icon theme</a>."
-msgstr "Sistem Tepsisi simgelerini mevcut simge temasından veya yerel bir dosyadan gelen simgelerle değiştirin. Yerleşik kural simgeleri <a href=\"https://github.com/PapirusDevelopmentTeam/papirus-icon-theme\">Papirus simge temasının</a> bir parçasıdır."
+msgid "Replace System Tray icons with icons from the current icon theme or a local file. The built-in rules icons are part of <a href=\"%1\">Papirus icon theme</a>."
+msgstr ""
 
 #: ../contents/ui/configTrayIconsReplacer.qml
-msgid "C++ plugin not found, this feature will not work. Install the plugin and reboot or restart plasmashell to be able to use it <a href=\"https://github.com/luisbocanegra/plasma-panel-colorizer?tab=readme-ov-file#manually\">Install instructions</a>."
-msgstr "C++ eklentisi bulunamadı, bu özellik çalışmayacaktır. Eklentiyi kurun ve kullanabilmek için yeniden başlatın veya plasmashell'i yeniden başlatın <a href=\"https://github.com/luisbocanegra/plasma-panel-colorizer?tab=readme-ov-file#manually\">Kurulum talimatları</a>."
+msgid "C++ plugin not found, this feature will not work. Install the plugin and reboot or restart plasmashell to be able to use it <a href=\"%1\">Install instructions</a>."
+msgstr ""
 
 #: ../contents/ui/configTrayIconsReplacer.qml
-msgid "The installed version of the C++ plugin doesn't support this feature, update the plugin and reboot or restart plasmashell to be able to use it <a href=\"https://github.com/luisbocanegra/plasma-panel-colorizer?tab=readme-ov-file#manually\">Install instructions</a>."
-msgstr "C++ eklentisinin kurulu sürümü bu özelliği desteklemiyor, eklentiyi güncelleyin ve kullanabilmek için yeniden başlatın veya plasmashell'i yeniden başlatın <a href=\"https://github.com/luisbocanegra/plasma-panel-colorizer?tab=readme-ov-file#manually\">Kurulum talimatları</a>."
+msgid "The installed version of the C++ plugin doesn't support this feature, update the plugin and reboot or restart plasmashell to be able to use it <a href=\"%1\">Install instructions</a>."
+msgstr ""
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "Log icon changes:"
@@ -1261,6 +1287,26 @@ msgstr "Göster"
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "How to use"
 msgstr "Nasıl kullanılır"
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "1. Enable <b>Log icon changes</b> above<br>2. Run <b>journalctl -f</b> from terminal<br>3. Hover the System tray entry or trigger an icon change<br>4. Copy one of the properties: icon SHA1, icon name, name or title<br>5. Add a new rule with the matching property you choose and specify the replacement icon name or file"
+msgstr ""
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "<b>Note</b>: There are some rules without icon as there was no matching one in Papirus, you can override those with your own icons by copying the rule to <b>User Replacements</b>"
+msgstr ""
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "<b>Note</b>: Some applications like Signal are missing accumulated notification icons, contribution of missing icons via GitHub pull request or issue is very welcome, please do so by providing the the description + icon SHA1/icon name/title/name + icon-name from Papirus (panel/status icons only if no matching icon exists, otherwise it can be omitted)"
+msgstr ""
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "<b>Note</b>: Matching properties (especially the SHA1) may change when applications get updated, rules will need to be updated when that happens."
+msgstr ""
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "<b>Note</b>: Plasma widgets in the system tray are not supported by this feature as widgets provide their own visual content and logic."
+msgstr ""
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "Built-in Rules (read only)"
@@ -1317,8 +1363,8 @@ msgid "Copy to User Rules"
 msgstr "Kullanıcı Kurallarına Kopyala"
 
 #: ../contents/ui/configTrayIconsReplacer.qml
-msgid "Copy rule"
-msgstr "Kuralı kopyala"
+msgid "Duplicate rule"
+msgstr ""
 
 #: ../contents/ui/configWidgetIslands.qml
 msgid "Create widget islands by placing separator widgets around them."
@@ -1365,12 +1411,81 @@ msgid "Disable customization from separator widgets"
 msgstr "Ayırıcı araç takımlarından özelleştirmeyi devre dışı bırak"
 
 #: ../contents/ui/main.qml
+msgid "This widget must be placed in a panel to work!"
+msgstr ""
+
+#: ../contents/ui/main.qml
 msgid "Hide widget (visible in panel Edit Mode)"
 msgstr "Araç takımını gizle (panel Düzenleme Modunda görünür)"
 
 #: ../contents/ui/main.qml
 msgid "A Plasmashell restart is required to remove all the modifications made by %1. Run systemctl restart --user plasma-plasmashell or log out and log back in."
 msgstr ""
+
+#~ msgid "Change element appearance based on their state, configuration is stacked on top of the current appearance"
+#~ msgstr "Ögelerin görünümlerini durumlarına göre değiştirin, yapılandırma mevcut görünümün üzerine eklenir"
+
+#~ msgid "Tray widgets"
+#~ msgstr "Tepsi araç takımları"
+
+#~ msgid "Part of the panel on which the options below will be applied."
+#~ msgstr "Aşağıdaki seçeneklerin uygulanacağı panel bölümü."
+
+#~ msgid "Blacklist widgets to keep their default appearance. A logout may be required for some widgets to fully restore their default appearance."
+#~ msgstr "Araç takımlarını varsayılan görünümlerinde tutmak için kara listeye alın. Bazı araç takımlarının varsayılan görünümünü tamamen geri yüklemek için oturumu kapatmak gerekebilir."
+
+#~ msgid "Changing panel position is currently unstable and may cause Plasma to crash when moving panels between non-parallel edges (e.g from top to left)."
+#~ msgstr "Panel konumunu değiştirmek şu anda kararsızdır ve panelleri paralel olmayan kenarlar arasında taşırken (ör. üstten sola) Plasma'nın çökmesine neden olabilir."
+
+#~ msgid "Opacity and Screen options require <b>Plasma 6.3</b> or newer.<br>Opacity depends on the current Plasma Theme, for finer control or full transparency use <b>Panel Opacity</b> and <b>Native panel background</b> options in <b>Appearance</b> tab instead."
+#~ msgstr "Opaklık ve Ekran seçenekleri <b>Plasma 6.3</b> veya daha yenisini gerektirir.<br>Opaklık mevcut Plasma Temasına bağlıdır, daha ince kontrol veya tam şeffaflık için bunun yerine <b>Görünüm</b> sekmesindeki <b>Panel Opaklığı</b> ve <b>Yerel panel arka planı</b> seçeneklerini kullanın."
+
+#~ msgid "Show:"
+#~ msgstr "Göster:"
+
+#~ msgid ""
+#~ "WARNING: Use Show/Hide with caution, if you hide the panel and have not configured preset auto-loading or know how to switch presets using D-Bus (or have disabled it), you will have no way to make it visible again without manually removing the configuration or Panel Colorizer, use the command below in terminal/tty then log out or reboot, it will remove the configuration from all Panel "
+#~ "Colorizer instances so make sure to save the others first"
+#~ msgstr ""
+#~ "UYARI: Göster/Gizle'yi dikkatli kullanın, paneli gizlerseniz ve otomatik ön ayar yüklemesini yapılandırmadıysanız veya D-Bus kullanarak ön ayarları nasıl değiştireceğinizi bilmiyorsanız (veya devre dışı bıraktıysanız), yapılandırmayı veya Panel Renklendiriciyi manuel olarak kaldırmadan paneli tekrar görünür hale getirmenin hiçbir yolu olmayacaktır. Terminalde/tty'de aşağıdaki komutu kullanıp "
+#~ "oturumu kapatın veya yeniden başlatın; bu işlem yapılandırmayı tüm Panel Renklendirici örneklerinden kaldıracaktır, bu nedenle önce diğerlerini kaydettiğinizden emin olun"
+
+#~ msgid "If you have D-Bus enabled is it recommended that you use that with shortcuts instead. Consult the README to learn more or see the General tab for some examples."
+#~ msgstr "D-Bus etkinse, bunun yerine onu kısayollarla kullanmanız önerilir. Daha fazla bilgi edinmek için README dosyasına başvurun veya bazı örnekler için Genel sekmesine bakın."
+
+#~ msgid "Force Text/Icon color"
+#~ msgstr "Metin/Simge rengini zorla"
+
+#~ msgid "<strong>Odd spacing</strong> values will be automatically converted to <strong>evens</strong> if <strong>Widget Islands</strong> feature is used."
+#~ msgstr "<strong>Araç Takımı Adaları</strong> özelliği kullanılırsa <strong>Tek (odd) boşluk</strong> değerleri otomatik olarak <strong>çift (even)</strong> değerlere dönüştürülür."
+
+#~ msgid ""
+#~ "Fix text and icon colors/font for widgets where the normal method doesn't work or is reset by the widget.<br> - <strong>Mask</strong>: Force color on SVG icons, useful for symbolic icons.<br> - <strong>Color Effect</strong>: Force color on text and icons using post-processing effect, useful for non-symbolic icons.<br> - <strong>Refresh</strong>: Re-apply color/font at a fixed interval, "
+#~ "useful for widgets that recreate or recolor content themselves.<br>To restore the <strong>Mask<strong> and <strong>Color Effect</strong> disable and restart Plasma or logout."
+#~ msgstr ""
+#~ "Normal yöntemin çalışmadığı veya araç takımı tarafından sıfırlandığı araç takımları için metin ve simge renklerini/yazı tipini düzeltin.<br> - <strong>Maskele</strong>: Sembolik simgeler için yararlı olan SVG simgelerinde rengi zorla.<br> - <strong>Renk Efekti</strong>: Sembolik olmayan simgeler için yararlı olan sonradan işleme (post-processing) efektini kullanarak metin ve simgeler "
+#~ "üzerinde rengi zorla.<br> - <strong>Yenile</strong>: Kendi içeriğini yeniden oluşturan veya yeniden renklendiren araç takımları için yararlı olan sabit bir aralıkla rengi/yazı tipini yeniden uygula.<br><strong>Maskele<strong> ve <strong>Renk Efekti</strong> özelliklerini eski haline getirmek için devre dışı bırakın ve Plasma'yı yeniden başlatın veya oturumu kapatın."
+
+#~ msgid "Use an integer when using <strong>Widget Islands</strong> to avoid rendering issues! <a href=\"https://github.com/luisbocanegra/plasma-panel-colorizer/issues/64\">See #64</a>"
+#~ msgstr "Oluşturma (rendering) sorunlarını önlemek için <strong>Araç Takımı Adaları</strong> kullanırken bir tam sayı (integer) kullanın! <a href=\"https://github.com/luisbocanegra/plasma-panel-colorizer/issues/64\">Bkz: #64</a>"
+
+#~ msgid "If you enjoy using the plugin please consider sponsoring or donating so I can dedicate more time to maintain and improve this and <a href=\"https://github.com/luisbocanegra?tab=repositories&q=&type=source&language=&sort=stargazers\">my other projects</a>."
+#~ msgstr "Eğer eklentiyi kullanmaktan keyif alıyorsanız, lütfen buna ve <a href=\"https://github.com/luisbocanegra?tab=repositories&q=&type=source&language=&sort=stargazers\">diğer projelerime</a> bakım yapmak ve geliştirmek için daha fazla zaman ayırabilmem için sponsor olmayı veya bağış yapmayı düşünün."
+
+#~ msgid "Not getting the expected result? Make sure you're editing the correct element.<br>Custom blur not working? Try reinstalling/rebuilding the C++ plugin using the latest source, <a href=\"https://github.com/luisbocanegra/plasma-panel-colorizer#build-from-source-with-c-plugin\">see instructions</a>."
+#~ msgstr "Beklenen sonucu alamıyor musunuz? Doğru ögeyi düzenlediğinizden emin olun.<br>Özel bulanıklık çalışmıyor mu? En son kaynağı kullanarak C++ eklentisini yeniden yüklemeyi/oluşturmayı deneyin, <a href=\"https://github.com/luisbocanegra/plasma-panel-colorizer#build-from-source-with-c-plugin\">talimatlara bakın</a>."
+
+#~ msgid "Replace System Tray icons with icons from the current icon theme or a local file. The built-in rules icons are part of <a href=\"https://github.com/PapirusDevelopmentTeam/papirus-icon-theme\">Papirus icon theme</a>."
+#~ msgstr "Sistem Tepsisi simgelerini mevcut simge temasından veya yerel bir dosyadan gelen simgelerle değiştirin. Yerleşik kural simgeleri <a href=\"https://github.com/PapirusDevelopmentTeam/papirus-icon-theme\">Papirus simge temasının</a> bir parçasıdır."
+
+#~ msgid "C++ plugin not found, this feature will not work. Install the plugin and reboot or restart plasmashell to be able to use it <a href=\"https://github.com/luisbocanegra/plasma-panel-colorizer?tab=readme-ov-file#manually\">Install instructions</a>."
+#~ msgstr "C++ eklentisi bulunamadı, bu özellik çalışmayacaktır. Eklentiyi kurun ve kullanabilmek için yeniden başlatın veya plasmashell'i yeniden başlatın <a href=\"https://github.com/luisbocanegra/plasma-panel-colorizer?tab=readme-ov-file#manually\">Kurulum talimatları</a>."
+
+#~ msgid "The installed version of the C++ plugin doesn't support this feature, update the plugin and reboot or restart plasmashell to be able to use it <a href=\"https://github.com/luisbocanegra/plasma-panel-colorizer?tab=readme-ov-file#manually\">Install instructions</a>."
+#~ msgstr "C++ eklentisinin kurulu sürümü bu özelliği desteklemiyor, eklentiyi güncelleyin ve kullanabilmek için yeniden başlatın veya plasmashell'i yeniden başlatın <a href=\"https://github.com/luisbocanegra/plasma-panel-colorizer?tab=readme-ov-file#manually\">Kurulum talimatları</a>."
+
+#~ msgid "Copy rule"
+#~ msgstr "Kuralı kopyala"
 
 #~ msgid "A Plasmashell restart is required to remove all the modifications made by %1. Run journalctl restart --user plasma-plasmashell or log out and log back in."
 #~ msgstr "%1 tarafından yapılan tüm değişiklikleri kaldırmak için Plasmashell'in yeniden başlatılması gerekir. journalctl restart --user plasma-plasmashell komutunu çalıştırın veya oturumu kapatıp tekrar açın."
