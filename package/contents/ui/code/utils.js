@@ -958,15 +958,19 @@ function applyFgColor(
     wRecolorCfg,
     fgColorModified,
     fontCfg,
+    fgActive,
 ) {
     let count = 0;
     let maxDepth = depth;
     const forceMask = wRecolorCfg?.method?.mask ?? false;
     const forceEffect = wRecolorCfg?.method?.multiEffect ?? false;
+    const targetTypes = [Text, ToolButton, Label, Canvas, Kirigami.Icon];
 
     for (var i = 0; i < target.visibleChildren.length; i++) {
         var child = target.visibleChildren[i];
-        let targetTypes = [Text, ToolButton, Label, Canvas, Kirigami.Icon];
+        if (child.luisbocanegraPanelColorizerBgManaged) {
+            continue;
+        }
         if (
             targetTypes.some(function (type) {
                 return child instanceof type;
@@ -979,12 +983,13 @@ function applyFgColor(
             if (fgColorModified && "color" in child) {
                 child.color = newColor;
             }
-            if (child.Kirigami?.Theme) {
-                child.Kirigami.Theme.textColor = newColor;
-                child.Kirigami.Theme.colorSet =
-                    main.Kirigami.Theme[fgColorCfg.systemColorSet];
+            if (fgColorModified && child.Kirigami?.Theme) {
+                child.Kirigami.Theme.textColor = fgActive ? newColor : undefined;
+                if (fgActive) {
+                    child.Kirigami.Theme.colorSet =
+                        main.Kirigami.Theme[fgColorCfg.systemColorSet];
+                }
             }
-
             if ("isMask" in child && forceMask) {
                 child.isMask = true;
             }
@@ -1041,6 +1046,7 @@ function applyFgColor(
                 wRecolorCfg,
                 fgColorModified,
                 fontCfg,
+                fgActive,
             );
             count += result.count;
             if (result.depth > maxDepth) {
