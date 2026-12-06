@@ -55,7 +55,7 @@ msgstr "全域覆寫"
 
 #: ../contents/config/config.qml
 msgid "Text/Icon Color Fixes"
-msgstr ""
+msgstr "文字/圖示色彩修正"
 
 #: ../contents/config/config.qml
 msgid "Blacklist Widgets"
@@ -95,7 +95,7 @@ msgstr "找不到面板，此元件須要被放置在面板中才能運作"
 
 #: ../contents/ui/components/FontFamilyChooser.qml
 msgid "Search fonts"
-msgstr ""
+msgstr "搜尋字型"
 
 #: ../contents/ui/components/FormBorder.qml ../contents/ui/components/FormWidgetSettings.qml
 msgid "Border"
@@ -115,7 +115,7 @@ msgstr "寬度："
 
 #: ../contents/ui/components/FormBorder.qml
 msgid "Use an integer when using <strong>Widget Islands</strong> to avoid rendering issues! See <a href=\"%1\">#64</a>."
-msgstr ""
+msgstr "當使用 <strong>元件島</strong> 時，使用整數來避免算繪問題! 請見 <a href=\"%1\">#64</a>."
 
 #: ../contents/ui/components/FormBorder.qml
 msgid "Custom widths:"
@@ -339,7 +339,7 @@ msgstr "停用以使面板完全透明，並移除對比和模糊效果"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "⚠️ Disabling this breaks the panel clickable area and applet dialogs positioning when the panel is in floating mode! See <a href=\"%1\">#80</a>."
-msgstr ""
+msgstr "停用此選項會造成浮動模式下面板的可點擊區域和小程式對話框的位置異常！ 請見 <a href=\"%1\">#80</a>."
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "The shadow from the Plasma theme"
@@ -375,15 +375,15 @@ msgstr "較寬的彈出按鈕："
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Make the System Tray expand button use the same size as the other tray items"
-msgstr ""
+msgstr "使系統匣的彈出按鈕與系統匣中其他的物件有相同的尺寸"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Custom cell height:"
-msgstr ""
+msgstr "自訂單元高度："
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Custom cell width:"
-msgstr ""
+msgstr "自動單元寬度："
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Force floating applets"
@@ -399,31 +399,31 @@ msgstr "當面板不是浮動狀態的時候，移除自訂的背景圓角和邊
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Resize panel length when panel enters/exits floating state (instead of just moving)"
-msgstr ""
+msgstr "當面板進入/退出浮動狀態時，重新調整面板長度(並非單純移動)"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Hide panel:"
-msgstr ""
+msgstr "隱藏面板："
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "When there are no widgets visible"
-msgstr ""
+msgstr "當沒有可見的元件時"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Distance from screen edge:"
-msgstr ""
+msgstr "與畫面邊緣的距離："
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Plasma 6.4 and newer only supports adjacent panels in the same screen edge, if two or more panels share the same space they will overlap.<br>By increasing this distance you can avoid that, simulating a stacked layout. Works best with panels that can hide."
-msgstr ""
+msgstr "Plasma 6.4 以上版本僅支援相鄰面板並排在同一個畫面邊緣，若多個面板共用同個空間，他們就會重疊。<br>可以透過增加距離來避免重疊，模擬出堆疊的佈局。與可隱藏的面板一起使用效果最佳。"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Requires a Wayland session."
-msgstr ""
+msgstr "需要 Wayland session。"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "C++ plugin not found. Install the plugin and restart plasmashell to use this feature. See <a href=\"%1\">install instructions</a>."
-msgstr ""
+msgstr "找不到 C++ 外掛。安裝外掛並重新啟動 plasmashell 後可使用此功能。 請見 <a href=\"%1\">安裝指南</a>。"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Customization"
@@ -455,7 +455,7 @@ msgstr "忙碌中"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Change element appearance based on their state, configuration is stacked on top of the Normal appearance"
-msgstr ""
+msgstr "根據元素當下的狀態來變更其外觀，此設定會疊加在一般外觀上"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Blur custom background (Beta)"
@@ -467,7 +467,7 @@ msgstr "在自訂背景後繪製模糊遮罩。<br><strong>必須啟用原生背
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "C++ plugin not found, this feature will not work. Install the plugin and reboot or restart plasmashell to be able to use it. See <a href=\"%1\">install instructions</a>."
-msgstr ""
+msgstr "找不到 C++ 外掛，無法使用此功能。安裝外掛並重新啟動系統或 plasmashell 後可使用此功能。 請見 <a href=\"%1\">安裝指南</a>."
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Clipping (Experimental)"
@@ -475,7 +475,7 @@ msgstr "裁切(實驗性)"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Clip the widget content to the custom background radius.<br>Clipping widgets against the panel is not supported yet, see <a href=\"%1\">#275</a>."
-msgstr ""
+msgstr "按照自訂背景的圓角半徑裁切元件內容。<br>目前不支援按照面板來裁切元件，請見 <a href=\"%1\">#275</a>."
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Shape"
@@ -491,11 +491,11 @@ msgstr "間距："
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "<strong>Odd spacing</strong> value will be automatically converted to <strong>even</strong> when <strong>Widget Islands</strong> feature is used."
-msgstr ""
+msgstr "當使用<strong>元件島</strong>功能時，<strong>奇數</strong>的間距數值會自動被轉成<strong>偶數</strong>。"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Spacing of 0 on Plasma 6.8.2 and older may cause plasmashell to freeze when dragging things on it outside of edit mode, see <a href=\"%1\">#593</a>."
-msgstr ""
+msgstr "在 Plasma 6.8.2 及更低的版本，間距為 0 會導致在非編輯模式下拖曳物件時讓 plasmashell 凍結，請見  <a href=\"%1\">#593</a>。"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Custom font:"
@@ -683,7 +683,7 @@ msgstr "感謝您使用 %1!"
 
 #: ../contents/ui/components/SupportMe.qml
 msgid "Consider sponsoring or donating to support the continued maintenance of this and <a href=\"%1\">my other projects</a>."
-msgstr ""
+msgstr "考慮贊助或捐贈，以支援持續維護此專案和<a href=\"%1\">我的其他專案</a>。"
 
 #: ../contents/ui/components/SupportMe.qml
 msgid "You can also"
@@ -711,7 +711,7 @@ msgstr "黑名單"
 
 #: ../contents/ui/components/WidgetCardConfig.qml
 msgid "Clear"
-msgstr ""
+msgstr "清除"
 
 #: ../contents/ui/components/WidgetCardConfig.qml
 msgid "Add"
@@ -731,7 +731,7 @@ msgstr "刪除"
 
 #: ../contents/ui/components/WidgetCardTextIconFixes.qml
 msgid "Keep original"
-msgstr ""
+msgstr "保持原樣"
 
 #: ../contents/ui/components/WidgetCardTextIconFixes.qml
 msgid "Mask"
@@ -747,7 +747,7 @@ msgstr "重整"
 
 #: ../contents/ui/configAppearance.qml
 msgid "Not getting the expected result? Make sure you're editing the correct element.<br>Custom blur not working? Try reinstalling/rebuilding the C++ plugin using the latest source, <a href=\"%1\">see instructions</a>."
-msgstr ""
+msgstr "沒有得到預期的結果嗎？請確定您在編輯正確的元素。<br>自訂模糊無效嗎？請嘗試用最新版的原始碼來重新安裝 C++外掛，<a href=\"%1\">請參考指南</a>。"
 
 #: ../contents/ui/configAppearance.qml
 msgid "Restore default (removes all customizations)"
@@ -763,11 +763,11 @@ msgstr "元件"
 
 #: ../contents/ui/configAppearance.qml
 msgid "Tray Widgets"
-msgstr ""
+msgstr "系統匣元件"
 
 #: ../contents/ui/configBlacklistWidgets.qml
 msgid "Blacklist widgets to exclude them from customization. A logout may be required for some widgets to fully restore their original appearance."
-msgstr ""
+msgstr "將元件加入黑名單以將其排除在自定義之外。可能需要登出才能使某些元件完全還原成它的預設外觀。"
 
 #: ../contents/ui/configBlacklistWidgets.qml ../contents/ui/configTrayIconsReplacer.qml
 msgid "Remove all"
@@ -775,7 +775,7 @@ msgstr "移除全部"
 
 #: ../contents/ui/configBlacklistWidgets.qml
 msgid "Blacklist spacers"
-msgstr ""
+msgstr "將間隔器加入黑名單"
 
 #: ../contents/ui/configGeneral.qml
 msgid "Hide widget:"
@@ -1071,7 +1071,7 @@ msgstr "重整預設集"
 
 #: ../contents/ui/configPresets.qml
 msgid "Search presets"
-msgstr ""
+msgstr "搜尋預設集"
 
 #: ../contents/ui/configPresets.qml
 msgid "Built-in"
@@ -1095,11 +1095,11 @@ msgstr "更新預覽"
 
 #: ../contents/ui/configStockPanelSettings.qml
 msgid "Changing panel position may cause Plasma to crash when moving panels between perpendicular edges (e.g from top to left)."
-msgstr ""
+msgstr "更動面板位置可能導致 Plasma 掛掉，當面板在兩個垂直邊之間移動時(例如上方和左邊)，。"
 
 #: ../contents/ui/configStockPanelSettings.qml
 msgid "Screen option requires <b>Plasma 6.3</b> or newer.<br>Opacity option requires Plasma <b>6.6</b> or newer and depends on the current Plasma Theme. For finer control or full transparency use <b>Panel Opacity</b> and <b>Native panel background</b> options in <b>Appearance</b> tab instead."
-msgstr ""
+msgstr "螢幕選項需要 <b>Plasma 6.3</b> 或是更新的版本。<br>不透明度選項需要 <b>6.6</b> 或是更新的版本且取決於目前的 Plasma 主題。如需更精細的控制，或是完全透明，請使用 <b>外觀</b> 分頁中的 <b>面板不透明度</b> 和 <b>原生面板背景</b> 選項。"
 
 #: ../contents/ui/configStockPanelSettings.qml
 msgid "Screen"
@@ -1219,11 +1219,11 @@ msgstr "顯示/隱藏"
 
 #: ../contents/ui/configStockPanelSettings.qml
 msgid "Hide:"
-msgstr ""
+msgstr "隱藏"
 
 #: ../contents/ui/configStockPanelSettings.qml
 msgid "Hidden panels are visible in Edit Mode."
-msgstr ""
+msgstr "被隱藏的面板在編輯模式中可見。"
 
 #: ../contents/ui/configTextIconFix.qml
 msgid "Restore default (removes all icon and text fixes)"
@@ -1238,14 +1238,15 @@ msgid ""
 "Fix text and icon colors/font for widgets where the normal method doesn't work or is reset by the widget.<br> <strong>Mask</strong>: Force color on SVG icons, useful for symbolic icons.<br><strong>Color Effect</strong>: Force color on text and icons using post-processing effect, useful for non-symbolic icons.<br><strong>Refresh</strong>: Re-apply color/font at a fixed interval, useful for "
 "widgets that recreate or recolor content themselves.<br><strong>Keep original</strong>: Do not change the text/icon color, useful for widgets that manage their own colors."
 msgstr ""
+"用於在一般的設定方式無效或是元件本身將其重設的情況下，修正元件文字和圖示的顏色/字型。，<br><strong>遮蔽</strong>：在 SVG 圖示上強制上色，適用於符號圖示。<br><strong>色彩效果</strong>：以後製效果對文字和圖示強制上色，適用於非符號圖示。<br><strong>重整</strong>：以一個固定間隔時間重複套用顏色/字型，適用於元件會自行重建或是自行重新上色的情況。<br><strong>保持原樣</strong>：不要變更文字/圖示的顏色，適用於元件自行管理顏色的狀況。"
 
 #: ../contents/ui/configTextIconFix.qml
 msgid "Apply the changes and restart plasmashell for changes to take full effect."
-msgstr ""
+msgstr "套用變更並重新啟動 plasmashell 使變更完全生效。"
 
 #: ../contents/ui/configTextIconFix.qml
 msgid "Restart plasmashell"
-msgstr ""
+msgstr "重新啟動 plasmashell"
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "Add new"
@@ -1257,15 +1258,15 @@ msgstr "排序"
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "Replace System Tray icons with icons from the current icon theme or a local file. The built-in rules icons are part of <a href=\"%1\">Papirus icon theme</a>."
-msgstr ""
+msgstr "使用目前圖示主題中的圖示，或是本機檔案來替換系統匣圖示。內建規則中使用的圖示來自<a href=\"%1\">Papirus 圖示主題</a>。"
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "C++ plugin not found, this feature will not work. Install the plugin and reboot or restart plasmashell to be able to use it <a href=\"%1\">Install instructions</a>."
-msgstr ""
+msgstr "找不到 C++ 外掛，無法使用此功能。安裝外掛並重新系統或是 plasmashell 後可使用此功能。<a href=\"%1\">安裝指南</a>。"
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "The installed version of the C++ plugin doesn't support this feature, update the plugin and reboot or restart plasmashell to be able to use it <a href=\"%1\">Install instructions</a>."
-msgstr ""
+msgstr "已安裝的 C++ 外掛不支援此功能，需要更新外掛並重新啟動系統或 plasmashell 才能使用此功能。<a href=\"%1\">安裝指南</a>。"
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "Log icon changes:"
@@ -1289,23 +1290,23 @@ msgstr "如何使用"
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "1. Enable <b>Log icon changes</b> above<br>2. Run <b>journalctl -f</b> from terminal<br>3. Hover the System tray entry or trigger an icon change<br>4. Copy one of the properties: icon SHA1, icon name, name or title<br>5. Add a new rule with the matching property you choose and specify the replacement icon name or file"
-msgstr ""
+msgstr "1. 啟用上方的 <b>紀錄圖示變更</b><br>2. 在終端機執行 <b>journalctl -f</b>3. 將游標放到系統匣項目上，或是觸發一次圖示變更<br>4. 複製其中一屬性：圖示的 SHA1、圖示名稱、名稱或是標題<br>5. 新增一項規則，填上剛才複製的屬性，並指定替換的圖示名稱和檔案"
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "<b>Note</b>: There are some rules without icon as there was no matching one in Papirus, you can override those with your own icons by copying the rule to <b>User Replacements</b>"
-msgstr ""
+msgstr "<b>注意</b>：有些規則沒有圖示，因為 Papirus 中沒有對應的項目。可以將規則複製到<b>使用者規則</b>，並用自己的圖示覆蓋"
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "<b>Note</b>: Some applications like Signal are missing accumulated notification icons, contribution of missing icons via GitHub pull request or issue is very welcome, please do so by providing the the description + icon SHA1/icon name/title/name + icon-name from Papirus (panel/status icons only if no matching icon exists, otherwise it can be omitted)"
-msgstr ""
+msgstr "<b>注意</b>：有些應用程式（如Signal）缺乏累計通知的圖示，歡迎透過 Github Pull reuqest 或是 issue 的方式貢獻缺少的圖示，請提供描述和圖示的 SHA1/圖示名稱/標題/名稱，以及 Papirus 中的圖示名稱（面板/狀態圖示只有在缺少符合的圖示時再提供，否則可以忽略）"
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "<b>Note</b>: Matching properties (especially the SHA1) may change when applications get updated, rules will need to be updated when that happens."
-msgstr ""
+msgstr "<b>注意</b>：符合的屬性（特別是是 SHA1）可能會隨應用程式更新而有變化，屆時會需要更新對應的規則"
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "<b>Note</b>: Plasma widgets in the system tray are not supported by this feature as widgets provide their own visual content and logic."
-msgstr ""
+msgstr "<b>注意</b>：此功能不支援系統匣中的 Plasma 元件，因為這種元件有自己的視覺內容和邏輯"
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "Built-in Rules (read only)"
@@ -1363,53 +1364,54 @@ msgstr "複製到使用者規則"
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "Duplicate rule"
-msgstr ""
+msgstr "複製規則"
 
 #: ../contents/ui/configWidgetIslands.qml
 msgid "Create widget islands by placing separator widgets around them."
-msgstr ""
+msgstr "在兩側放置分隔元件以建立元件島。"
 
 #: ../contents/ui/configWidgetIslands.qml
 msgid "<strong>How to use</strong><br>1. Add the widget that will act as islands separator to the panel(by default the Plasma's Panel Spacer widget will be used)<br>2. Select the separator widget below<br>3. Add as many separators as you need and move them to create islands."
-msgstr ""
+msgstr "<strong>如何使用</strong><br>1. 將元件島的分隔元件加入面板（預設用Plasma 的面板間隔器）<br>2. 在下方選擇分隔元件。<br>3. 新增所需數量的分隔元件，並移動它們以建立元件島。"
 
 #: ../contents/ui/configWidgetIslands.qml
 msgid "<strong>Notes</strong><br>- Widget custom background or border is required for this option to have a visible effect.<br>- If the widgets in your panel have different thickness, add margins to the widgets custom background in the Appearance tab."
-msgstr ""
+msgstr "<strong>注意</strong><br>- 需要設定元件的自訂背景或是邊框，此項才會有可見的效果。<br>- 若面板中的元件有不同的厚度，請於外觀分頁為元件的自訂背景加上外距。"
 
 #: ../contents/ui/configWidgetIslands.qml
 msgid "<strong>Need a separator widget?</strong><br>- <a href=\"%1\">Panel Colorizer Islands Separator</a> visible only in Edit Mode.<br>- <a href=\"%2\">Advanced Separator</a> always visible and configurable."
-msgstr ""
+msgstr "<strong>需要分隔元件嗎？</strong><br>- <a href=\"%1\">Panel Colorizer Islands Separator</a> 僅在編輯模式下可見。<br>- <a href=\"%2\">Advanced Separator</a> 永遠可見且可設定。"
 
 #: ../contents/ui/configWidgetIslands.qml
 msgid "Separator widget:"
-msgstr ""
+msgstr "分隔元件："
 
 #: ../contents/ui/configWidgetIslands.qml
 msgid "Select the widget that will act as separator for the islands.<br><br>Note that the separator widget itself does not need to be visible for it to work, so you can use an invisible spacer/separator for example."
-msgstr ""
+msgstr "選擇元件來作為分隔元件。<br><br>分隔元件本身不需要可見，例如不可見的間隔器(spacer)或是分隔器(separator)。"
 
 #: ../contents/ui/configWidgetIslands.qml
 msgid "Require two separators per island:"
-msgstr ""
+msgstr "每個元件島需要兩個分隔元件："
 
 #: ../contents/ui/configWidgetIslands.qml
 msgid ""
 "Always require two separators for a group of widgets to become an island. By default, an arrangement of<br>%1 creates two islands.<br><br>Enabling this option makes it so that islands do not share separators, so for example an arrangement of<br>%2 is required to create two islands.<br><br>Enable this if your islands separator is not a panel spacer and you want to explicitly define the start and "
 "end of each island."
 msgstr ""
+"一組元件必須要有兩個分隔元件才能成為一個島。 預設情況下，<br>%1 的排列會組成兩個島。<br><br>啟用此選項使得兩個島之間不會共用分隔元件，例如 <br>%2 的排列才會組成兩個島。<br><br>若分隔元件不是選用間隔器，且希望明確定義每個島的起點和終點，請勾選此項。"
 
 #: ../contents/ui/configWidgetIslands.qml
 msgid "Blacklist separator widgets:"
-msgstr ""
+msgstr "將分隔元件加入黑名單："
 
 #: ../contents/ui/configWidgetIslands.qml
 msgid "Disable customization from separator widgets"
-msgstr ""
+msgstr "停用分隔元件的自定義"
 
 #: ../contents/ui/main.qml
 msgid "This widget must be placed in a panel to work!"
-msgstr ""
+msgstr "此元件必須被放到面板中才能運作！"
 
 #: ../contents/ui/main.qml
 msgid "Hide widget (visible in panel Edit Mode)"
@@ -1417,7 +1419,7 @@ msgstr "隱藏元件 (在面板設定模式下可見)"
 
 #: ../contents/ui/main.qml
 msgid "A Plasmashell restart is required to remove all the modifications made by %1. Run systemctl restart --user plasma-plasmashell or log out and log back in."
-msgstr ""
+msgstr "需要重新啟動 Plasmashell 以移除所有 %1 帶來的變更。執行 systemctl restart --user plasma-plasmashell 或是登出並重新登入。"
 
 #~ msgid "Change element appearance based on their state, configuration is stacked on top of the current appearance"
 #~ msgstr "根據元素當下的狀態來變更其外觀，此設定會疊加在當下的外觀上"
@@ -1519,7 +1521,7 @@ msgstr ""
 #~ msgstr "找不到 C++ 外掛，無法使用此功能。安裝外掛並重新系統或是 plasmashell 後可使用此功能。"
 
 #~ msgid "Plugin install instructions"
-#~ msgstr "外掛安裝指引"
+#~ msgstr "外掛安裝指南"
 
 #~ msgid ""
 #~ "WARNING: Use Show/Hide with caution, if you hide the panel and have not configured preset auto-loading or know how to switch presets using D-Bus (or have disabled it), you will have no way to make it visible again without manually removing the configuration or Panel Colorizer, use the command below in terminal/tty then log out or reboot, it will renove the configuration from all Panel "
