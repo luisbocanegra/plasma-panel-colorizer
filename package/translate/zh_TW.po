@@ -1238,7 +1238,8 @@ msgid ""
 "Fix text and icon colors/font for widgets where the normal method doesn't work or is reset by the widget.<br> <strong>Mask</strong>: Force color on SVG icons, useful for symbolic icons.<br><strong>Color Effect</strong>: Force color on text and icons using post-processing effect, useful for non-symbolic icons.<br><strong>Refresh</strong>: Re-apply color/font at a fixed interval, useful for "
 "widgets that recreate or recolor content themselves.<br><strong>Keep original</strong>: Do not change the text/icon color, useful for widgets that manage their own colors."
 msgstr ""
-"用於在一般的設定方式無效或是元件本身將其重設的情況下，修正元件文字和圖示的顏色/字型。，<br><strong>遮蔽</strong>：在 SVG 圖示上強制上色，適用於符號圖示。<br><strong>色彩效果</strong>：以後製效果對文字和圖示強制上色，適用於非符號圖示。<br><strong>重整</strong>：以一個固定間隔時間重複套用顏色/字型，適用於元件會自行重建或是自行重新上色的情況。<br><strong>保持原樣</strong>：不要變更文字/圖示的顏色，適用於元件自行管理顏色的狀況。"
+"用於在一般的設定方式無效或是元件本身將其重設的情況下，修正元件文字和圖示的顏色/字型。，<br><strong>遮蔽</strong>：在 SVG 圖示上強制上色，適用於符號圖示。<br><strong>色彩效果</strong>：以後製效果對文字和圖示強制上色，適用於非符號圖示。<br><strong>重整</strong>：以一個固定間隔時間重複套用顏色/字型，適用於元件會自行重建或是自行重新上色的情況。<br><strong>保持原樣</strong>：不要變更文字/圖示的顏色，"
+"適用於元件自行管理顏色的狀況。"
 
 #: ../contents/ui/configTextIconFix.qml
 msgid "Apply the changes and restart plasmashell for changes to take full effect."
@@ -1398,8 +1399,7 @@ msgstr "每個元件島需要兩個分隔元件："
 msgid ""
 "Always require two separators for a group of widgets to become an island. By default, an arrangement of<br>%1 creates two islands.<br><br>Enabling this option makes it so that islands do not share separators, so for example an arrangement of<br>%2 is required to create two islands.<br><br>Enable this if your islands separator is not a panel spacer and you want to explicitly define the start and "
 "end of each island."
-msgstr ""
-"一組元件必須要有兩個分隔元件才能成為一個島。 預設情況下，<br>%1 的排列會組成兩個島。<br><br>啟用此選項使得兩個島之間不會共用分隔元件，例如 <br>%2 的排列才會組成兩個島。<br><br>若分隔元件不是選用間隔器，且希望明確定義每個島的起點和終點，請勾選此項。"
+msgstr "一組元件必須要有兩個分隔元件才能成為一個島。 預設情況下，<br>%1 的排列會組成兩個島。<br><br>啟用此選項使得兩個島之間不會共用分隔元件，例如 <br>%2 的排列才會組成兩個島。<br><br>若分隔元件不是選用間隔器，且希望明確定義每個島的起點和終點，請勾選此項。"
 
 #: ../contents/ui/configWidgetIslands.qml
 msgid "Blacklist separator widgets:"
