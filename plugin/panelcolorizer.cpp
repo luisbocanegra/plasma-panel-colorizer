@@ -25,6 +25,10 @@ void PanelColorizer::updatePanelMask(int index, QRectF rect, double topLeftRadiu
     }
 
     QPixmap pixmap(rect.size().toSize());
+    // The QPA screen can disappear while Plasma starts or shuts down.
+    if (pixmap.isNull()) {
+        return;
+    }
     pixmap.fill(Qt::transparent);
     // Draw the QPainterPath onto the QPixmap for antialiasing
     QPainter painter(&pixmap);
