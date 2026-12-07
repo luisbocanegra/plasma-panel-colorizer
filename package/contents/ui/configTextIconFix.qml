@@ -35,23 +35,26 @@ KCM.SimpleKCM {
             const method = widget.method;
             const reload = widget.reload;
             const keepOriginal = widget.keepOriginal;
+            const forceTextIconColor = widget.forceTextIconColor;
             const cfgIndex = Utils.getWidgetConfigIdx(id, name, forceFgConfig);
-            if (method.mask || method.multiEffect || reload || keepOriginal) {
+            if (method.mask || method.multiEffect || reload || keepOriginal || forceTextIconColor) {
                 if (cfgIndex !== -1) {
                     forceFgConfig[cfgIndex].method = method;
                     forceFgConfig[cfgIndex].reload = reload;
                     forceFgConfig[cfgIndex].keepOriginal = keepOriginal;
+                    forceFgConfig[cfgIndex].forceTextIconColor = forceTextIconColor;
                 } else {
                     forceFgConfig.push({
                         "name": name,
                         "id": id,
                         "method": method,
                         "reload": reload,
-                        "keepOriginal": keepOriginal
+                        "keepOriginal": keepOriginal,
+                        "forceTextIconColor": forceTextIconColor
                     });
                 }
-            } else {
-                forceFgConfig.splice(i);
+            } else if (cfgIndex !== -1) {
+                forceFgConfig.splice(cfgIndex, 1);
             }
         }
         console.log(JSON.stringify(forceFgConfig));
@@ -90,7 +93,8 @@ KCM.SimpleKCM {
                     "multiEffect": false
                 },
                 "reload": false,
-                "keepOriginal": false
+                "keepOriginal": false,
+                "forceTextIconColor": false
             });
         }
     }
@@ -107,7 +111,8 @@ KCM.SimpleKCM {
                 widgetsModel.set(i, {
                     "method": cfg.method,
                     "reload": cfg.reload,
-                    "keepOriginal": cfg.keepOriginal ?? false
+                    "keepOriginal": cfg.keepOriginal ?? false,
+                    "forceTextIconColor": cfg.forceTextIconColor ?? false
                 });
             } else {
                 widgetsModel.set(i, {
@@ -116,7 +121,8 @@ KCM.SimpleKCM {
                         "multiEffect": false
                     },
                     "reload": false,
-                    "keepOriginal": false
+                    "keepOriginal": false,
+                    "forceTextIconColor": false
                 });
             }
         }
@@ -202,6 +208,11 @@ KCM.SimpleKCM {
             onImportConfirmed: runCommand.exec(root.importCmd)
         }
 
+        Label {
+            Layout.fillWidth: true
+            text: i18n("Most widgets will follow the configured foreground color. If a widget doesn’t, or keeps changing them back, choose a fix below.<br><strong>Force text/icon</strong>: Overrides widget's static custom colors.<br><strong>Mask</strong>: Force color on SVG icons, fills the icon with a solid color, recommended only for symbolic icons.<br><strong>Color Effect</strong>: Force color on icons using a post-processing effect.<br><strong>Refresh</strong>: Re-apply color at the interval specified below, overrides the widget's dynamic custom colors.<br><strong>Keep original</strong>: Do not change the text/icon color.")
+        }
+
         Kirigami.FormLayout {
             SpinBox {
                 Kirigami.FormData.label: i18n("Refresh interval:")
@@ -216,11 +227,6 @@ KCM.SimpleKCM {
             }
         }
 
-        Label {
-            Layout.fillWidth: true
-            text: i18n("Fix text and icon colors/font for widgets where the normal method doesn't work or is reset by the widget.<br> <strong>Mask</strong>: Force color on SVG icons, useful for symbolic icons.<br><strong>Color Effect</strong>: Force color on text and icons using post-processing effect, useful for non-symbolic icons.<br><strong>Refresh</strong>: Re-apply color/font at a fixed interval, useful for widgets that recreate or recolor content themselves.<br><strong>Keep original</strong>: Do not change the text/icon color, useful for widgets that manage their own colors.")
-        }
-
         ColumnLayout {
             id: widgetCards
             Layout.alignment: Qt.AlignHCenter
@@ -228,7 +234,7 @@ KCM.SimpleKCM {
                 model: widgetsModel
 
                 delegate: Components.WidgetCardTextIconFixes {
-                    onUpdateWidget: (maskEnabled, effectEnabled, reload, keepOriginal) => {
+                    onUpdateWidget: (maskEnabled, effectEnabled, reload, keepOriginal, forceTextIconColor) => {
                         if (!root.loaded)
                             return;
 
@@ -238,7 +244,8 @@ KCM.SimpleKCM {
                                 "multiEffect": effectEnabled
                             },
                             "reload": reload,
-                            "keepOriginal": keepOriginal
+                            "keepOriginal": keepOriginal,
+                            "forceTextIconColor": forceTextIconColor
                         });
                         root.updateConfig();
                     }

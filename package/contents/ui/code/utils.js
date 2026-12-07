@@ -950,6 +950,18 @@ function getColor(
     return newColor;
 }
 
+/**
+ *
+ * @param {Item} target Root widget item
+ * @param {color} newColor The new foreground color to apply
+ * @param {Object} fgColorCfg Foreground color configuration
+ * @param {number} depth Current recursion depth
+ * @param {Object} wRecolorCfg Widget recolor configuration
+ * @param {boolean} fgColorModified Whether the foreground color has been modified
+ * @param {Object} fontCfg Font configuration
+ * @param {boolean} skipKirigamiTheme Whether to skip applying the Kirigami theme to children
+ * @returns {number} The number of elements that had the foreground color applied
+ */
 function applyFgColor(
     target,
     newColor,
@@ -958,19 +970,19 @@ function applyFgColor(
     wRecolorCfg,
     fgColorModified,
     fontCfg,
-    fgActive,
+    skipKirigamiTheme,
 ) {
     let count = 0;
     let maxDepth = depth;
     const forceMask = wRecolorCfg?.method?.mask ?? false;
     const forceEffect = wRecolorCfg?.method?.multiEffect ?? false;
-    const targetTypes = [Text, ToolButton, Label, Canvas, Kirigami.Icon];
 
     for (var i = 0; i < target.visibleChildren.length; i++) {
         var child = target.visibleChildren[i];
-        if (child.luisbocanegraPanelColorizerBgManaged) {
+        if (skipKirigamiTheme && child.luisbocanegraPanelColorizerBgManaged) {
             continue;
         }
+        let targetTypes = [Text, ToolButton, Label, Canvas, Kirigami.Icon];
         if (
             targetTypes.some(function (type) {
                 return child instanceof type;
@@ -980,16 +992,15 @@ function applyFgColor(
             // have changed it in the first place, otherwise we have no easy way to
             // restore the original binding for widgets that do dynamic color
             // requires restarting plasma but is better than nothing
-            if (fgColorModified && "color" in child) {
+            if (!skipKirigamiTheme && fgColorModified && "color" in child) {
                 child.color = newColor;
             }
-            if (fgColorModified && child.Kirigami?.Theme) {
-                child.Kirigami.Theme.textColor = fgActive ? newColor : undefined;
-                if (fgActive) {
-                    child.Kirigami.Theme.colorSet =
-                        main.Kirigami.Theme[fgColorCfg.systemColorSet];
-                }
+            if (!skipKirigamiTheme && child.Kirigami?.Theme) {
+                child.Kirigami.Theme.textColor = newColor;
+                child.Kirigami.Theme.colorSet =
+                    main.Kirigami.Theme[fgColorCfg.systemColorSet];
             }
+
             if ("isMask" in child && forceMask) {
                 child.isMask = true;
             }
@@ -1046,7 +1057,7 @@ function applyFgColor(
                 wRecolorCfg,
                 fgColorModified,
                 fontCfg,
-                fgActive,
+                skipKirigamiTheme,
             );
             count += result.count;
             if (result.depth > maxDepth) {

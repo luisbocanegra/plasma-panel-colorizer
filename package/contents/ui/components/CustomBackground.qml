@@ -97,6 +97,7 @@ Rectangle {
     }
     property var wRecolorCfg: Utils.getForceFgWidgetConfig(widgetId, widgetName, main.forceRecolorList)
     property bool requiresRefresh: (wRecolorCfg?.reload ?? false) && !(wRecolorCfg?.keepOriginal ?? false)
+    onWRecolorCfgChanged: recolorTimer.restart()
 
     // 0: default | 1: start | 2: middle | 3: end
     property int unifyBgType: main.islandWidgetTypes.find(item => item.id === widgetId)?.type ?? Enum.IslandSectionType.Default
@@ -218,63 +219,20 @@ Rectangle {
         }
         return defaultColorHolder.Kirigami.Theme.textColor.toString();
     }
-    readonly property string effectiveFgColorSet: {
-        if (inTray && (!fgEnabled || !cfgEnabled) && main.trayWidgetBgItem?.cfgEnabled && main.trayWidgetBgItem?.fgColorCfg?.enabled) {
-            return main.trayWidgetBgItem.fgColorCfg.systemColorSet;
-        }
-        return fgColorCfg.systemColorSet;
-    }
-    readonly property bool targetFgThemeActive: {
-        if (!rect.target || rect.isPanel) {
+
+    readonly property bool forceTextIconColorForeground: wRecolorCfg?.forceTextIconColor ?? false
+    readonly property bool themeForegroundActive: {
+        if (!target || isPanel || isTray || forceTextIconColorForeground || (wRecolorCfg?.keepOriginal ?? false))
             return false;
-        }
-        if (rect.isTray && rect.main.trayWidgetSettings.normal.foregroundColor.enabled) {
-            return false;
-        }
-        if (rect.wRecolorCfg?.keepOriginal ?? false) {
-            return false;
-        }
-        if (rect.inTray) {
-            return (rect.fgEnabled && rect.cfgEnabled) || (rect.main.trayWidgetBgItem?.cfgEnabled && rect.main.trayWidgetBgItem?.fgColorCfg?.enabled) || false;
-        }
-        return rect.isWidget && rect.fgEnabled && rect.cfgEnabled;
+        if (inTray)
+            return (fgEnabled && cfgEnabled) || (main.trayWidgetBgItem?.cfgEnabled && main.trayWidgetBgItem?.fgEnabled) || false;
+        return isWidget && fgEnabled && cfgEnabled;
     }
 
-    readonly property var targetKirigamiTheme: {
-        if (!rect.targetFgThemeActive && !rect.fgColorModified) {
-            return null;
-        }
-        const targetItem = rect.target as Item;
-        return targetItem ? targetItem.Kirigami.Theme : null;
-    }
-
-    Binding {
-        target: rect.targetKirigamiTheme
-        property: "inherit"
-        value: false
-        when: rect.targetFgThemeActive
-        restoreMode: Binding.RestoreBindingOrValue
-    }
-    Binding {
-        target: rect.targetKirigamiTheme
-        property: "colorSet"
-        value: Kirigami.Theme[rect.effectiveFgColorSet]
-        when: rect.targetFgThemeActive
-        restoreMode: Binding.RestoreBindingOrValue
-    }
-    Binding {
-        target: rect.targetKirigamiTheme
-        property: "textColor"
-        value: rect.fgColor
-        when: rect.targetFgThemeActive
-        restoreMode: Binding.RestoreNone
-    }
-    onTargetFgThemeActiveChanged: {
-        if (rect.targetFgThemeActive) {
-            rect.fgColorModified = true;
-        } else if (rect.targetKirigamiTheme) {
-            rect.targetKirigamiTheme.textColor = undefined;
-        }
+    ForegroundTheme {
+        target: (rect.inTray || rect.isTrayArrow ? rect.target : rect.target.applet) as Item
+        active: rect.themeForegroundActive
+        foreground: rect.fgColor
     }
 
     property bool throttleMaskUpdate: false
@@ -326,7 +284,7 @@ Rectangle {
         }
     }
 
-    Kirigami.Theme.inherit: false
+    Kirigami.Theme.inherit: true
     Kirigami.Theme.colorSet: Kirigami.Theme[bgColorCfg.systemColorSet]
     color: {
         if (bgEnabled && rect.bgColorCfg.sourceType < 5) {
@@ -420,7 +378,9 @@ Rectangle {
                 return;
             if (rect.wRecolorCfg?.keepOriginal)
                 return;
-            const result = Utils.applyFgColor(rect.target, rect.fgColor, rect.fgColorCfg, 0, rect.wRecolorCfg, rect.fgColorModified, rect.fontCfg, rect.targetFgThemeActive);
+            if (!rect.forceTextIconColorForeground && !rect.fontCfg?.enabled && !rect.wRecolorCfg?.method?.mask && !rect.wRecolorCfg?.method?.multiEffect)
+                return;
+            const result = Utils.applyFgColor(rect.target, rect.fgColor, rect.fgColorCfg, 0, rect.wRecolorCfg, rect.fgColorModified, rect.fontCfg, !rect.forceTextIconColorForeground);
             if (result) {
                 rect.itemCount = result.count;
                 rect.maxDepth = result.depth;
@@ -451,9 +411,6 @@ Rectangle {
     }
 
     Component.onDestruction: {
-        if (rect.targetFgThemeActive && rect.targetKirigamiTheme) {
-            rect.targetKirigamiTheme.textColor = undefined;
-        }
         if (main.panelColorizer) {
             main.panelColorizer.removeMaskRegion(maskIndex);
         }
