@@ -54,7 +54,7 @@ PlasmoidItem {
     property bool fillAreaOnDeFloat: main.isEnabled ? cfg.nativePanel.fillAreaOnDeFloat : false
     property bool isEnabled: Plasmoid.configuration.isEnabled
     property bool wasEnabled: true
-    property bool nativePanelBackgroundEnabled: (isEnabled ? cfg.nativePanel.background.enabled : true)
+    property bool nativePanelBackgroundEnabled: (isEnabled ? cfg.nativePanel.background.enabled : true) || (doPanelClickFix && main.plasmaVersion.isLowerThan("6.9.0"))
     property real nativePanelBackgroundOpacity: isEnabled ? cfg.nativePanel.background.opacity : 1.0
     property bool nativePanelBackgroundShadowEnabled: isEnabled ? cfg.nativePanel.background.shadow : true
     property bool configureFromAllWidgets: Plasmoid.configuration.configureFromAllWidgets
@@ -96,6 +96,8 @@ PlasmoidItem {
     property var noBgTracker: new Set()
     // hidden widgets Plasmoid.status === PlasmaCore.Types.HiddenStatus
     property var hiddenTracker: new Set()
+
+    property bool doPanelClickFix: false
 
     property var cfg: {
         let globalSettings;
@@ -321,11 +323,23 @@ PlasmoidItem {
         recolorCountChanged();
     }
 
+    // HACK: temporary enable panel mask on geometry change
+    // to fix broken clickable area
+    // https://github.com/luisbocanegra/plasma-panel-colorizer/issues/100
+    // maybe also related to https://bugs.kde.org/show_bug.cgi?id=489086
+
+    function runPanelClickFix() {
+        doPanelClickFix = true;
+        doPanelClickFix = false;
+    }
+
     onPanelWidthChanged: {
+        Qt.callLater(runPanelClickFix);
         updateMasks();
     }
 
     onPanelHeightChanged: {
+        Qt.callLater(runPanelClickFix);
         updateMasks();
     }
 
