@@ -8,7 +8,11 @@ INTERFACE=${3}
 DBUS_PATH=${4}
 METHOD=${5}
 
-while IFS= read -r line; do
+exec {monitor_fd}< <(gdbus monitor --"${BUS_TYPE}" --dest "${SERVICE}")
+MONITOR_PID=$!
+trap 'kill "$MONITOR_PID" 2>/dev/null' EXIT
+
+while IFS= read -r line <&"$monitor_fd"; do
   if [[ "$line" == *"${INTERFACE}.${METHOD}"* ]] && [[ "$line" == *"${DBUS_PATH}"* ]]; then
     echo "$line"
     exit 0
@@ -16,6 +20,6 @@ while IFS= read -r line; do
   if [[ "$line" == *"Error"* ]]; then
     exit 1
   fi
-done < <(gdbus monitor --"${BUS_TYPE}" --dest "${SERVICE}")
+done
 
 exit 1
