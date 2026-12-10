@@ -6,10 +6,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: colorizer\n"
-"Report-Msgid-Bugs-To: https://github.com/luisbocanegra/plasma-panel-"
-"colorizer\n"
+"Report-Msgid-Bugs-To: https://github.com/luisbocanegra/plasma-panel-colorizer"
+"\n"
 "POT-Creation-Date: 2026-11-25 05:37+0000\n"
-"PO-Revision-Date: 2026-02-09 22:02+0100\n"
+"PO-Revision-Date: 2026-11-30 10:53+0100\n"
 "Last-Translator: Levente Pál Szíjártó <szijartoleventepal@gmail.com>\n"
 "Language-Team: hu\n"
 "Language: hu_HU\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 25.12.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: ../metadata.json
 msgid "Panel colorizer"
@@ -61,11 +61,11 @@ msgstr "Globális beállítások felülbírálása"
 
 #: ../contents/config/config.qml
 msgid "Text/Icon Color Fixes"
-msgstr ""
+msgstr "Szövegek és ikonok javítása"
 
 #: ../contents/config/config.qml
 msgid "Blacklist Widgets"
-msgstr ""
+msgstr "Elemek kihagyása"
 
 #: ../contents/config/config.qml
 msgid "Hide Widgets"
@@ -105,7 +105,7 @@ msgstr "Panel nem található. Ezt az elemet egy panelre kell helyezni."
 
 #: ../contents/ui/components/FontFamilyChooser.qml
 msgid "Search fonts"
-msgstr ""
+msgstr "Betűkészletek keresése"
 
 #: ../contents/ui/components/FormBorder.qml
 #: ../contents/ui/components/FormWidgetSettings.qml
@@ -138,6 +138,9 @@ msgid ""
 "Use an integer when using <strong>Widget Islands</strong> to avoid rendering "
 "issues! See <a href=\"%1\">#64</a>."
 msgstr ""
+"<strong>Elemszigetek</string> használata mellett csak egész számokat használjo"
+"n a megjelenítési problémák elkerülése érdekében. Lásd: <a href=\"%1\">#64</a>"
+"."
 
 #: ../contents/ui/components/FormBorder.qml
 msgid "Custom widths:"
@@ -388,6 +391,9 @@ msgid ""
 "⚠️ Disabling this breaks the panel clickable area and applet dialogs "
 "positioning when the panel is in floating mode! See <a href=\"%1\">#80</a>."
 msgstr ""
+"⚠️ Ha ez a funkció le van tiltva, akkor lebegő módban a panel nem lesz "
+"kattintható és a kisalkalmazások rossz helyen fognak megjelenni. Lásd: <a href"
+"=\"%1\">#80</a>."
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "The shadow from the Plasma theme"
@@ -431,14 +437,16 @@ msgstr "Szélesebb megjelenítőgomb:"
 msgid ""
 "Make the System Tray expand button use the same size as the other tray items"
 msgstr ""
+"A paneltálca rejtett ikonok megjelenítésére szolgáló gombja ugyanakkora legyen"
+", mint a többi elem"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Custom cell height:"
-msgstr ""
+msgstr "Egyéni magasság:"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Custom cell width:"
-msgstr ""
+msgstr "Egyéni szélesség:"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Force floating applets"
@@ -461,19 +469,19 @@ msgstr ""
 msgid ""
 "Resize panel length when panel enters/exits floating state (instead of just "
 "moving)"
-msgstr ""
+msgstr "Panel átméretezése lebegő módba lépéskor (eltolás helyett)"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Hide panel:"
-msgstr ""
+msgstr "Panel elrejtése:"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "When there are no widgets visible"
-msgstr ""
+msgstr "Ha nincsenek látható elemek"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Distance from screen edge:"
-msgstr ""
+msgstr "Távolság a képernyő szélétől:"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid ""
@@ -482,16 +490,23 @@ msgid ""
 "increasing this distance you can avoid that, simulating a stacked layout. "
 "Works best with panels that can hide."
 msgstr ""
+"A Plasma 6.4-es és újabb változataiban nem lehetséges ugyanarra a képernyőszél"
+"re több panelt is elhelyezni, mert eltakarják egymást.<br>A képernyőszéltől sz"
+"ámított távolság megnövelésével ez kikerülhető. Ez a legjobban elrejthető pane"
+"lekkel működik."
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Requires a Wayland session."
-msgstr ""
+msgstr "Wayland-munkamenet szükséges"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid ""
 "C++ plugin not found. Install the plugin and restart plasmashell to use this "
 "feature. See <a href=\"%1\">install instructions</a>."
 msgstr ""
+"A C++ bővítmény nem található. Telepítse a bővítményt, majd indítsa újra a szá"
+"mítógépet vagy a plasmashellt ezen funkció használatához Lásd: <a "
+"href=\"%1\">telepítési útmutató</a>."
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Customization"
@@ -526,6 +541,8 @@ msgid ""
 "Change element appearance based on their state, configuration is stacked on "
 "top of the Normal appearance"
 msgstr ""
+"Az elem megjelenésének megváltoztatása állapot alapján. Ezek a beállítások az "
+"alapállapot beállításaiból örökölnek."
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Blur custom background (Beta)"
@@ -546,6 +563,9 @@ msgid ""
 "reboot or restart plasmashell to be able to use it. See <a "
 "href=\"%1\">install instructions</a>."
 msgstr ""
+"A C++ bővítmény nem található. Telepítse a bővítményt, majd indítsa újra a szá"
+"mítógépet vagy a plasmashellt ezen funkció használatához Lásd: <a "
+"href=\"%1\">telepítési útmutató</a>."
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Clipping (Experimental)"
@@ -556,6 +576,8 @@ msgid ""
 "Clip the widget content to the custom background radius.<br>Clipping widgets "
 "against the panel is not supported yet, see <a href=\"%1\">#275</a>."
 msgstr ""
+"Az elem tartalmának körülvágása egyéni sarokkerekítéshez.<br>Az elem körvonalá"
+"nak vágása még nem támogatott. Lásd: <a href=\"%1\">#275</a>."
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Shape"
@@ -574,12 +596,17 @@ msgid ""
 "<strong>Odd spacing</strong> value will be automatically converted to "
 "<strong>even</strong> when <strong>Widget Islands</strong> feature is used."
 msgstr ""
+"<strong>Elemszigetek</strong> használata mellett a <strong>páratlan</strong> é"
+"rtékek automatikusan <strong>párosra</strong> lesznek kerekítve."
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid ""
 "Spacing of 0 on Plasma 6.8.2 and older may cause plasmashell to freeze when "
 "dragging things on it outside of edit mode, see <a href=\"%1\">#593</a>."
 msgstr ""
+"Plasma 6.8.2-es és újabb változatokon a 0-ás térköz lehetséges, hogy lefagyasz"
+"tja a plasmashellt, ha szerkesztőmódon kívül egérrel húzott elemeket kell foga"
+"dnia."
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Custom font:"
@@ -788,6 +815,8 @@ msgid ""
 "Consider sponsoring or donating to support the continued maintenance of this "
 "and <a href=\"%1\">my other projects</a>."
 msgstr ""
+"Kérem, hogy fontolja meg a szponzorálást vagy az adományozást ez és a <a href="
+"\"%1\">többi</a> projektem fenntartásához!"
 
 #: ../contents/ui/components/SupportMe.qml
 msgid "You can also"
@@ -814,11 +843,11 @@ msgstr "Paneltálca"
 
 #: ../contents/ui/components/WidgetCardBlacklist.qml
 msgid "Blacklist"
-msgstr ""
+msgstr "Feketelista"
 
 #: ../contents/ui/components/WidgetCardConfig.qml
 msgid "Clear"
-msgstr ""
+msgstr "Törlés"
 
 #: ../contents/ui/components/WidgetCardConfig.qml
 msgid "Add"
@@ -839,7 +868,7 @@ msgstr "Törlés"
 
 #: ../contents/ui/components/WidgetCardTextIconFixes.qml
 msgid "Keep original"
-msgstr ""
+msgstr "Az eredeti megtartása"
 
 #: ../contents/ui/components/WidgetCardTextIconFixes.qml
 msgid "Mask"
@@ -859,6 +888,9 @@ msgid ""
 "element.<br>Custom blur not working? Try reinstalling/rebuilding the C++ "
 "plugin using the latest source, <a href=\"%1\">see instructions</a>."
 msgstr ""
+"Valami nem működik? Ellenőrizze, hogy helyes elemet próbál-e szerkeszteni.<br>"
+"Az egyéni elmosás nem működik? Próbálja meg újratelepíteni vagy újrafordítani "
+"a C++ bővítményt a legújabb forráskód alapján. <a href=\"%1\">Útmutató</a>."
 
 #: ../contents/ui/configAppearance.qml
 msgid "Restore default (removes all customizations)"
@@ -876,13 +908,15 @@ msgstr "Plasma-elemek"
 
 #: ../contents/ui/configAppearance.qml
 msgid "Tray Widgets"
-msgstr ""
+msgstr "Tálcaelemek"
 
 #: ../contents/ui/configBlacklistWidgets.qml
 msgid ""
 "Blacklist widgets to exclude them from customization. A logout may be "
 "required for some widgets to fully restore their original appearance."
 msgstr ""
+"A feketelistán lévő elemek stílusa nem lesz felülírva. Lehetséges, hogy újra b"
+"e kell jelentkezni, hogy bizonyos elemek visszanyerjék az eredeti kinézetüket."
 
 #: ../contents/ui/configBlacklistWidgets.qml
 #: ../contents/ui/configTrayIconsReplacer.qml
@@ -891,7 +925,7 @@ msgstr "Mind eldobása"
 
 #: ../contents/ui/configBlacklistWidgets.qml
 msgid "Blacklist spacers"
-msgstr ""
+msgstr "Elválasztók feketelistára tétele"
 
 #: ../contents/ui/configGeneral.qml
 msgid "Hide widget:"
@@ -1261,7 +1295,7 @@ msgstr "Előbeállítások frissítése"
 
 #: ../contents/ui/configPresets.qml
 msgid "Search presets"
-msgstr ""
+msgstr "Keresés az előbeállítások között"
 
 #: ../contents/ui/configPresets.qml
 msgid "Built-in"
@@ -1288,6 +1322,8 @@ msgid ""
 "Changing panel position may cause Plasma to crash when moving panels between "
 "perpendicular edges (e.g from top to left)."
 msgstr ""
+"A panel áthelyezése nem-párhuzamos szélre (pl.: felülről balra) a Plasma össze"
+"omlását okozhatja."
 
 #: ../contents/ui/configStockPanelSettings.qml
 msgid ""
@@ -1296,14 +1332,21 @@ msgid ""
 "For finer control or full transparency use <b>Panel Opacity</b> and "
 "<b>Native panel background</b> options in <b>Appearance</b> tab instead."
 msgstr ""
+"A képernyő testreszabásához <b>Plasma 6.3</b> vagy újabb változat szükséges.<b"
+"r> "
+"Az áttetszőség testreszabásához <b>Plasma 6.6</b> vagy újabb változat szüksége"
+"s és a beállított Plasma-téma is befolyásolhatja. Finomabb beállítás vagy a te"
+"ljes átlátszóság elérése érdekében javasolt a <b>Megjelenés</b> fülön találhat"
+"ó, <b>Natív panel</b> alatti <b>Háttér</b> és <b>Átlátszatlanság</b> lehetőség"
+"ek használata."
 
 #: ../contents/ui/configStockPanelSettings.qml
 msgid "Screen"
-msgstr "Monitor"
+msgstr "Képernyő"
 
 #: ../contents/ui/configStockPanelSettings.qml
 msgid "Screen:"
-msgstr "Monitor:"
+msgstr "Képernyő:"
 
 #: ../contents/ui/configStockPanelSettings.qml
 msgid "Position"
@@ -1415,11 +1458,11 @@ msgstr "Megjelenítés/elrejtés"
 
 #: ../contents/ui/configStockPanelSettings.qml
 msgid "Hide:"
-msgstr ""
+msgstr "Elrejtés:"
 
 #: ../contents/ui/configStockPanelSettings.qml
 msgid "Hidden panels are visible in Edit Mode."
-msgstr ""
+msgstr "Az elrejtett panelek szerkesztőmódban továbbra is láthatóak."
 
 #: ../contents/ui/configTextIconFix.qml
 msgid "Restore default (removes all icon and text fixes)"
@@ -1440,15 +1483,28 @@ msgid ""
 "<br><strong>Keep original</strong>: Do not change the text/icon color, "
 "useful for widgets that manage their own colors."
 msgstr ""
+"Szövegszín, betűkészlet és ikonszín javítása, ha a közönséges módszerrel nem m"
+"űködnének vagy egy elem felülbírálná őket.<br> "
+"<strong>Maszk:</strong> Szín kényszerítése SVG-ikonon. Szimbolikus ikonoknál h"
+"asznos.<br> "
+"<strong>Hatás:</strong> Szín kényszerítése szövegen és bármilyen ikonon, utóha"
+"tási effektusokkal. Nem-szimbolikus ikonoknál hasznos.<br> "
+"<strong>Frissítés:</strong> A kényszerített javítás újraalkalmazása egy fix id"
+"ő eltelte után. Olyan elemeknél hasznos, amelyek időnként újra létrehozzák vag"
+"y átszínezik a tartalmukat.<br> "
+"<strong>Az eredeti megtartása:</strong> Színezés kerülése. Olyan elemeknél has"
+"znos, amelyek saját maguk kezelik a színeiket."
 
 #: ../contents/ui/configTextIconFix.qml
 msgid ""
 "Apply the changes and restart plasmashell for changes to take full effect."
 msgstr ""
+"A változtatások alkalmazásához kattintson az Alkalmaz gombra, majd indítsa újr"
+"a a plasmashellt."
 
 #: ../contents/ui/configTextIconFix.qml
 msgid "Restart plasmashell"
-msgstr ""
+msgstr "Plasmashell újraindítása"
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "Add new"
@@ -1464,6 +1520,9 @@ msgid ""
 "file. The built-in rules icons are part of <a href=\"%1\">Papirus icon "
 "theme</a>."
 msgstr ""
+"A Paneltálca ikonjainak kicserélése a jelenlegi ikontémára vagy egy helyi fájl"
+"ból származóra. A beépített szabályok ikonjai a <a href=\"%1\">Papirus ikontém"
+"ából származnak</a>."
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid ""
@@ -1471,6 +1530,9 @@ msgid ""
 "reboot or restart plasmashell to be able to use it <a href=\"%1\">Install "
 "instructions</a>."
 msgstr ""
+"A C++ bővítmény nem található. Telepítse a bővítményt, majd indítsa újra a szá"
+"mítógépet vagy a plasmashellt ezen funkció használatához Lásd: <a "
+"href=\"%1\">telepítési útmutató</a>."
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid ""
@@ -1478,6 +1540,10 @@ msgid ""
 "the plugin and reboot or restart plasmashell to be able to use it <a "
 "href=\"%1\">Install instructions</a>."
 msgstr ""
+"A C++ bővítmény telepített változata nem támogatja ezt a funkciót. Frissítse a"
+" bővítményt, majd indítsa újra a számítógépet vagy a plasmashellt ezen funkció"
+" használatához. Lásd: <a "
+"href=\"%1\">telepítési útmutató</a>."
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "Log icon changes:"
@@ -1507,6 +1573,13 @@ msgid ""
 "new rule with the matching property you choose and specify the replacement "
 "icon name or file"
 msgstr ""
+"1. Engedélyezze az <b>ikoncserék naplózását</b> a fenti jelölőnégyzettel.<br> "
+"2. Futtassa a terminálban a következő parancsot: <b>journalctl -f</b>.<br> "
+"3. Mutasson rá a paneltálcára vagy várja meg, amíg megváltozik egy ikon.<br> "
+"4. Másolja ki az ikon egyik jellemzőjét (SHA1, ikonnév, alkalmazásnév vagy -cí"
+"m).<br> "
+"5. Hozzon létre egy új szabályt a jellemzőhöz kötve és adja meg a cserélendő i"
+"kon nevét vagy fájlnevét."
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid ""
@@ -1514,6 +1587,9 @@ msgid ""
 "in Papirus, you can override those with your own icons by copying the rule "
 "to <b>User Replacements</b>"
 msgstr ""
+"<b>Megjegyzés:</b> Az alapszabályok némelyike nem rendelkezik ikonnal, mivel n"
+"em létezik hozzá tartozó ikon a Papirusban. Ezeket a szabályokat <b>felhasznál"
+"ói szabályokkal</b> felül lehet írni."
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid ""
@@ -1523,18 +1599,28 @@ msgid ""
 "SHA1/icon name/title/name + icon-name from Papirus (panel/status icons only "
 "if no matching icon exists, otherwise it can be omitted)"
 msgstr ""
+"<b>Megjegyzés:</b> Bizonyos alkalmazásoknak, mint például a Signalnak még nem "
+"gyűjtöttük össze az ikonjait. A GitHubon keresztül nagyon szívesen fogadunk kö"
+"zreműködéseket a hiányzó ikonok pótlására. A jelentés tartalmazzon egy leírást"
+", az ikon SHA1-kivonatát és nevét, az alkalmazás címét/nevét és a Papirusban t"
+"alálható ikon nevét. Nem létező ikonok esetén a panelikont és az állapotikont "
+"is."
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid ""
 "<b>Note</b>: Matching properties (especially the SHA1) may change when "
 "applications get updated, rules will need to be updated when that happens."
 msgstr ""
+"<b>Megjegyzés:</b> A jellemzők (legfőképpen a SHA1-kivonat) megváltozhatnak az"
+" alkalmazások frissítésekor, ezért ilyenkor a szabályt is frissíteni kell."
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid ""
 "<b>Note</b>: Plasma widgets in the system tray are not supported by this "
 "feature as widgets provide their own visual content and logic."
 msgstr ""
+"<b>Megjegyzés:</b> A tálcán található Plasma-elemek nem támogatottak, mivel az"
+"ok másmilyen szabályok alapján működnek."
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "Built-in Rules (read only)"
@@ -1592,11 +1678,11 @@ msgstr "Másolás a felhasználói szabályokba"
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "Duplicate rule"
-msgstr ""
+msgstr "Szabály megkettőzése"
 
 #: ../contents/ui/configWidgetIslands.qml
 msgid "Create widget islands by placing separator widgets around them."
-msgstr ""
+msgstr "Elemszigeteket elválasztókkal lehet létrehozni."
 
 #: ../contents/ui/configWidgetIslands.qml
 msgid ""
@@ -1605,6 +1691,12 @@ msgid ""
 "used)<br>2. Select the separator widget below<br>3. Add as many separators "
 "as you need and move them to create islands."
 msgstr ""
+"<strong>Használat</strong><br> "
+"1. Helyezzen egy elválasztóelemet a panelre (a Plasma alapértelmezettje is meg"
+"felelő).<br> "
+"2. Jelölje ki alul az elválasztóelemet.<br> "
+"3. Helyezzen el annyi elválasztóelemet, amennyi szükséges a tetszőleges mennyi"
+"ségű szigetek létrehozására."
 
 #: ../contents/ui/configWidgetIslands.qml
 msgid ""
@@ -1613,6 +1705,11 @@ msgid ""
 "have different thickness, add margins to the widgets custom background in "
 "the Appearance tab."
 msgstr ""
+"<strong>Megjegyzések</strong><br> "
+"- A látható hatás eléréséhez egyéni háttérszínt vagy körvonalat kell beállítan"
+"i a szigeteknek.<br> "
+"- Ha egy panelen többféle vastagságú szigetek is előfordulnak, akkor javasolt "
+"az egyéni háttérben egyéni margókat is beállítani."
 
 #: ../contents/ui/configWidgetIslands.qml
 msgid ""
@@ -1620,10 +1717,15 @@ msgid ""
 "Colorizer Islands Separator</a> visible only in Edit Mode.<br>- <a "
 "href=\"%2\">Advanced Separator</a> always visible and configurable."
 msgstr ""
+"<strong>Elválasztóelemre van szüksége?</strong><br> "
+"- A <a href=\"%1\">Panelszínező-szigetelválasztó</a> csak szerkesztőmódban lát"
+"ható.<br> "
+"- A <a href=\"%2\">Haladó elválasztó</a> mindig látható és a kinézete beállíth"
+"ató."
 
 #: ../contents/ui/configWidgetIslands.qml
 msgid "Separator widget:"
-msgstr ""
+msgstr "Elválasztóelem:"
 
 #: ../contents/ui/configWidgetIslands.qml
 msgid ""
@@ -1631,10 +1733,13 @@ msgid ""
 "that the separator widget itself does not need to be visible for it to work, "
 "so you can use an invisible spacer/separator for example."
 msgstr ""
+"Válassza ki a szigeteket elválasztó elemet.<br> "
+"<br> "
+"Használhat láthatatlan elválasztóelemet is."
 
 #: ../contents/ui/configWidgetIslands.qml
 msgid "Require two separators per island:"
-msgstr ""
+msgstr "Szigetek elhatárolása két elválasztóval:"
 
 #: ../contents/ui/configWidgetIslands.qml
 msgid ""
@@ -1645,18 +1750,28 @@ msgid ""
 "if your islands separator is not a panel spacer and you want to explicitly "
 "define the start and end of each island."
 msgstr ""
+"Szigetek elválasztása csak akkor, ha egymás mellett két elválasztóelem is tart"
+"ózkodik.<br> "
+"<br> "
+"Alapértelmezésből egy sziget létrehozása a következő módon történik: <strong>|"
+"elemek|</strong><br> "
+"<br> "
+"Ezzel a lehetőséggel a következő elrendezés is lehetővé válik: <strong>||eleme"
+"k|elemek||</strong>, így lehetséges egy sziget közepére is elválasztót helyezn"
+"i, vagy konkrétan meghatározni egy sziget elejét és végét jelölő elemeket, elv"
+"álasztók használata nélkül."
 
 #: ../contents/ui/configWidgetIslands.qml
 msgid "Blacklist separator widgets:"
-msgstr ""
+msgstr "Elválasztóelemek feketelistára tétele:"
 
 #: ../contents/ui/configWidgetIslands.qml
 msgid "Disable customization from separator widgets"
-msgstr ""
+msgstr "Elválasztóelemek színezésének kerülése"
 
 #: ../contents/ui/main.qml
 msgid "This widget must be placed in a panel to work!"
-msgstr ""
+msgstr "Ezt az elemet egy panelre kell helyezni!"
 
 #: ../contents/ui/main.qml
 msgid "Hide widget (visible in panel Edit Mode)"
@@ -1668,6 +1783,9 @@ msgid ""
 "%1. Run systemctl restart --user plasma-plasmashell or log out and log back "
 "in."
 msgstr ""
+"A plasmashellt újra kell indítani a módosítások visszavonásához. Futtassa a „s"
+"ystemctl restart --user plasma-plasmashell” parancsot vagy jelentkezzen ki és "
+"újra be."
 
 #~ msgid ""
 #~ "Change element appearance based on their state, configuration is stacked "
