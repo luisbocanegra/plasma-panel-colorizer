@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: colorizer\n"
 "Report-Msgid-Bugs-To: https://github.com/luisbocanegra/plasma-panel-colorizer\n"
-"POT-Creation-Date: 2026-11-25 05:37+0000\n"
+"POT-Creation-Date: 2026-12-11 00:49+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -735,6 +735,10 @@ msgid "Keep original"
 msgstr ""
 
 #: ../contents/ui/components/WidgetCardTextIconFixes.qml
+msgid "Force text/icon"
+msgstr ""
+
+#: ../contents/ui/components/WidgetCardTextIconFixes.qml
 msgid "Mask"
 msgstr ""
 
@@ -1245,14 +1249,15 @@ msgid "Restore default (removes all icon and text fixes)"
 msgstr ""
 
 #: ../contents/ui/configTextIconFix.qml
-msgid "Refresh interval:"
+msgid ""
+"Most widgets will follow the configured foreground color. If a widget doesn’t, or keeps changing them back, choose a fix below.<br><strong>Force text/icon</strong>: Overrides widget's static custom "
+"colors.<br><strong>Mask</strong>: Force color on SVG icons, fills the icon with a solid color, recommended only for symbolic icons.<br><strong>Color Effect</strong>: Force color on icons using a "
+"post-processing effect.<br><strong>Refresh</strong>: Re-apply color at the interval specified below, overrides the widget's dynamic custom colors.<br><strong>Keep original</strong>: Do not change "
+"the text/icon color."
 msgstr ""
 
 #: ../contents/ui/configTextIconFix.qml
-msgid ""
-"Fix text and icon colors/font for widgets where the normal method doesn't work or is reset by the widget.<br> <strong>Mask</strong>: Force color on SVG icons, useful for symbolic icons."
-"<br><strong>Color Effect</strong>: Force color on text and icons using post-processing effect, useful for non-symbolic icons.<br><strong>Refresh</strong>: Re-apply color/font at a fixed interval, "
-"useful for widgets that recreate or recolor content themselves.<br><strong>Keep original</strong>: Do not change the text/icon color, useful for widgets that manage their own colors."
+msgid "Refresh interval:"
 msgstr ""
 
 #: ../contents/ui/configTextIconFix.qml
