@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: colorizer\n"
 "Report-Msgid-Bugs-To: https://github.com/luisbocanegra/plasma-panel-colorizer\n"
-"POT-Creation-Date: 2026-11-25 05:37+0000\n"
+"POT-Creation-Date: 2026-12-11 00:49+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: scoutJ <jerry2714@gmail.com>\n"
 "Language-Team: \n"
@@ -734,6 +734,10 @@ msgid "Keep original"
 msgstr "保持原樣"
 
 #: ../contents/ui/components/WidgetCardTextIconFixes.qml
+msgid "Force text/icon"
+msgstr ""
+
+#: ../contents/ui/components/WidgetCardTextIconFixes.qml
 msgid "Mask"
 msgstr "遮蓋"
 
@@ -1230,16 +1234,14 @@ msgid "Restore default (removes all icon and text fixes)"
 msgstr "還原 (移除所有的圖示和文字修正)"
 
 #: ../contents/ui/configTextIconFix.qml
-msgid "Refresh interval:"
-msgstr "重整間隔："
+msgid ""
+"Most widgets will follow the configured foreground color. If a widget doesn’t, or keeps changing them back, choose a fix below.<br><strong>Force text/icon</strong>: Overrides widget's static custom colors.<br><strong>Mask</strong>: Force color on SVG icons, fills the icon with a solid color, recommended only for symbolic icons.<br><strong>Color Effect</strong>: Force color on icons using a post-"
+"processing effect.<br><strong>Refresh</strong>: Re-apply color at the interval specified below, overrides the widget's dynamic custom colors.<br><strong>Keep original</strong>: Do not change the text/icon color."
+msgstr ""
 
 #: ../contents/ui/configTextIconFix.qml
-msgid ""
-"Fix text and icon colors/font for widgets where the normal method doesn't work or is reset by the widget.<br> <strong>Mask</strong>: Force color on SVG icons, useful for symbolic icons.<br><strong>Color Effect</strong>: Force color on text and icons using post-processing effect, useful for non-symbolic icons.<br><strong>Refresh</strong>: Re-apply color/font at a fixed interval, useful for "
-"widgets that recreate or recolor content themselves.<br><strong>Keep original</strong>: Do not change the text/icon color, useful for widgets that manage their own colors."
-msgstr ""
-"用於在一般的設定方式無效或是元件本身將其重設的情況下，修正元件文字和圖示的顏色/字型。，<br><strong>遮蔽</strong>：在 SVG 圖示上強制上色，適用於符號圖示。<br><strong>色彩效果</strong>：以後製效果對文字和圖示強制上色，適用於非符號圖示。<br><strong>重整</strong>：以一個固定間隔時間重複套用顏色/字型，適用於元件會自行重建或是自行重新上色的情況。<br><strong>保持原樣</strong>：不要變更文字/圖示的顏色，"
-"適用於元件自行管理顏色的狀況。"
+msgid "Refresh interval:"
+msgstr "重整間隔："
 
 #: ../contents/ui/configTextIconFix.qml
 msgid "Apply the changes and restart plasmashell for changes to take full effect."
@@ -1420,6 +1422,13 @@ msgstr "隱藏元件 (在面板設定模式下可見)"
 #: ../contents/ui/main.qml
 msgid "A Plasmashell restart is required to remove all the modifications made by %1. Run systemctl restart --user plasma-plasmashell or log out and log back in."
 msgstr "需要重新啟動 Plasmashell 以移除所有 %1 帶來的變更。執行 systemctl restart --user plasma-plasmashell 或是登出並重新登入。"
+
+#~ msgid ""
+#~ "Fix text and icon colors/font for widgets where the normal method doesn't work or is reset by the widget.<br> <strong>Mask</strong>: Force color on SVG icons, useful for symbolic icons.<br><strong>Color Effect</strong>: Force color on text and icons using post-processing effect, useful for non-symbolic icons.<br><strong>Refresh</strong>: Re-apply color/font at a fixed interval, useful for "
+#~ "widgets that recreate or recolor content themselves.<br><strong>Keep original</strong>: Do not change the text/icon color, useful for widgets that manage their own colors."
+#~ msgstr ""
+#~ "用於在一般的設定方式無效或是元件本身將其重設的情況下，修正元件文字和圖示的顏色/字型。，<br><strong>遮蔽</strong>：在 SVG 圖示上強制上色，適用於符號圖示。<br><strong>色彩效果</strong>：以後製效果對文字和圖示強制上色，適用於非符號圖示。<br><strong>重整</strong>：以一個固定間隔時間重複套用顏色/字型，適用於元件會自行重建或是自行重新上色的情況。<br><strong>保持原樣</strong>：不要變更文字/圖示的顏"
+#~ "色，適用於元件自行管理顏色的狀況。"
 
 #~ msgid "Change element appearance based on their state, configuration is stacked on top of the current appearance"
 #~ msgstr "根據元素當下的狀態來變更其外觀，此設定會疊加在當下的外觀上"

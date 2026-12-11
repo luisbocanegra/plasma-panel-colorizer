@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: colorizer\n"
 "Report-Msgid-Bugs-To: https://github.com/luisbocanegra/plasma-panel-colorizer\n"
-"POT-Creation-Date: 2026-11-25 05:37+0000\n"
+"POT-Creation-Date: 2026-12-11 00:49+0000\n"
 "PO-Revision-Date: 2026-11-03 10:00+0700\n"
 "Last-Translator: dinhkarate <dinhkarat@gmail.com>\n"
 "Language-Team: Vietnamese\n"
@@ -734,6 +734,10 @@ msgid "Keep original"
 msgstr "Giữ nguyên gốc"
 
 #: ../contents/ui/components/WidgetCardTextIconFixes.qml
+msgid "Force text/icon"
+msgstr ""
+
+#: ../contents/ui/components/WidgetCardTextIconFixes.qml
 msgid "Mask"
 msgstr "Mặt nạ"
 
@@ -1230,16 +1234,14 @@ msgid "Restore default (removes all icon and text fixes)"
 msgstr "Khôi phục mặc định (xóa mọi bản sửa biểu tượng và chữ)"
 
 #: ../contents/ui/configTextIconFix.qml
-msgid "Refresh interval:"
-msgstr "Chu kỳ làm mới:"
+msgid ""
+"Most widgets will follow the configured foreground color. If a widget doesn’t, or keeps changing them back, choose a fix below.<br><strong>Force text/icon</strong>: Overrides widget's static custom colors.<br><strong>Mask</strong>: Force color on SVG icons, fills the icon with a solid color, recommended only for symbolic icons.<br><strong>Color Effect</strong>: Force color on icons using a post-"
+"processing effect.<br><strong>Refresh</strong>: Re-apply color at the interval specified below, overrides the widget's dynamic custom colors.<br><strong>Keep original</strong>: Do not change the text/icon color."
+msgstr ""
 
 #: ../contents/ui/configTextIconFix.qml
-msgid ""
-"Fix text and icon colors/font for widgets where the normal method doesn't work or is reset by the widget.<br> <strong>Mask</strong>: Force color on SVG icons, useful for symbolic icons.<br><strong>Color Effect</strong>: Force color on text and icons using post-processing effect, useful for non-symbolic icons.<br><strong>Refresh</strong>: Re-apply color/font at a fixed interval, useful for "
-"widgets that recreate or recolor content themselves.<br><strong>Keep original</strong>: Do not change the text/icon color, useful for widgets that manage their own colors."
-msgstr ""
-"Sửa màu/phông chữ của chữ và biểu tượng cho các tiện ích mà cách thông thường không hoạt động hoặc bị tiện ích đặt lại.<br> <strong>Mặt nạ</strong>: Buộc màu trên biểu tượng SVG, hữu ích cho biểu tượng dạng ký hiệu.<br><strong>Hiệu ứng màu</strong>: Buộc màu trên chữ và biểu tượng bằng hiệu ứng hậu kỳ, hữu ích cho biểu tượng không phải dạng ký hiệu.<br><strong>Làm mới</strong>: Áp dụng lại màu/"
-"phông chữ theo chu kỳ cố định, hữu ích cho các tiện ích tự tạo lại hoặc tự đổi màu nội dung.<br><strong>Giữ nguyên gốc</strong>: Không thay đổi màu chữ/biểu tượng, hữu ích cho các tiện ích tự quản lý màu của chúng."
+msgid "Refresh interval:"
+msgstr "Chu kỳ làm mới:"
 
 #: ../contents/ui/configTextIconFix.qml
 msgid "Apply the changes and restart plasmashell for changes to take full effect."
@@ -1420,6 +1422,13 @@ msgstr "Ẩn tiện ích (hiển thị trong chế độ chỉnh sửa bảng đ
 #: ../contents/ui/main.qml
 msgid "A Plasmashell restart is required to remove all the modifications made by %1. Run systemctl restart --user plasma-plasmashell or log out and log back in."
 msgstr "Cần khởi động lại Plasmashell để gỡ bỏ mọi sửa đổi do %1 tạo ra. Hãy chạy systemctl restart --user plasma-plasmashell hoặc đăng xuất rồi đăng nhập lại."
+
+#~ msgid ""
+#~ "Fix text and icon colors/font for widgets where the normal method doesn't work or is reset by the widget.<br> <strong>Mask</strong>: Force color on SVG icons, useful for symbolic icons.<br><strong>Color Effect</strong>: Force color on text and icons using post-processing effect, useful for non-symbolic icons.<br><strong>Refresh</strong>: Re-apply color/font at a fixed interval, useful for "
+#~ "widgets that recreate or recolor content themselves.<br><strong>Keep original</strong>: Do not change the text/icon color, useful for widgets that manage their own colors."
+#~ msgstr ""
+#~ "Sửa màu/phông chữ của chữ và biểu tượng cho các tiện ích mà cách thông thường không hoạt động hoặc bị tiện ích đặt lại.<br> <strong>Mặt nạ</strong>: Buộc màu trên biểu tượng SVG, hữu ích cho biểu tượng dạng ký hiệu.<br><strong>Hiệu ứng màu</strong>: Buộc màu trên chữ và biểu tượng bằng hiệu ứng hậu kỳ, hữu ích cho biểu tượng không phải dạng ký hiệu.<br><strong>Làm mới</strong>: Áp dụng lại "
+#~ "màu/phông chữ theo chu kỳ cố định, hữu ích cho các tiện ích tự tạo lại hoặc tự đổi màu nội dung.<br><strong>Giữ nguyên gốc</strong>: Không thay đổi màu chữ/biểu tượng, hữu ích cho các tiện ích tự quản lý màu của chúng."
 
 #~ msgid "If you enjoy using the plugin please consider sponsoring or donating so I can dedicate more time to maintain and improve this and <a href=\"%1\">my other projects</a>."
 #~ msgstr "Nếu bạn thích dùng phần bổ trợ này, hãy cân nhắc tài trợ hoặc quyên góp để tôi có thêm thời gian duy trì và cải thiện nó cũng như <a href=\"%1\">các dự án khác của tôi</a>."
