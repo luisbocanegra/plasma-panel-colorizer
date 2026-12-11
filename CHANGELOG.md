@@ -1,5 +1,20 @@
 # Changelog
 
+## [8.3.0](https://github.com/luisbocanegra/plasma-panel-colorizer/compare/v8.2.0...v8.3.0) (2026-12-11)
+
+
+### Features
+
+* improve text/icons colorization and make force mode opt-in ([5fef6a0](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/5fef6a0c008eda50486d7241b80291ccfab17bd9))
+* increase margin limits ([#615](https://github.com/luisbocanegra/plasma-panel-colorizer/issues/615)) ([b864bfa](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/b864bfacf7478749a62159299eadf5f0cf3964aa))
+* update Traditional Chinese translation ([c7ed4b2](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/c7ed4b2c752f64308fd9f22b40398628191ce516))
+
+
+### Bug Fixes
+
+* restore panel clickable area workaround on Plasma 6.8.x and older ([21061d0](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/21061d00aaa984f517bac29b5fd8263755f1f966)), closes [#617](https://github.com/luisbocanegra/plasma-panel-colorizer/issues/617)
+* stop gdbus monitor when the signal script exits ([fff5a73](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/fff5a7355417bedd2e90e64528b9c9caca82f14e)), closes [#618](https://github.com/luisbocanegra/plasma-panel-colorizer/issues/618)
+
 ## [8.2.0](https://github.com/luisbocanegra/plasma-panel-colorizer/compare/v8.1.0...v8.2.0) (2026-11-25)
 
 
