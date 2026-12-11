@@ -15,12 +15,13 @@ Kirigami.AbstractCard {
     required property bool inTray
     required property bool reload
     required property bool keepOriginal
+    required property bool forceTextIconColor
     readonly property bool mask: method.mask ?? false
     readonly property bool effect: method.multiEffect ?? false
 
-    signal updateWidget(bool mask, bool effect, bool reload, bool keepOriginal)
+    signal updateWidget(bool mask, bool effect, bool reload, bool keepOriginal, bool forceTextIconColor)
 
-    checked: root.mask || root.effect || root.reload || root.keepOriginal
+    checked: root.mask || root.effect || root.reload || root.keepOriginal || root.forceTextIconColor
 
     contentItem: RowLayout {
         Kirigami.Icon {
@@ -91,7 +92,18 @@ Kirigami.AbstractCard {
             checked: root.keepOriginal
             icon.name: checked ? "checkmark-symbolic" : "dialog-close-symbolic"
             onCheckedChanged: {
-                root.updateWidget(root.mask, root.effect, root.reload, checked);
+                root.updateWidget(root.mask, root.effect, root.reload, checked, root.forceTextIconColor);
+            }
+        }
+
+        Button {
+            text: i18n("Force text/icon")
+            enabled: !root.keepOriginal
+            checkable: true
+            checked: root.forceTextIconColor
+            icon.name: checked ? "checkmark-symbolic" : "dialog-close-symbolic"
+            onCheckedChanged: {
+                root.updateWidget(root.mask, root.effect, root.reload, root.keepOriginal, checked);
             }
         }
 
@@ -104,7 +116,7 @@ Kirigami.AbstractCard {
             checked: root.method.mask
             icon.name: checked ? "checkmark-symbolic" : "dialog-close-symbolic"
             onCheckedChanged: {
-                root.updateWidget(checked, root.effect, root.reload, root.keepOriginal);
+                root.updateWidget(checked, root.effect, root.reload, root.keepOriginal, root.forceTextIconColor);
             }
         }
 
@@ -117,7 +129,7 @@ Kirigami.AbstractCard {
             checked: root.method.multiEffect
             icon.name: checked ? "checkmark-symbolic" : "dialog-close-symbolic"
             onCheckedChanged: {
-                root.updateWidget(root.mask, checked, root.reload, root.keepOriginal);
+                root.updateWidget(root.mask, checked, root.reload, root.keepOriginal, root.forceTextIconColor);
             }
         }
 
@@ -130,7 +142,7 @@ Kirigami.AbstractCard {
             checked: root.reload
             icon.name: checked ? "checkmark-symbolic" : "dialog-close-symbolic"
             onCheckedChanged: {
-                root.updateWidget(root.mask, root.effect, checked, root.keepOriginal);
+                root.updateWidget(root.mask, root.effect, checked, root.keepOriginal, root.forceTextIconColor);
             }
         }
     }
