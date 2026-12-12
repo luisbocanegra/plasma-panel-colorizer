@@ -1086,7 +1086,10 @@ function getTrayIconFromRules(rules, trayItemProperties) {
     return (
         filtered.find((rule) => {
             const match = rule.hash || rule.match;
-            if (match === trayItemProperties.trayIconHash) {
+            if (
+                match === trayItemProperties.trayIconHash ||
+                match === trayItemProperties.iconName
+            ) {
                 return true;
             }
             const re = new RegExp(match);
