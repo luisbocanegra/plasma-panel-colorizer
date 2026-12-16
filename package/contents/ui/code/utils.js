@@ -526,6 +526,37 @@ function mergeConfigs(sourceConfig, newConfig) {
     return newConfig;
 }
 
+function isPlainObject(value) {
+    return typeof value === "object" && value !== null && !Array.isArray(value);
+}
+
+/**
+ * Return only the parts of `config` that differ from `defaults`.
+ * Nested objects are compared key by key, arrays and other values as a whole.
+ * Keys that are not in `defaults` are always kept.
+ * The result can be turned back into the full config with mergeConfigs(defaults, result).
+ */
+function getConfigDiff(defaults, config) {
+    const diff = {};
+    for (let key in config) {
+        const value = config[key];
+        if (!isPlainObject(defaults) || !defaults.hasOwnProperty(key)) {
+            diff[key] = value;
+            continue;
+        }
+        const defaultValue = defaults[key];
+        if (isPlainObject(defaultValue) && isPlainObject(value)) {
+            const nested = getConfigDiff(defaultValue, value);
+            if (Object.keys(nested).length > 0) {
+                diff[key] = nested;
+            }
+        } else if (JSON.stringify(defaultValue) !== JSON.stringify(value)) {
+            diff[key] = value;
+        }
+    }
+    return diff;
+}
+
 function stringify(config) {
     return JSON.stringify(config, null, null);
 }
@@ -540,8 +571,11 @@ function loadPreset(presetContent, item, ignoredConfigs, defaults, store) {
             })
         )
             continue;
-        if (key === "globalSettings") {
-            val = val;
+        if (key === "globalSettings" && defaults) {
+            // presets may only contain the settings that differ from the defaults,
+            // migrate old presets first so their settings aren't replaced by defaults
+            fixGlobalSettingsV3(val);
+            val = mergeConfigs(defaults, val);
         }
         const valStr = stringify(val);
         if (store) {
