@@ -410,19 +410,25 @@ msgstr "Cuando no haya widgets visibles"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Distance from screen edge:"
-msgstr ""
+msgstr "Distancia desde el borde de la pantalla:"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Plasma 6.4 and newer only supports adjacent panels in the same screen edge, if two or more panels share the same space they will overlap.<br>By increasing this distance you can avoid that, simulating a stacked layout. Works best with panels that can hide."
 msgstr ""
+"Plasma 6.4 y posteriores solo admiten paneles adyacentes en el mismo borde de "
+"la pantalla; si dos o más paneles comparten el mismo espacio, se "
+"superpondrán.<br>Aumentar esta distancia permite evitarlo, simulando una "
+"disposición apilada. Funciona mejor con paneles que se pueden ocultar."
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Requires a Wayland session."
-msgstr ""
+msgstr "Requiere una sesión de Wayland."
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "C++ plugin not found. Install the plugin and restart plasmashell to use this feature. See <a href=\"%1\">install instructions</a>."
 msgstr ""
+"Plugin C++ no encontrado. Instala el plugin y reinicia plasmashell para usar "
+"esta función. Consulta las <a href=\"%1\">instrucciones de instalación</a>."
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Customization"
@@ -455,6 +461,8 @@ msgstr "Ocupado"
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Change element appearance based on their state, configuration is stacked on top of the Normal appearance"
 msgstr ""
+"Cambia la apariencia de los elementos según su estado; la configuración se "
+"aplica sobre la apariencia Normal"
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Blur custom background (Beta)"
@@ -491,10 +499,16 @@ msgstr "Espaciado:"
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "<strong>Odd spacing</strong> value will be automatically converted to <strong>even</strong> when <strong>Widget Islands</strong> feature is used."
 msgstr ""
+"El valor de <strong>espaciado impar</strong> se convierte automáticamente en "
+"<strong>par</strong> cuando se usa la función <strong>Islas de "
+"Widgets</strong>."
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Spacing of 0 on Plasma 6.8.2 and older may cause plasmashell to freeze when dragging things on it outside of edit mode, see <a href=\"%1\">#593</a>."
 msgstr ""
+"Un espaciado de 0 en Plasma 6.8.2 y anteriores puede bloquear plasmashell al "
+"arrastrar elementos sobre él fuera del modo edición, más información <a "
+"href=\"%1\">#593</a>."
 
 #: ../contents/ui/components/FormWidgetSettings.qml
 msgid "Custom font:"
@@ -683,6 +697,8 @@ msgstr "¡Gracias por usar %1!"
 #: ../contents/ui/components/SupportMe.qml
 msgid "Consider sponsoring or donating to support the continued maintenance of this and <a href=\"%1\">my other projects</a>."
 msgstr ""
+"Considera patrocinar o donar para apoyar el mantenimiento de este proyecto y "
+"de <a href=\"%1\">mis otros proyectos</a>."
 
 #: ../contents/ui/components/SupportMe.qml
 msgid "You can also"
@@ -730,11 +746,11 @@ msgstr "Eliminar"
 
 #: ../contents/ui/components/WidgetCardTextIconFixes.qml
 msgid "Keep original"
-msgstr ""
+msgstr "Mantener original"
 
 #: ../contents/ui/components/WidgetCardTextIconFixes.qml
 msgid "Force text/icon"
-msgstr ""
+msgstr "Forzar texto/icono"
 
 #: ../contents/ui/components/WidgetCardTextIconFixes.qml
 msgid "Mask"
@@ -766,11 +782,13 @@ msgstr "Widgets"
 
 #: ../contents/ui/configAppearance.qml
 msgid "Tray Widgets"
-msgstr ""
+msgstr "Widgets de la bandeja"
 
 #: ../contents/ui/configBlacklistWidgets.qml
 msgid "Blacklist widgets to exclude them from customization. A logout may be required for some widgets to fully restore their original appearance."
 msgstr ""
+"Excluye widgets de la personalización. Es posible que debas cerrar sesión "
+"para que algunos widgets recuperen por completo su apariencia original."
 
 #: ../contents/ui/configBlacklistWidgets.qml ../contents/ui/configTrayIconsReplacer.qml
 msgid "Remove all"
@@ -1074,7 +1092,7 @@ msgstr "Recargar ajustes"
 
 #: ../contents/ui/configPresets.qml
 msgid "Search presets"
-msgstr ""
+msgstr "Buscar ajustes"
 
 #: ../contents/ui/configPresets.qml
 msgid "Built-in"
@@ -1099,10 +1117,18 @@ msgstr "Actualizar previsualización"
 #: ../contents/ui/configStockPanelSettings.qml
 msgid "Changing panel position may cause Plasma to crash when moving panels between perpendicular edges (e.g from top to left)."
 msgstr ""
+"Cambiar la posición del panel puede hacer que Plasma se cierre "
+"inesperadamente al mover paneles entre bordes perpendiculares (p. ej., de "
+"arriba a la izquierda)."
 
 #: ../contents/ui/configStockPanelSettings.qml
 msgid "Screen option requires <b>Plasma 6.3</b> or newer.<br>Opacity option requires Plasma <b>6.6</b> or newer and depends on the current Plasma Theme. For finer control or full transparency use <b>Panel Opacity</b> and <b>Native panel background</b> options in <b>Appearance</b> tab instead."
 msgstr ""
+"La opción Pantalla requiere <b>Plasma 6.3</b> o posterior.<br>La opción "
+"Opacidad requiere Plasma <b>6.6</b> o posterior y depende del tema de Plasma "
+"actual. Para un control más preciso o una transparencia total, usa las "
+"opciones <b>Opacidad del panel</b> y <b>Fondo nativo del panel</b> de la "
+"pestaña <b>Apariencia</b>."
 
 #: ../contents/ui/configStockPanelSettings.qml
 msgid "Screen"
@@ -1222,11 +1248,11 @@ msgstr "Mostrar/Ocultar"
 
 #: ../contents/ui/configStockPanelSettings.qml
 msgid "Hide:"
-msgstr ""
+msgstr "Ocultar:"
 
 #: ../contents/ui/configStockPanelSettings.qml
 msgid "Hidden panels are visible in Edit Mode."
-msgstr ""
+msgstr "Los paneles ocultos son visibles en el Modo edición."
 
 #: ../contents/ui/configTextIconFix.qml
 msgid "Restore default (removes all icon and text fixes)"
@@ -1237,6 +1263,17 @@ msgid ""
 "Most widgets will follow the configured foreground color. If a widget doesn’t, or keeps changing them back, choose a fix below.<br><strong>Force text/icon</strong>: Overrides widget's static custom colors.<br><strong>Mask</strong>: Force color on SVG icons, fills the icon with a solid color, recommended only for symbolic icons.<br><strong>Color Effect</strong>: Force color on icons using a post-"
 "processing effect.<br><strong>Refresh</strong>: Re-apply color at the interval specified below, overrides the widget's dynamic custom colors.<br><strong>Keep original</strong>: Do not change the text/icon color."
 msgstr ""
+"La mayoría de los widgets seguirán el color de primer plano configurado. Si "
+"un widget no lo hace, o vuelve a cambiar los colores, elige una corrección a "
+"continuación.<br><strong>Forzar texto/icono</strong>: sobrescribe los colores "
+"personalizados estáticos del widget.<br><strong>Máscara</strong>: fuerza el "
+"color en los iconos SVG y rellena el icono con un color sólido; se recomienda "
+"solo para iconos simbólicos.<br><strong>Efecto de color</strong>: fuerza el "
+"color en los iconos mediante un efecto de "
+"posprocesado.<br><strong>Actualizar</strong>: vuelve a aplicar el color en el "
+"intervalo indicado abajo y sobrescribe los colores personalizados dinámicos "
+"del widget.<br><strong>Mantener original</strong>: no cambia el color del "
+"texto ni del icono."
 
 #: ../contents/ui/configTextIconFix.qml
 msgid "Refresh interval:"
@@ -1245,10 +1282,12 @@ msgstr "Intervalo de actualización:"
 #: ../contents/ui/configTextIconFix.qml
 msgid "Apply the changes and restart plasmashell for changes to take full effect."
 msgstr ""
+"Aplica los cambios y reinicia plasmashell para que tengan efecto por "
+"completo."
 
 #: ../contents/ui/configTextIconFix.qml
 msgid "Restart plasmashell"
-msgstr ""
+msgstr "Reiniciar plasmashell"
 
 #: ../contents/ui/configTrayIconsReplacer.qml
 msgid "Add new"
