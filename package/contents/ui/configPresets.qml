@@ -172,7 +172,9 @@ KCM.SimpleKCM {
                 let val = config[name];
                 let parsed = JSON.parse(val);
                 if (name === "globalSettings") {
-                    val = Utils.mergeConfigs(Globals.defaultConfig, parsed);
+                    // only store the settings that differ from the defaults
+                    Utils.fixArraysAsObjects(parsed);
+                    parsed = Utils.getConfigDiff(Globals.defaultConfig, parsed);
                 }
                 output[name] = parsed;
             }
