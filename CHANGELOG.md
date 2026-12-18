@@ -1,5 +1,17 @@
 # Changelog
 
+## [8.4.0](https://github.com/luisbocanegra/plasma-panel-colorizer/compare/v8.3.0...v8.4.0) (2026-12-18)
+
+
+### Features
+
+* update Ukrainian translation ([2b5b6c6](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/2b5b6c633135597b025448d621f965ec2a7cb7df)), closes [#627](https://github.com/luisbocanegra/plasma-panel-colorizer/issues/627)
+
+
+### Bug Fixes
+
+* match tray icon replacement rules against the icon name ([e20ecbb](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/e20ecbb4082043a797a41b6da03700ef4b614eda))
+
 ## [8.3.0](https://github.com/luisbocanegra/plasma-panel-colorizer/compare/v8.2.0...v8.3.0) (2026-12-11)
 
 
