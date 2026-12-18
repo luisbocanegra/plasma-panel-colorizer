@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: colorizer\n"
 "Report-Msgid-Bugs-To: https://github.com/luisbocanegra/plasma-panel-colorizer\n"
-"POT-Creation-Date: 2026-12-18 02:05-0600\n"
+"POT-Creation-Date: 2026-12-11 00:49+0000\n"
 "PO-Revision-Date: 2026-12-13 15:52+0100\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Ukrainian <uk@li.org>\n"
@@ -1014,6 +1014,14 @@ msgstr "Натискання на віджет"
 msgid "Action:"
 msgstr "Дія:"
 
+#: ../contents/ui/configPresetWidgetOverrides.qml
+msgid "Create configuration overrides and apply them to one or multiple widgets. These overrides should be saved to a preset in <strong>Presets</strong> tab or they will be lost when presets change!"
+msgstr "Створюйте перевизначення конфігурації та застосовуйте їх до одного або кількох віджетів. Ці перевизначення потрібно зберегти у профіль на вкладці <strong>Профілі</strong>, інакше їх буде втрачено під час зміни профілю!"
+
+#: ../contents/ui/configPresetWidgetOverrides.qml
+msgid "Name:"
+msgstr "Назва:"
+
 #: ../contents/ui/configPresets.qml
 msgid "Delete preset"
 msgstr "Видалити профіль"
@@ -1085,14 +1093,6 @@ msgstr "Створити мініатюру"
 #: ../contents/ui/configPresets.qml
 msgid "Update preview"
 msgstr "Оновити мініатюру"
-
-#: ../contents/ui/configPresetWidgetOverrides.qml
-msgid "Create configuration overrides and apply them to one or multiple widgets. These overrides should be saved to a preset in <strong>Presets</strong> tab or they will be lost when presets change!"
-msgstr "Створюйте перевизначення конфігурації та застосовуйте їх до одного або кількох віджетів. Ці перевизначення потрібно зберегти у профіль на вкладці <strong>Профілі</strong>, інакше їх буде втрачено під час зміни профілю!"
-
-#: ../contents/ui/configPresetWidgetOverrides.qml
-msgid "Name:"
-msgstr "Назва:"
 
 #: ../contents/ui/configStockPanelSettings.qml
 msgid "Changing panel position may cause Plasma to crash when moving panels between perpendicular edges (e.g from top to left)."
