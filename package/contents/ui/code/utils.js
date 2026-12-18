@@ -1088,14 +1088,21 @@ function getTrayIconFromRules(rules, trayItemProperties) {
             const match = rule.hash || rule.match;
             if (
                 match === trayItemProperties.trayIconHash ||
-                match === trayItemProperties.iconName
+                match === trayItemProperties.iconName ||
+                match === trayItemProperties.title ||
+                match === trayItemProperties.name
             ) {
                 return true;
             }
-            const re = new RegExp(match);
-            return (
-                re.test(trayItemProperties.title) || re.test(trayItemProperties.name)
-            );
+            try {
+                const re = new RegExp(match);
+                return (
+                    re.test(trayItemProperties.title) ||
+                    re.test(trayItemProperties.name)
+                );
+            } catch (e) {
+                return false;
+            }
         })?.icon ?? ""
     );
 }
