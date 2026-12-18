@@ -1,0 +1,1642 @@
+# Translation of colorizer in FRENCH
+# Copyright (C) 2026
+# This file is distributed under the same license as the colorizer package.
+# mountaa <125566357+mountaa@users.noreply.github.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: colorizer\n"
+"Report-Msgid-Bugs-To: https://github.com/luisbocanegra/plasma-panel-colorizer\n"
+"POT-Creation-Date: 2026-12-11 00:49+0000\n"
+"PO-Revision-Date: 2026-12-18 12:00+0100\n"
+"Last-Translator: mountaa <125566357+mountaa@users.noreply.github.com>\n"
+"Language-Team: french <LL@li.org>\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../metadata.json
+msgid "Panel colorizer"
+msgstr "Panel Colorizer"
+
+#: ../metadata.json
+msgid "Latte-Dock and WM status bar customization features for the default Plasma panel"
+msgstr ""
+"Fonctions de personnalisation du tableau de bord par défaut de Plasma, dans "
+"l’esprit de Latte-Dock et des barres d’état de gestionnaires de fenêtres"
+
+#: ../contents/config/config.qml
+msgid "Presets"
+msgstr "Préréglages"
+
+#: ../contents/config/config.qml
+msgid "Presets auto-loading"
+msgstr "Chargement automatique des préréglages"
+
+#: ../contents/config/config.qml
+msgid "Appearance"
+msgstr "Apparence"
+
+#: ../contents/config/config.qml
+msgid "Stock Panel Settings"
+msgstr "Paramètres natifs du tableau de bord"
+
+#: ../contents/config/config.qml
+msgid "Widget Islands"
+msgstr "Îlots de widgets"
+
+#: ../contents/config/config.qml
+msgid "Preset Overrides"
+msgstr "Surcharges du préréglage"
+
+#: ../contents/config/config.qml
+msgid "Global Overrides"
+msgstr "Surcharges globales"
+
+#: ../contents/config/config.qml
+msgid "Text/Icon Color Fixes"
+msgstr "Corrections de couleur du texte et des icônes"
+
+#: ../contents/config/config.qml
+msgid "Blacklist Widgets"
+msgstr "Exclure des widgets"
+
+#: ../contents/config/config.qml
+msgid "Hide Widgets"
+msgstr "Masquer des widgets"
+
+#: ../contents/config/config.qml
+msgid "System Tray Icons Replacer"
+msgstr "Remplacement des icônes de la boîte à miniatures"
+
+#: ../contents/config/config.qml
+msgid "General"
+msgstr "Général"
+
+#: ../contents/config/config.qml
+msgid "Support Me"
+msgstr "Me soutenir"
+
+#: ../contents/ui/components/CategoryDisabled.qml
+msgid "Panel Colorizer is disabled"
+msgstr "Panel Colorizer est désactivé"
+
+#: ../contents/ui/components/CategoryDisabled.qml ../contents/ui/components/FormWidgetSettings.qml ../contents/ui/configTrayIconsReplacer.qml
+msgid "Enable"
+msgstr "Activer"
+
+#: ../contents/ui/components/ColorPickerGradientList.qml ../contents/ui/components/ColorPickerList.qml ../contents/ui/components/FormColors.qml
+msgid "Widget background"
+msgstr "Arrière-plan des widgets"
+
+#: ../contents/ui/components/DesktopView.qml
+msgid "Panel not found, this widget must be placed on a panel to work"
+msgstr ""
+"Tableau de bord introuvable, ce widget doit être placé sur un tableau de bord "
+"pour fonctionner"
+
+#: ../contents/ui/components/FontFamilyChooser.qml
+msgid "Search fonts"
+msgstr "Rechercher des polices"
+
+#: ../contents/ui/components/FormBorder.qml ../contents/ui/components/FormWidgetSettings.qml
+msgid "Border"
+msgstr "Bordure"
+
+#: ../contents/ui/components/FormBorder.qml ../contents/ui/components/FormPadding.qml ../contents/ui/components/FormShadow.qml ../contents/ui/components/FormShape.qml ../contents/ui/configGeneral.qml
+#: ../contents/ui/configPresetAutoload.qml ../contents/ui/configStockPanelSettings.qml ../contents/ui/configWidgetIslands.qml
+msgid "Enabled:"
+msgstr "Activé :"
+
+#: ../contents/ui/components/FormBorder.qml ../contents/ui/components/FormColors.qml ../contents/ui/components/FormShadow.qml ../contents/ui/components/FormShape.qml
+msgid "Disabled"
+msgstr "Désactivé"
+
+#: ../contents/ui/components/FormBorder.qml
+msgid "Width:"
+msgstr "Largeur :"
+
+#: ../contents/ui/components/FormBorder.qml
+msgid "Use an integer when using <strong>Widget Islands</strong> to avoid rendering issues! See <a href=\"%1\">#64</a>."
+msgstr ""
+"Utilisez un nombre entier avec les <strong>Îlots de widgets</strong> pour "
+"éviter les problèmes de rendu ! Voir <a href=\"%1\">#64</a>."
+
+#: ../contents/ui/components/FormBorder.qml
+msgid "Custom widths:"
+msgstr "Largeurs personnalisées :"
+
+#: ../contents/ui/components/FormColors.qml ../contents/ui/components/FormWidgetSettings.qml
+msgid "Color"
+msgstr "Couleur"
+
+#: ../contents/ui/components/FormColors.qml ../contents/ui/components/FormWidgetSettings.qml
+msgid "Enable:"
+msgstr "Activer :"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Animation:"
+msgstr "Animation :"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Interval (ms):"
+msgstr "Intervalle (ms) :"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Smoothing (ms):"
+msgstr "Lissage (ms) :"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Color source:"
+msgstr "Source de la couleur :"
+
+#: ../contents/ui/components/FormColors.qml ../contents/ui/configStockPanelSettings.qml
+msgid "Custom"
+msgstr "Personnalisée"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "A fixed custom color"
+msgstr "Une couleur personnalisée fixe"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "System"
+msgstr "Système"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Color that updates with your System theme"
+msgstr "Couleur qui change avec le thème du système"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Custom list"
+msgstr "Liste personnalisée"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Define a list of colors that will be applied to all the elements, wraps around if there are more elements than colors"
+msgstr ""
+"Définissez une liste de couleurs appliquée à tous les éléments ; elle "
+"recommence au début s’il y a plus d’éléments que de couleurs"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Random"
+msgstr "Aléatoire"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Random color for each element"
+msgstr "Couleur aléatoire pour chaque élément"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Follow"
+msgstr "Suivre"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Follow the color of a parent element"
+msgstr "Suivre la couleur d’un élément parent"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Gradient"
+msgstr "Dégradé"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Horizontal or vertical customizable color gradient"
+msgstr "Dégradé de couleurs personnalisable, horizontal ou vertical"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Image"
+msgstr "Image"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "High resolution images can slow down the desktop when the panel or widget size changes!"
+msgstr ""
+"Les images en haute résolution peuvent ralentir le bureau quand la taille du "
+"tableau de bord ou du widget change !"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Element:"
+msgstr "Élément :"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Panel background"
+msgstr "Arrière-plan du tableau de bord"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Tray widget background"
+msgstr "Arrière-plan des widgets de la boîte à miniatures"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Positioning:"
+msgstr "Positionnement :"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Stretch"
+msgstr "Étirer"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Tile"
+msgstr "Mosaïque"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Scaled and Cropped"
+msgstr "Mise à l’échelle et rognage"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Image:"
+msgstr "Image :"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Pick a image file"
+msgstr "Choisir un fichier image"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Image files"
+msgstr "Fichiers image"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "All files"
+msgstr "Tous les fichiers"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Color:"
+msgstr "Couleur :"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Color set:"
+msgstr "Jeu de couleurs :"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Colors:"
+msgstr "Couleurs :"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Orientation:"
+msgstr "Orientation :"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Horizontal"
+msgstr "Horizontale"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Vertical"
+msgstr "Verticale"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Gradient steps:"
+msgstr "Étapes du dégradé :"
+
+#: ../contents/ui/components/FormColors.qml ../contents/ui/configGeneral.qml
+msgid "Alpha:"
+msgstr "Alpha :"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Contrast Correction"
+msgstr "Correction du contraste"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Saturation:"
+msgstr "Saturation :"
+
+#: ../contents/ui/components/FormColors.qml
+msgid "Lightness:"
+msgstr "Luminosité :"
+
+#: ../contents/ui/components/FormPadding.qml
+msgid "Padding"
+msgstr "Marge intérieure"
+
+#: ../contents/ui/components/FormPadding.qml
+msgid "Horizontal and vertical padding only work properly when the panel is on the same orientation."
+msgstr ""
+"Les marges intérieures horizontale et verticale ne fonctionnent correctement "
+"que si le tableau de bord a la même orientation."
+
+#: ../contents/ui/components/FormShadow.qml ../contents/ui/components/FormWidgetSettings.qml
+msgid "Shadow"
+msgstr "Ombre"
+
+#: ../contents/ui/components/FormShadow.qml
+msgid "Size:"
+msgstr "Taille :"
+
+#: ../contents/ui/components/FormShadow.qml
+msgid "X offset:"
+msgstr "Décalage X :"
+
+#: ../contents/ui/components/FormShadow.qml
+msgid "Y offset:"
+msgstr "Décalage Y :"
+
+#: ../contents/ui/components/FormShape.qml
+msgid "Radius"
+msgstr "Rayon"
+
+#: ../contents/ui/components/FormShape.qml
+msgid "Margin"
+msgstr "Marge"
+
+#: ../contents/ui/components/FormShape.qml
+msgid "Requires plasmashell restart after disabling to restore the default. <a href=\"#\">Restart now</a>."
+msgstr ""
+"Nécessite un redémarrage de plasmashell après la désactivation pour rétablir "
+"la valeur par défaut. <a href=\"#\">Redémarrer maintenant</a>."
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Native panel:"
+msgstr "Tableau de bord natif :"
+
+#: ../contents/ui/components/FormWidgetSettings.qml ../contents/ui/configGeneral.qml
+msgid "Background"
+msgstr "Arrière-plan"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Disable to make panel fully transparent, removes contrast and blur effects."
+msgstr ""
+"Désactivez pour rendre le tableau de bord entièrement transparent ; supprime "
+"les effets de contraste et de flou."
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "⚠️ Disabling this breaks the panel clickable area and applet dialogs positioning when the panel is in floating mode! See <a href=\"%1\">#80</a>."
+msgstr ""
+"⚠️ Désactiver cette option perturbe la zone cliquable du tableau de bord et "
+"le positionnement des fenêtres des applets quand il est en mode flottant ! "
+"Voir <a href=\"%1\">#80</a>."
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "The shadow from the Plasma theme"
+msgstr "L’ombre du thème Plasma"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Opacity:"
+msgstr "Opacité :"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Set to 0 to keep the mask required for custom background blur."
+msgstr ""
+"Réglez sur 0 pour conserver le masque nécessaire au flou personnalisé de "
+"l’arrière-plan."
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Floating applets:"
+msgstr "Applets flottants :"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Allow changes (Plasma 6.4.0 and later)"
+msgstr "Autoriser les modifications (Plasma 6.4.0 et versions ultérieures)"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid ""
+"Since version 6.4.0, Plasma now has a built-in <b>Floating panel and applets</b> option, enabling this overrides that option.\n"
+"⚠️Changing <b>Floating</b> from the panel configuration will not work with this is enabled!"
+msgstr ""
+"Depuis la version 6.4.0, Plasma propose une option intégrée <b>Tableau de "
+"bord et applets flottants</b> ; activer ce réglage la remplace.\n⚠️Modifier "
+"<b>Flottant</b> dans la configuration du tableau de bord n’aura aucun effet "
+"tant que ce réglage est activé !"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Wide expand button:"
+msgstr "Bouton de développement large :"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Make the System Tray expand button use the same size as the other tray items"
+msgstr ""
+"Donne au bouton de développement de la boîte à miniatures la même taille "
+"qu’aux autres éléments"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Custom cell height:"
+msgstr "Hauteur de cellule personnalisée :"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Custom cell width:"
+msgstr "Largeur de cellule personnalisée :"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Force floating applets"
+msgstr "Forcer les applets flottants"
+
+#: ../contents/ui/components/FormWidgetSettings.qml ../contents/ui/configPresetAutoload.qml
+msgid "Floating panel:"
+msgstr "Tableau de bord flottant :"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Remove custom background rounded corners and borders on screen edge when panel is not floating"
+msgstr ""
+"Supprimer les coins arrondis et les bordures de l’arrière-plan personnalisé "
+"au bord de l’écran quand le tableau de bord n’est pas flottant"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Resize panel length when panel enters/exits floating state (instead of just moving)"
+msgstr ""
+"Redimensionner la longueur du tableau de bord quand il entre en mode flottant "
+"ou en sort (au lieu de seulement le déplacer)"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Hide panel:"
+msgstr "Masquer le tableau de bord :"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "When there are no widgets visible"
+msgstr "Quand aucun widget n’est visible"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Distance from screen edge:"
+msgstr "Distance par rapport au bord de l’écran :"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid ""
+"Plasma 6.4 and newer only supports adjacent panels in the same screen edge, if two or more panels share the same space they will overlap.<br>By increasing this distance you can avoid that, "
+"simulating a stacked layout. Works best with panels that can hide."
+msgstr ""
+"Plasma 6.4 et les versions ultérieures ne prennent en charge que des tableaux "
+"de bord adjacents sur un même bord d’écran ; si plusieurs tableaux de bord "
+"partagent le même espace, ils se chevauchent.<br>Augmenter cette distance "
+"permet de l’éviter en simulant une disposition empilée. Fonctionne mieux avec "
+"des tableaux de bord qui peuvent se masquer."
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Requires a Wayland session."
+msgstr "Nécessite une session Wayland."
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "C++ plugin not found. Install the plugin and restart plasmashell to use this feature. See <a href=\"%1\">install instructions</a>."
+msgstr ""
+"Module C++ introuvable. Installez le module et redémarrez plasmashell pour "
+"utiliser cette fonction. Voir les <a href=\"%1\">instructions "
+"d’installation</a>."
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Customization"
+msgstr "Personnalisation"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "State:"
+msgstr "État :"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Normal"
+msgstr "Normal"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Hover"
+msgstr "Survol"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Expanded"
+msgstr "Développé"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Needs attention"
+msgstr "Demande l’attention"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Busy"
+msgstr "Occupé"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Change element appearance based on their state, configuration is stacked on top of the Normal appearance"
+msgstr ""
+"Modifie l’apparence des éléments selon leur état ; cette configuration "
+"s’ajoute à l’apparence Normal"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Blur custom background (Beta)"
+msgstr "Flouter l’arrière-plan personnalisé (bêta)"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Draw a custom blur mask behind the custom background(s).<br><strong>Native panel background must be enabled with opacity of 0 for this to work as intended.</strong>"
+msgstr ""
+"Dessine un masque de flou personnalisé derrière le ou les arrière-plans "
+"personnalisés.<br><strong>L’arrière-plan natif du tableau de bord doit être "
+"activé avec une opacité de 0 pour que cela fonctionne comme prévu.</strong>"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "C++ plugin not found, this feature will not work. Install the plugin and reboot or restart plasmashell to be able to use it. See <a href=\"%1\">install instructions</a>."
+msgstr ""
+"Module C++ introuvable, cette fonction ne marchera pas. Installez le module, "
+"puis redémarrez l’ordinateur ou plasmashell pour pouvoir l’utiliser. Voir les "
+"<a href=\"%1\">instructions d’installation</a>."
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Clipping (Experimental)"
+msgstr "Découpe (expérimental)"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Clip the widget content to the custom background radius.<br>Clipping widgets against the panel is not supported yet, see <a href=\"%1\">#275</a>."
+msgstr ""
+"Découpe le contenu du widget selon le rayon de l’arrière-plan "
+"personnalisé.<br>La découpe des widgets par rapport au tableau de bord n’est "
+"pas encore prise en charge, voir <a href=\"%1\">#275</a>."
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Shape"
+msgstr "Forme"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Font"
+msgstr "Police"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Spacing:"
+msgstr "Espacement :"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "<strong>Odd spacing</strong> value will be automatically converted to <strong>even</strong> when <strong>Widget Islands</strong> feature is used."
+msgstr ""
+"Une valeur d’<strong>espacement impaire</strong> est automatiquement "
+"convertie en valeur <strong>paire</strong> quand la fonction <strong>Îlots de "
+"widgets</strong> est utilisée."
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Spacing of 0 on Plasma 6.8.2 and older may cause plasmashell to freeze when dragging things on it outside of edit mode, see <a href=\"%1\">#593</a>."
+msgstr ""
+"Un espacement de 0 avec Plasma 6.8.2 et les versions antérieures peut bloquer "
+"plasmashell lorsque des éléments y sont glissés en dehors du mode d’édition, "
+"voir <a href=\"%1\">#593</a>."
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Custom font:"
+msgstr "Police personnalisée :"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "A plasmashell restart is required to restore the original values after disabling any font setting. <a href=\"#\">Restart now</a>."
+msgstr ""
+"Un redémarrage de plasmashell est nécessaire pour rétablir les valeurs "
+"d’origine après la désactivation d’un réglage de police. <a "
+"href=\"#\">Redémarrer maintenant</a>."
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Font family:"
+msgstr "Famille de polices :"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Override"
+msgstr "Remplacer"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Italic:"
+msgstr "Italique :"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Underline:"
+msgstr "Souligné :"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Font weight:"
+msgstr "Graisse de la police :"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Font size:"
+msgstr "Taille de la police :"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Background Color"
+msgstr "Couleur d’arrière-plan"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Foreground Color"
+msgstr "Couleur de premier plan"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Primary Border"
+msgstr "Bordure principale"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Secondary Border"
+msgstr "Bordure secondaire"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Background Shadow"
+msgstr "Ombre de l’arrière-plan"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Background Shadow Color"
+msgstr "Couleur de l’ombre de l’arrière-plan"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Foreground Shadow"
+msgstr "Ombre du premier plan"
+
+#: ../contents/ui/components/FormWidgetSettings.qml
+msgid "Foreground Shadow Color"
+msgstr "Couleur de l’ombre du premier plan"
+
+#: ../contents/ui/components/Header.qml
+msgid "None"
+msgstr "Aucun"
+
+#: ../contents/ui/components/Header.qml
+msgid "Enable %1:"
+msgstr "Activer %1 :"
+
+#: ../contents/ui/components/Header.qml ../contents/ui/main.qml
+msgid "Last preset loaded:"
+msgstr "Dernier préréglage chargé :"
+
+#: ../contents/ui/components/Header.qml
+msgid "Version:"
+msgstr "Version :"
+
+#: ../contents/ui/components/Header.qml
+msgid "Changelog"
+msgstr "Journal des modifications"
+
+#: ../contents/ui/components/Header.qml
+msgid "Releases"
+msgstr "Versions"
+
+#: ../contents/ui/components/Header.qml
+msgid "Home page"
+msgstr "Page d’accueil"
+
+#: ../contents/ui/components/Header.qml
+msgid "KDE Store"
+msgstr "KDE Store"
+
+#: ../contents/ui/components/Header.qml
+msgid "Issues"
+msgstr "Problèmes"
+
+#: ../contents/ui/components/Header.qml
+msgid "Current issues"
+msgstr "Problèmes en cours"
+
+#: ../contents/ui/components/Header.qml
+msgid "Report a bug"
+msgstr "Signaler un bogue"
+
+#: ../contents/ui/components/Header.qml
+msgid "Request a feature"
+msgstr "Demander une fonctionnalité"
+
+#: ../contents/ui/components/Header.qml
+msgid "Help"
+msgstr "Aide"
+
+#: ../contents/ui/components/Header.qml
+msgid "FAQ"
+msgstr "FAQ"
+
+#: ../contents/ui/components/Header.qml
+msgid "GitHub Discussions"
+msgstr "Discussions GitHub"
+
+#: ../contents/ui/components/Header.qml
+msgid "Send an email"
+msgstr "Envoyer un courriel"
+
+#: ../contents/ui/components/Header.qml
+msgid "Translate"
+msgstr "Traduire"
+
+#: ../contents/ui/components/Header.qml
+msgid "Donate"
+msgstr "Faire un don"
+
+#: ../contents/ui/components/Header.qml
+msgid "More projects"
+msgstr "Autres projets"
+
+#: ../contents/ui/components/Header.qml ../contents/ui/components/PopupView.qml
+msgid "Running version of the widget (%1) is different to the one on disk (%2), please log out and back in (or restart plasmashell user unit) to ensure things work correctly!"
+msgstr ""
+"La version du widget en cours d’exécution (%1) est différente de celle "
+"présente sur le disque (%2). Déconnectez-vous puis reconnectez-vous (ou "
+"redémarrez l’unité utilisateur plasmashell) pour que tout fonctionne "
+"correctement !"
+
+#: ../contents/ui/components/PopupView.qml
+msgid "Select a preset"
+msgstr "Sélectionner un préréglage"
+
+#: ../contents/ui/components/PopupView.qml
+msgid "Running outdated version of %1"
+msgstr "Une version obsolète de %1 est en cours d’exécution"
+
+#: ../contents/ui/components/SettingImportExport.qml
+msgid "Import"
+msgstr "Importer"
+
+#: ../contents/ui/components/SettingImportExport.qml
+msgid "Export"
+msgstr "Exporter"
+
+#: ../contents/ui/components/SettingImportExport.qml
+msgid "Export these settings to the default configuration folder and import them in other instances of Panel Colorizer"
+msgstr ""
+"Exporter ces réglages vers le dossier de configuration par défaut et les "
+"importer dans d’autres instances de Panel Colorizer"
+
+#: ../contents/ui/components/SettingImportExport.qml
+msgid "Export current settings?"
+msgstr "Exporter les réglages actuels ?"
+
+#: ../contents/ui/components/SettingImportExport.qml
+msgid "Import saved settings?"
+msgstr "Importer les réglages enregistrés ?"
+
+#: ../contents/ui/components/SettingImportExport.qml
+msgid "This will overwrite any previous export!"
+msgstr "Cela écrasera toute exportation précédente !"
+
+#: ../contents/ui/components/SettingImportExport.qml
+msgid "This will replace your current settings!"
+msgstr "Cela remplacera vos réglages actuels !"
+
+#: ../contents/ui/components/SupportMe.qml
+msgid "Thank you for using %1!"
+msgstr "Merci d’utiliser %1 !"
+
+#: ../contents/ui/components/SupportMe.qml
+msgid "Consider sponsoring or donating to support the continued maintenance of this and <a href=\"%1\">my other projects</a>."
+msgstr ""
+"Vous pouvez parrainer ce projet ou faire un don pour soutenir sa maintenance "
+"et celle de <a href=\"%1\">mes autres projets</a>."
+
+#: ../contents/ui/components/SupportMe.qml
+msgid "You can also"
+msgstr "Vous pouvez aussi"
+
+#: ../contents/ui/components/SupportMe.qml
+msgid "Star the project on GitHub"
+msgstr "Ajouter une étoile au projet sur GitHub"
+
+#: ../contents/ui/components/SupportMe.qml
+msgid "Rate in the KDE Store"
+msgstr "Donner une note sur le KDE Store"
+
+#: ../contents/ui/components/SupportMe.qml
+msgid "Translate %1 to your language"
+msgstr "Traduire %1 dans votre langue"
+
+#: ../contents/ui/components/WidgetCardBlacklist.qml ../contents/ui/components/WidgetCardConfig.qml ../contents/ui/components/WidgetCardHide.qml ../contents/ui/components/WidgetCardTextIconFixes.qml
+msgid "System Tray"
+msgstr "Boîte à miniatures"
+
+#: ../contents/ui/components/WidgetCardBlacklist.qml
+msgid "Blacklist"
+msgstr "Exclure"
+
+#: ../contents/ui/components/WidgetCardConfig.qml
+msgid "Clear"
+msgstr "Effacer"
+
+#: ../contents/ui/components/WidgetCardConfig.qml
+msgid "Add"
+msgstr "Ajouter"
+
+#: ../contents/ui/components/WidgetCardHide.qml
+msgid "Hide"
+msgstr "Masquer"
+
+#: ../contents/ui/components/WidgetCardOverride.qml
+msgid "Edit"
+msgstr "Modifier"
+
+#: ../contents/ui/components/WidgetCardOverride.qml ../contents/ui/configPresets.qml
+msgid "Delete"
+msgstr "Supprimer"
+
+#: ../contents/ui/components/WidgetCardTextIconFixes.qml
+msgid "Keep original"
+msgstr "Conserver l’original"
+
+#: ../contents/ui/components/WidgetCardTextIconFixes.qml
+msgid "Force text/icon"
+msgstr "Forcer le texte et l’icône"
+
+#: ../contents/ui/components/WidgetCardTextIconFixes.qml
+msgid "Mask"
+msgstr "Masque"
+
+#: ../contents/ui/components/WidgetCardTextIconFixes.qml
+msgid "Effect"
+msgstr "Effet"
+
+#: ../contents/ui/components/WidgetCardTextIconFixes.qml
+msgid "Refresh"
+msgstr "Actualiser"
+
+#: ../contents/ui/configAppearance.qml
+msgid ""
+"Not getting the expected result? Make sure you're editing the correct element.<br>Custom blur not working? Try reinstalling/rebuilding the C++ plugin using the latest source, <a href=\"%1\">see "
+"instructions</a>."
+msgstr ""
+"Vous n’obtenez pas le résultat attendu ? Vérifiez que vous modifiez le bon "
+"élément.<br>Le flou personnalisé ne fonctionne pas ? Essayez de réinstaller "
+"ou de recompiler le module C++ à partir des sources les plus récentes, <a "
+"href=\"%1\">voir les instructions</a>."
+
+#: ../contents/ui/configAppearance.qml
+msgid "Restore default (removes all customizations)"
+msgstr ""
+"Rétablir les valeurs par défaut (supprime toutes les personnalisations)"
+
+#: ../contents/ui/configAppearance.qml
+msgid "Panel"
+msgstr "Tableau de bord"
+
+#: ../contents/ui/configAppearance.qml ../contents/ui/configGlobalWidgetOverrides.qml ../contents/ui/configPresetWidgetOverrides.qml
+msgid "Widgets"
+msgstr "Widgets"
+
+#: ../contents/ui/configAppearance.qml
+msgid "Tray Widgets"
+msgstr "Widgets de la boîte à miniatures"
+
+#: ../contents/ui/configBlacklistWidgets.qml
+msgid "Blacklist widgets to exclude them from customization. A logout may be required for some widgets to fully restore their original appearance."
+msgstr ""
+"Excluez des widgets de la personnalisation. Une déconnexion peut être "
+"nécessaire pour que certains widgets retrouvent entièrement leur apparence "
+"d’origine."
+
+#: ../contents/ui/configBlacklistWidgets.qml ../contents/ui/configTrayIconsReplacer.qml
+msgid "Remove all"
+msgstr "Tout supprimer"
+
+#: ../contents/ui/configBlacklistWidgets.qml
+msgid "Blacklist spacers"
+msgstr "Exclure les espaceurs"
+
+#: ../contents/ui/configGeneral.qml
+msgid "Hide widget:"
+msgstr "Masquer le widget :"
+
+#: ../contents/ui/configGeneral.qml
+msgid "Visible in Panel Edit Mode"
+msgstr "Visible dans le mode d’édition du tableau de bord"
+
+#: ../contents/ui/configGeneral.qml
+msgid "Configure from any widget:"
+msgstr "Configurer depuis n’importe quel widget :"
+
+#: ../contents/ui/configGeneral.qml
+msgid "Disable to remove <b>%1</b> option from other widget's context (right-click) menu."
+msgstr ""
+"Désactivez pour retirer l’option <b>%1</b> du menu contextuel (clic droit) "
+"des autres widgets."
+
+#: ../contents/ui/configGeneral.qml
+msgid "Debug mode:"
+msgstr "Mode de débogage :"
+
+#: ../contents/ui/configGeneral.qml
+msgid "Show debugging information"
+msgstr "Afficher les informations de débogage"
+
+#: ../contents/ui/configGeneral.qml
+msgid "Grid"
+msgstr "Grille"
+
+#: ../contents/ui/configGeneral.qml
+msgid "Enabled"
+msgstr "Activée"
+
+#: ../contents/ui/configGeneral.qml
+msgid "Visible while configuring"
+msgstr "Visible pendant la configuration"
+
+#: ../contents/ui/configGeneral.qml
+msgid "Minor line:"
+msgstr "Ligne secondaire :"
+
+#: ../contents/ui/configGeneral.qml
+msgid "spacing"
+msgstr "espacement"
+
+#: ../contents/ui/configGeneral.qml
+msgid "Major line:"
+msgstr "Ligne principale :"
+
+#: ../contents/ui/configGeneral.qml
+msgid "every"
+msgstr "toutes les"
+
+#: ../contents/ui/configGeneral.qml
+msgid "Property change animations"
+msgstr "Animations des changements de propriétés"
+
+#: ../contents/ui/configGeneral.qml
+msgid "Duration:"
+msgstr "Durée :"
+
+#: ../contents/ui/configGeneral.qml
+msgid "D-Bus Service"
+msgstr "Service D-Bus"
+
+#: ../contents/ui/configGeneral.qml
+msgid "D-Bus name:"
+msgstr "Nom D-Bus :"
+
+#: ../contents/ui/configGeneral.qml
+msgid "Each Panel Colorizer instance has its own D-Bus name."
+msgstr "Chaque instance de Panel Colorizer a son propre nom D-Bus."
+
+#: ../contents/ui/configGeneral.qml
+msgid "Python 3 executable:"
+msgstr "Exécutable Python 3 :"
+
+#: ../contents/ui/configGeneral.qml
+msgid "Required to run the D-Bus service in the background"
+msgstr "Nécessaire pour exécuter le service D-Bus en arrière-plan"
+
+#: ../contents/ui/configGeneral.qml
+msgid "Usage examples:"
+msgstr "Exemples d’utilisation :"
+
+#: ../contents/ui/configGeneral.qml
+msgid "Apply a preset:"
+msgstr "Appliquer un préréglage :"
+
+#: ../contents/ui/configGeneral.qml
+msgid "Preview and switch presets using fzf + qdbus6 + jq:"
+msgstr "Prévisualiser et changer de préréglage avec fzf + qdbus6 + jq :"
+
+#: ../contents/ui/configGeneral.qml
+msgid "Hide/show this panel"
+msgstr "Masquer/afficher ce tableau de bord"
+
+#: ../contents/ui/configGeneral.qml
+msgid "Hide/show all panels"
+msgstr "Masquer/afficher tous les tableaux de bord"
+
+#: ../contents/ui/configGlobalWidgetOverrides.qml
+msgid ""
+"Create configuration overrides and apply them to one or multiple widgets. These overrides are independent of presets and will be applied on top of the current settings and across presets.<br>To "
+"blacklist a widget from modifications, <b>uncheck</b> options <b>Enable</b> and <b>Fallback</b>, and apply the override to the widget."
+msgstr ""
+"Créez des surcharges de configuration et appliquez-les à un ou plusieurs "
+"widgets. Ces surcharges sont indépendantes des préréglages et s’appliquent "
+"par-dessus les réglages actuels, quel que soit le préréglage.<br>Pour exclure "
+"un widget des modifications, <b>décochez</b> les options <b>Activer</b> et "
+"<b>Repli</b>, puis appliquez la surcharge au widget."
+
+#: ../contents/ui/configGlobalWidgetOverrides.qml ../contents/ui/configPresetWidgetOverrides.qml
+msgid "Restore default (removes all overrides)"
+msgstr "Rétablir les valeurs par défaut (supprime toutes les surcharges)"
+
+#: ../contents/ui/configGlobalWidgetOverrides.qml ../contents/ui/configPresetWidgetOverrides.qml
+msgid "Configuration overrides"
+msgstr "Surcharges de configuration"
+
+#: ../contents/ui/configGlobalWidgetOverrides.qml ../contents/ui/configPresetWidgetOverrides.qml
+msgid "New override"
+msgstr "Nouvelle surcharge"
+
+#: ../contents/ui/configGlobalWidgetOverrides.qml ../contents/ui/configPresetWidgetOverrides.qml
+msgid "Override settings"
+msgstr "Réglages de la surcharge"
+
+#: ../contents/ui/configGlobalWidgetOverrides.qml ../contents/ui/configPresetWidgetOverrides.qml
+msgid "Override name"
+msgstr "Nom de la surcharge"
+
+#: ../contents/ui/configGlobalWidgetOverrides.qml ../contents/ui/configPresetWidgetOverrides.qml
+msgid "Rename"
+msgstr "Renommer"
+
+#: ../contents/ui/configGlobalWidgetOverrides.qml
+msgid "Fallback:"
+msgstr "Repli :"
+
+#: ../contents/ui/configGlobalWidgetOverrides.qml
+msgid "Fallback to the Global/Preset widget settings for disabled options, except for <b>Enable</b> and <b>Blur</>."
+msgstr ""
+"Utiliser les réglages de widget globaux ou du préréglage pour les options "
+"désactivées, sauf <b>Activer</b> et <b>Flou</b>."
+
+#: ../contents/ui/configGlobalWidgetOverrides.qml ../contents/ui/configPresetWidgetOverrides.qml
+msgid "Overrides are applied from top to bottom, if two or more configuration overrides share the same option, the last occurence replaces the value of the previous one."
+msgstr ""
+"Les surcharges s’appliquent de haut en bas ; si plusieurs surcharges de "
+"configuration définissent la même option, la dernière remplace la valeur de "
+"la précédente."
+
+#: ../contents/ui/configHideWidgets.qml
+msgid ""
+"Hidden widgets can still be activated using keyboard shortcuts and are always visible in the Desktop Edit Mode.<br>The activation shortcut can be configured from the <b>Keyboard Shortcuts</b> page "
+"on each widget's configuration window."
+msgstr ""
+"Les widgets masqués peuvent toujours être activés avec des raccourcis clavier "
+"et restent visibles dans le mode d’édition du bureau.<br>Le raccourci "
+"d’activation se configure dans la page <b>Raccourcis clavier</b> de la "
+"fenêtre de configuration de chaque widget."
+
+#: ../contents/ui/configHideWidgets.qml
+msgid "Restore default (controlled by each widget)"
+msgstr "Rétablir la valeur par défaut (contrôlée par chaque widget)"
+
+#: ../contents/ui/configPresetAutoload.qml
+msgid "Toggle Panel Colorizer"
+msgstr "Activer/désactiver Panel Colorizer"
+
+#: ../contents/ui/configPresetAutoload.qml
+msgid "Switch presets"
+msgstr "Changer de préréglage"
+
+#: ../contents/ui/configPresetAutoload.qml
+msgid "Show popup"
+msgstr "Afficher la fenêtre contextuelle"
+
+#: ../contents/ui/configPresetAutoload.qml
+msgid "Do nothing"
+msgstr "Ne rien faire"
+
+#: ../contents/ui/configPresetAutoload.qml
+msgid ""
+"Automatically switch between different presets based on the Panel and window states.<br>Disable preset auto-loading before making changes to presets, unsaved preset settings will be lost when auto-"
+"loading switches to other preset!"
+msgstr ""
+"Change automatiquement de préréglage selon l’état du tableau de bord et des "
+"fenêtres.<br>Désactivez le chargement automatique avant de modifier des "
+"préréglages : les réglages non enregistrés seront perdus si un autre "
+"préréglage est chargé automatiquement !"
+
+#: ../contents/ui/configPresetAutoload.qml
+msgid "Remove all auto-loading conditions"
+msgstr "Supprimer toutes les conditions de chargement automatique"
+
+#: ../contents/ui/configPresetAutoload.qml
+msgid "Auto-loading conditions"
+msgstr "Conditions de chargement automatique"
+
+#: ../contents/ui/configPresetAutoload.qml
+msgid ""
+"Priorities go in descending order. E.g. if both <b>Maximized window is shown</b> and <b>Panel touching window</b> have a preset selected, and there is a maximized window on the screen, the "
+"<b>Maximized</b> preset will be applied."
+msgstr ""
+"Les priorités vont par ordre décroissant. Par exemple, si un préréglage est "
+"sélectionné pour <b>Une fenêtre maximisée est affichée</b> et pour <b>Le "
+"tableau de bord touche une fenêtre</b>, et qu’une fenêtre maximisée est "
+"présente à l’écran, le préréglage <b>Maximisée</b> s’applique."
+
+#: ../contents/ui/configPresetAutoload.qml
+msgid "Window tracking:"
+msgstr "Suivi des fenêtres :"
+
+#: ../contents/ui/configPresetAutoload.qml
+msgid "Per screen"
+msgstr "Par écran"
+
+#: ../contents/ui/configPresetAutoload.qml
+msgid "Active only"
+msgstr "Fenêtre active uniquement"
+
+#: ../contents/ui/configPresetAutoload.qml
+msgid "Active window fallback"
+msgstr "Repli de la fenêtre active"
+
+#: ../contents/ui/configPresetAutoload.qml
+msgid "Track KWin's top window when there is no active one in the screen."
+msgstr ""
+"Suivre la fenêtre au premier plan de KWin quand aucune n’est active à "
+"l’écran."
+
+#: ../contents/ui/configPresetAutoload.qml
+msgid "Fullscreen window:"
+msgstr "Fenêtre en plein écran :"
+
+#: ../contents/ui/configPresetAutoload.qml
+msgid "Maximized window:"
+msgstr "Fenêtre maximisée :"
+
+#: ../contents/ui/configPresetAutoload.qml
+msgid "Window touching panel:"
+msgstr "Fenêtre touchant le tableau de bord :"
+
+#: ../contents/ui/configPresetAutoload.qml
+msgid "Active window:"
+msgstr "Fenêtre active :"
+
+#: ../contents/ui/configPresetAutoload.qml
+msgid "At least one window is visible:"
+msgstr "Au moins une fenêtre est visible :"
+
+#: ../contents/ui/configPresetAutoload.qml
+msgid "activity:"
+msgstr "activité :"
+
+#: ../contents/ui/configPresetAutoload.qml
+msgid "Normal:"
+msgstr "Normal :"
+
+#: ../contents/ui/configPresetAutoload.qml
+msgid "Widget Click"
+msgstr "Clic sur le widget"
+
+#: ../contents/ui/configPresetAutoload.qml
+msgid "Action:"
+msgstr "Action :"
+
+#: ../contents/ui/configPresetWidgetOverrides.qml
+msgid "Create configuration overrides and apply them to one or multiple widgets. These overrides should be saved to a preset in <strong>Presets</strong> tab or they will be lost when presets change!"
+msgstr ""
+"Créez des surcharges de configuration et appliquez-les à un ou plusieurs "
+"widgets. Ces surcharges doivent être enregistrées dans un préréglage depuis "
+"l’onglet <strong>Préréglages</strong>, sinon elles seront perdues au "
+"changement de préréglage !"
+
+#: ../contents/ui/configPresetWidgetOverrides.qml
+msgid "Name:"
+msgstr "Nom :"
+
+#: ../contents/ui/configPresets.qml
+msgid "Delete preset"
+msgstr "Supprimer le préréglage"
+
+#: ../contents/ui/configPresets.qml
+msgid "This will permanently delete the file from your system!"
+msgstr "Cela supprimera définitivement le fichier de votre système !"
+
+#: ../contents/ui/configPresets.qml
+msgid "Update preset"
+msgstr "Mettre à jour le préréglage"
+
+#: ../contents/ui/configPresets.qml
+msgid "Preset configuration will be overwritten!"
+msgstr "La configuration du préréglage sera écrasée !"
+
+#: ../contents/ui/configPresets.qml
+msgid "Create preset preview?"
+msgstr "Créer un aperçu du préréglage ?"
+
+#: ../contents/ui/configPresets.qml
+msgid "Current preview will be overwritten!"
+msgstr "L’aperçu actuel sera écrasé !"
+
+#: ../contents/ui/configPresets.qml
+msgid "Create preset"
+msgstr "Créer un préréglage"
+
+#: ../contents/ui/configPresets.qml
+msgid ""
+"Changes to the current preset are not synced to disk automatically. You should come back to this tab and update it manually before switching to a different preset, otherwise unsaved preset settings "
+"will be lost when presets change!"
+msgstr ""
+"Les modifications du préréglage actuel ne sont pas enregistrées "
+"automatiquement sur le disque. Revenez dans cet onglet pour le mettre à jour "
+"manuellement avant de passer à un autre préréglage, sinon les réglages non "
+"enregistrés seront perdus !"
+
+#: ../contents/ui/configPresets.qml
+msgid "Restore default preset"
+msgstr "Rétablir le préréglage par défaut"
+
+#: ../contents/ui/configPresets.qml
+msgid "New from current settings"
+msgstr "Nouveau à partir des réglages actuels"
+
+#: ../contents/ui/configPresets.qml
+msgid "Save"
+msgstr "Enregistrer"
+
+#: ../contents/ui/configPresets.qml
+msgid "Refresh presets"
+msgstr "Actualiser les préréglages"
+
+#: ../contents/ui/configPresets.qml
+msgid "Search presets"
+msgstr "Rechercher des préréglages"
+
+#: ../contents/ui/configPresets.qml
+msgid "Built-in"
+msgstr "Intégré"
+
+#: ../contents/ui/configPresets.qml
+msgid "Load"
+msgstr "Charger"
+
+#: ../contents/ui/configPresets.qml
+msgid "Update"
+msgstr "Mettre à jour"
+
+#: ../contents/ui/configPresets.qml
+msgid "Create preview"
+msgstr "Créer un aperçu"
+
+#: ../contents/ui/configPresets.qml
+msgid "Update preview"
+msgstr "Mettre à jour l’aperçu"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Changing panel position may cause Plasma to crash when moving panels between perpendicular edges (e.g from top to left)."
+msgstr ""
+"Changer la position du tableau de bord peut faire planter Plasma lors du "
+"passage d’un bord à un bord perpendiculaire (par ex. du haut vers la gauche)."
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid ""
+"Screen option requires <b>Plasma 6.3</b> or newer.<br>Opacity option requires Plasma <b>6.6</b> or newer and depends on the current Plasma Theme. For finer control or full transparency use <b>Panel "
+"Opacity</b> and <b>Native panel background</b> options in <b>Appearance</b> tab instead."
+msgstr ""
+"L’option Écran nécessite <b>Plasma 6.3</b> ou une version "
+"ultérieure.<br>L’option Opacité nécessite Plasma <b>6.6</b> ou une version "
+"ultérieure et dépend du thème Plasma actuel. Pour un contrôle plus fin ou une "
+"transparence totale, utilisez plutôt les options <b>Opacité du tableau de "
+"bord</b> et <b>Arrière-plan natif du tableau de bord</b> de l’onglet "
+"<b>Apparence</b>."
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Screen"
+msgstr "Écran"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Screen:"
+msgstr "Écran :"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Position"
+msgstr "Position"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Position:"
+msgstr "Position :"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Top"
+msgstr "Haut"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Bottom"
+msgstr "Bas"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Left"
+msgstr "Gauche"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Right"
+msgstr "Droite"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Alignment"
+msgstr "Alignement"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Alignment:"
+msgstr "Alignement :"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Center"
+msgstr "Centre"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Length mode"
+msgstr "Mode de longueur"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Mode:"
+msgstr "Mode :"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Fill"
+msgstr "Remplir"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Fit content"
+msgstr "Adapter au contenu"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Visibility"
+msgstr "Visibilité"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Always visible"
+msgstr "Toujours visible"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Auto hide"
+msgstr "Masquer automatiquement"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Dodge windows"
+msgstr "Éviter les fenêtres"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Windows go below"
+msgstr "Les fenêtres passent en dessous"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Opacity"
+msgstr "Opacité"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Adaptive"
+msgstr "Adaptative"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Opaque"
+msgstr "Opaque"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Translucent"
+msgstr "Translucide"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Floating"
+msgstr "Flottant"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Floating:"
+msgstr "Flottant :"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Thickness"
+msgstr "Épaisseur"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Thickness:"
+msgstr "Épaisseur :"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Show/Hide"
+msgstr "Afficher/Masquer"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Hide:"
+msgstr "Masquer :"
+
+#: ../contents/ui/configStockPanelSettings.qml
+msgid "Hidden panels are visible in Edit Mode."
+msgstr "Les tableaux de bord masqués sont visibles dans le mode d’édition."
+
+#: ../contents/ui/configTextIconFix.qml
+msgid "Restore default (removes all icon and text fixes)"
+msgstr ""
+"Rétablir les valeurs par défaut (supprime toutes les corrections d’icônes et "
+"de texte)"
+
+#: ../contents/ui/configTextIconFix.qml
+msgid ""
+"Most widgets will follow the configured foreground color. If a widget doesn’t, or keeps changing them back, choose a fix below.<br><strong>Force text/icon</strong>: Overrides widget's static custom "
+"colors.<br><strong>Mask</strong>: Force color on SVG icons, fills the icon with a solid color, recommended only for symbolic icons.<br><strong>Color Effect</strong>: Force color on icons using a "
+"post-processing effect.<br><strong>Refresh</strong>: Re-apply color at the interval specified below, overrides the widget's dynamic custom colors.<br><strong>Keep original</strong>: Do not change "
+"the text/icon color."
+msgstr ""
+"La plupart des widgets suivent la couleur de premier plan configurée. Si un "
+"widget ne le fait pas, ou rétablit sans cesse ses couleurs, choisissez une "
+"correction ci-dessous.<br><strong>Forcer le texte et l’icône</strong> : "
+"remplace les couleurs personnalisées statiques du "
+"widget.<br><strong>Masque</strong> : force la couleur des icônes SVG en "
+"remplissant l’icône d’une couleur unie, recommandé uniquement pour les icônes "
+"symboliques.<br><strong>Effet de couleur</strong> : force la couleur des "
+"icônes avec un effet de post-traitement.<br><strong>Actualiser</strong> : "
+"réapplique la couleur à l’intervalle indiqué ci-dessous, remplace les "
+"couleurs personnalisées dynamiques du widget.<br><strong>Conserver "
+"l’original</strong> : ne change pas la couleur du texte et des icônes."
+
+#: ../contents/ui/configTextIconFix.qml
+msgid "Refresh interval:"
+msgstr "Intervalle d’actualisation :"
+
+#: ../contents/ui/configTextIconFix.qml
+msgid "Apply the changes and restart plasmashell for changes to take full effect."
+msgstr ""
+"Appliquez les modifications et redémarrez plasmashell pour qu’elles prennent "
+"pleinement effet."
+
+#: ../contents/ui/configTextIconFix.qml
+msgid "Restart plasmashell"
+msgstr "Redémarrer plasmashell"
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "Add new"
+msgstr "Ajouter"
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "Sort"
+msgstr "Trier"
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "Replace System Tray icons with icons from the current icon theme or a local file. The built-in rules icons are part of <a href=\"%1\">Papirus icon theme</a>."
+msgstr ""
+"Remplacez les icônes de la boîte à miniatures par des icônes du thème "
+"d’icônes actuel ou par un fichier local. Les icônes des règles intégrées font "
+"partie du <a href=\"%1\">thème d’icônes Papirus</a>."
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "C++ plugin not found, this feature will not work. Install the plugin and reboot or restart plasmashell to be able to use it <a href=\"%1\">Install instructions</a>."
+msgstr ""
+"Module C++ introuvable, cette fonction ne marchera pas. Installez le module, "
+"puis redémarrez l’ordinateur ou plasmashell pour pouvoir l’utiliser. <a "
+"href=\"%1\">Instructions d’installation</a>."
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "The installed version of the C++ plugin doesn't support this feature, update the plugin and reboot or restart plasmashell to be able to use it <a href=\"%1\">Install instructions</a>."
+msgstr ""
+"La version installée du module C++ ne prend pas en charge cette fonction. "
+"Mettez à jour le module, puis redémarrez l’ordinateur ou plasmashell pour "
+"pouvoir l’utiliser. <a href=\"%1\">Instructions d’installation</a>."
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "Log icon changes:"
+msgstr "Journaliser les changements d’icônes :"
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "Icon hashes will be printed to the system log"
+msgstr "Les empreintes des icônes seront écrites dans le journal du système"
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "Enable built-in rules:"
+msgstr "Activer les règles intégrées :"
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "Show"
+msgstr "Afficher"
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "How to use"
+msgstr "Mode d’emploi"
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid ""
+"1. Enable <b>Log icon changes</b> above<br>2. Run <b>journalctl -f</b> from terminal<br>3. Hover the System tray entry or trigger an icon change<br>4. Copy one of the properties: icon SHA1, icon "
+"name, name or title<br>5. Add a new rule with the matching property you choose and specify the replacement icon name or file"
+msgstr ""
+"1. Activez <b>Journaliser les changements d’icônes</b> ci-dessus<br>2. Lancez "
+"<b>journalctl -f</b> dans un terminal<br>3. Survolez l’entrée de la boîte à "
+"miniatures ou provoquez un changement d’icône<br>4. Copiez l’une des "
+"propriétés : SHA1 de l’icône, nom de l’icône, nom ou titre<br>5. Ajoutez une "
+"règle avec la propriété choisie et indiquez le nom ou le fichier de l’icône "
+"de remplacement"
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "<b>Note</b>: There are some rules without icon as there was no matching one in Papirus, you can override those with your own icons by copying the rule to <b>User Replacements</b>"
+msgstr ""
+"<b>Remarque</b> : certaines règles n’ont pas d’icône, car Papirus n’en "
+"propose pas de correspondante. Vous pouvez utiliser vos propres icônes en "
+"copiant la règle dans <b>Règles utilisateur</b>"
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid ""
+"<b>Note</b>: Some applications like Signal are missing accumulated notification icons, contribution of missing icons via GitHub pull request or issue is very welcome, please do so by providing the "
+"the description + icon SHA1/icon name/title/name + icon-name from Papirus (panel/status icons only if no matching icon exists, otherwise it can be omitted)"
+msgstr ""
+"<b>Remarque</b> : il manque des icônes de notifications accumulées pour "
+"certaines applications comme Signal. Les contributions d’icônes manquantes "
+"sont les bienvenues par pull request ou ticket GitHub : indiquez la "
+"description + le SHA1/nom de l’icône/titre/nom + le nom de l’icône dans "
+"Papirus (icônes de tableau de bord ou d’état uniquement ; si aucune icône ne "
+"correspond, ce nom peut être omis)"
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "<b>Note</b>: Matching properties (especially the SHA1) may change when applications get updated, rules will need to be updated when that happens."
+msgstr ""
+"<b>Remarque</b> : les propriétés de correspondance (surtout le SHA1) peuvent "
+"changer lors de la mise à jour des applications ; les règles devront alors "
+"être mises à jour."
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "<b>Note</b>: Plasma widgets in the system tray are not supported by this feature as widgets provide their own visual content and logic."
+msgstr ""
+"<b>Remarque</b> : les widgets Plasma de la boîte à miniatures ne sont pas "
+"pris en charge par cette fonction, car ils fournissent leur propre contenu "
+"visuel et leur propre logique."
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "Built-in Rules (read only)"
+msgstr "Règles intégrées (lecture seule)"
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "User Rules"
+msgstr "Règles utilisateur"
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "Whether or not this replacement is enabled"
+msgstr "Indique si ce remplacement est activé"
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "Description (optional)"
+msgstr "Description (facultatif)"
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "Description"
+msgstr "Description"
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "SHA1, string or regex to match"
+msgstr "SHA1, chaîne ou expression régulière à rechercher"
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "Icon SHA1, title or name of the target tray item"
+msgstr ""
+"SHA1 de l’icône, titre ou nom de l’élément visé dans la boîte à miniatures"
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "Custom icon"
+msgstr "Icône personnalisée"
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "Icon name or file"
+msgstr "Nom ou fichier de l’icône"
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "Edit icon"
+msgstr "Modifier l’icône"
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgctxt "@item:inmenu Open icon chooser dialog"
+msgid "Choose…"
+msgstr "Choisir…"
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgctxt "@action:inmenu"
+msgid "Remove icon"
+msgstr "Supprimer l’icône"
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "Copy to User Rules"
+msgstr "Copier dans les règles utilisateur"
+
+#: ../contents/ui/configTrayIconsReplacer.qml
+msgid "Duplicate rule"
+msgstr "Dupliquer la règle"
+
+#: ../contents/ui/configWidgetIslands.qml
+msgid "Create widget islands by placing separator widgets around them."
+msgstr ""
+"Créez des îlots de widgets en plaçant des widgets séparateurs autour d’eux."
+
+#: ../contents/ui/configWidgetIslands.qml
+msgid ""
+"<strong>How to use</strong><br>1. Add the widget that will act as islands separator to the panel(by default the Plasma's Panel Spacer widget will be used)<br>2. Select the separator widget "
+"below<br>3. Add as many separators as you need and move them to create islands."
+msgstr ""
+"<strong>Mode d’emploi</strong><br>1. Ajoutez au tableau de bord le widget qui "
+"servira de séparateur d’îlots (par défaut, l’espaceur de tableau de bord de "
+"Plasma est utilisé)<br>2. Sélectionnez le widget séparateur ci-dessous<br>3. "
+"Ajoutez autant de séparateurs que nécessaire et déplacez-les pour créer les "
+"îlots."
+
+#: ../contents/ui/configWidgetIslands.qml
+msgid ""
+"<strong>Notes</strong><br>- Widget custom background or border is required for this option to have a visible effect.<br>- If the widgets in your panel have different thickness, add margins to the "
+"widgets custom background in the Appearance tab."
+msgstr ""
+"<strong>Remarques</strong><br>- Un arrière-plan ou une bordure personnalisés "
+"des widgets sont nécessaires pour que cette option ait un effet visible.<br>- "
+"Si les widgets de votre tableau de bord ont des épaisseurs différentes, "
+"ajoutez des marges à leur arrière-plan personnalisé dans l’onglet Apparence."
+
+#: ../contents/ui/configWidgetIslands.qml
+msgid ""
+"<strong>Need a separator widget?</strong><br>- <a href=\"%1\">Panel Colorizer Islands Separator</a> visible only in Edit Mode.<br>- <a href=\"%2\">Advanced Separator</a> always visible and "
+"configurable."
+msgstr ""
+"<strong>Besoin d’un widget séparateur ?</strong><br>- <a href=\"%1\">Panel "
+"Colorizer Islands Separator</a>, visible uniquement en mode d’édition.<br>- "
+"<a href=\"%2\">Advanced Separator</a>, toujours visible et configurable."
+
+#: ../contents/ui/configWidgetIslands.qml
+msgid "Separator widget:"
+msgstr "Widget séparateur :"
+
+#: ../contents/ui/configWidgetIslands.qml
+msgid ""
+"Select the widget that will act as separator for the islands.<br><br>Note that the separator widget itself does not need to be visible for it to work, so you can use an invisible spacer/separator "
+"for example."
+msgstr ""
+"Sélectionnez le widget qui servira de séparateur pour les îlots.<br><br>Le "
+"widget séparateur n’a pas besoin d’être visible pour fonctionner : vous "
+"pouvez par exemple utiliser un espaceur ou un séparateur invisible."
+
+#: ../contents/ui/configWidgetIslands.qml
+msgid "Require two separators per island:"
+msgstr "Exiger deux séparateurs par îlot :"
+
+#: ../contents/ui/configWidgetIslands.qml
+msgid ""
+"Always require two separators for a group of widgets to become an island. By default, an arrangement of<br>%1 creates two islands.<br><br>Enabling this option makes it so that islands do not share "
+"separators, so for example an arrangement of<br>%2 is required to create two islands.<br><br>Enable this if your islands separator is not a panel spacer and you want to explicitly define the start "
+"and end of each island."
+msgstr ""
+"Toujours exiger deux séparateurs pour qu’un groupe de widgets devienne un "
+"îlot. Par défaut, une disposition de<br>%1 crée deux îlots.<br><br>Avec cette "
+"option, les îlots ne partagent pas leurs séparateurs : il faut par exemple "
+"une disposition de<br>%2 pour créer deux îlots.<br><br>Activez-la si votre "
+"séparateur d’îlots n’est pas un espaceur de tableau de bord et que vous "
+"voulez définir explicitement le début et la fin de chaque îlot."
+
+#: ../contents/ui/configWidgetIslands.qml
+msgid "Blacklist separator widgets:"
+msgstr "Exclure les widgets séparateurs :"
+
+#: ../contents/ui/configWidgetIslands.qml
+msgid "Disable customization from separator widgets"
+msgstr "Désactiver la personnalisation des widgets séparateurs"
+
+#: ../contents/ui/main.qml
+msgid "This widget must be placed in a panel to work!"
+msgstr "Ce widget doit être placé dans un tableau de bord pour fonctionner !"
+
+#: ../contents/ui/main.qml
+msgid "Hide widget (visible in panel Edit Mode)"
+msgstr "Masquer le widget (visible dans le mode d’édition du tableau de bord)"
+
+#: ../contents/ui/main.qml
+msgid "A Plasmashell restart is required to remove all the modifications made by %1. Run systemctl restart --user plasma-plasmashell or log out and log back in."
+msgstr ""
+"Un redémarrage de Plasmashell est nécessaire pour retirer toutes les "
+"modifications faites par %1. Lancez systemctl restart --user "
+"plasma-plasmashell ou déconnectez-vous puis reconnectez-vous."
