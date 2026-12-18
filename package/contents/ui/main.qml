@@ -139,12 +139,15 @@ PlasmoidItem {
         }
         Utils.fixConfigurationOverridesV3(globalOverrides.overrides);
         globalOverrides = Utils.mergeConfigs(Globals.defaultConfig.configurationOverrides, globalOverrides);
-        const configStr = JSON.stringify(globalOverrides);
+        return globalOverrides;
+    }
+    onConfigurationOverridesChanged: Qt.callLater(main.saveMigratedOverrides)
+    function saveMigratedOverrides() {
+        const configStr = JSON.stringify(configurationOverrides);
         if (Plasmoid.configuration.configurationOverrides !== configStr) {
             Plasmoid.configuration.configurationOverrides = configStr;
             Plasmoid.configuration.writeConfig();
         }
-        return globalOverrides;
     }
     property var forceForegroundColor: {
         try {
