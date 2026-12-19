@@ -982,6 +982,25 @@ function applyFgColor(
         if (skipKirigamiTheme && child.luisbocanegraPanelColorizerBgManaged) {
             continue;
         }
+        // Kirigami.Badge (BadgeOverlay, e.g. battery percentage): the badge
+        // paints its own background (customColor), so forcing the panel
+        // foreground onto its internal label breaks its contrast logic
+        // (white/icon-colored text on a white badge = unreadable). Give the
+        // badge a text color that contrasts with its OWN background and do
+        // not recurse into its internals.
+        if ("customColor" in child && "customTextColor" in child) {
+            const badgeBg =
+                child.customColor !== Qt.color("transparent")
+                    ? child.customColor
+                    : child.Kirigami.Theme.backgroundColor;
+            child.customTextColor =
+                Kirigami.ColorUtils.brightnessForColor(badgeBg) ===
+                Kirigami.ColorUtils.Dark
+                    ? "#ffffff"
+                    : "#000000";
+            count++;
+            continue;
+        }
         let targetTypes = [Text, ToolButton, Label, Canvas, Kirigami.Icon];
         if (
             targetTypes.some(function (type) {
