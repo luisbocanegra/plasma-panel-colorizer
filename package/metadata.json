@@ -45,7 +45,7 @@
         "Name[vi]": "Panel colorizer",
         "Name[zh]": "Panel colorizer",
         "Name[zh_TW]": "Panel colorizer",
-        "Version": "8.3.0",
+        "Version": "8.4.0",
         "Website": "https://github.com/luisbocanegra/plasma-panel-colorizer"
     },
     "X-Plasma-API-Minimum-Version": "6.0"

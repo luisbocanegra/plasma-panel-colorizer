@@ -1,5 +1,22 @@
 # Changelog
 
+## [8.4.0](https://github.com/luisbocanegra/plasma-panel-colorizer/compare/v8.3.0...v8.4.0) (2026-12-24)
+
+
+### Features
+
+* add French translation ([b88363e](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/b88363e74fcc412cb33ac14e9932f10b99b5473a))
+* update Spanish translation ([ac34b1a](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/ac34b1a4ac43e0d808972289b11b561323b5d43e))
+* update Ukrainian translation ([2b5b6c6](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/2b5b6c633135597b025448d621f965ec2a7cb7df)), closes [#627](https://github.com/luisbocanegra/plasma-panel-colorizer/issues/627)
+
+
+### Bug Fixes
+
+* avoid unnecessary panelWidgets config writes ([ea9a6d0](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/ea9a6d0fa8f5983674f0dd65eb0c0751598c7633)), closes [#556](https://github.com/luisbocanegra/plasma-panel-colorizer/issues/556)
+* binding loop on `configurationOverrides` whenever stored overrides need migrating ([72b0729](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/72b0729518586730c2dd2f8e184c18eb86a91d7c)), closes [#631](https://github.com/luisbocanegra/plasma-panel-colorizer/issues/631)
+* keep tray icon replacements working with an invalid regex rule ([02c131e](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/02c131e285c5132b27926cf0128c540c15f67aaf))
+* match tray icon replacement rules against the icon name ([e20ecbb](https://github.com/luisbocanegra/plasma-panel-colorizer/commit/e20ecbb4082043a797a41b6da03700ef4b614eda))
+
 ## [8.3.0](https://github.com/luisbocanegra/plasma-panel-colorizer/compare/v8.2.0...v8.3.0) (2026-12-11)
 
 
