@@ -621,7 +621,6 @@ PlasmoidItem {
             return;
         updateTray();
         Utils.showWidgets(panelLayout, backgroundComponent, Plasmoid);
-        updateCurrentWidgets();
         showPanelBg(panelBg);
         updateIslands();
     }
@@ -683,7 +682,6 @@ PlasmoidItem {
         if (trayGridView && trayGridViewCount !== 0) {
             Utils.showTrayAreas(trayGridView, backgroundComponent);
         }
-        updateCurrentWidgets();
     }
 
     DBusMethodCall {
@@ -717,10 +715,13 @@ PlasmoidItem {
     }
 
     Plasmoid.onUserConfiguringChanged: {
-        if (Plasmoid.userConfiguring && configuringIndicatorItem == null) {
-            configuringIndicatorItem = configuringIndicatorComponent.createObject(main.panelBg, {
-                "z": 999
-            });
+        if (Plasmoid.userConfiguring) {
+            updateCurrentWidgets();
+            if (configuringIndicatorItem == null) {
+                configuringIndicatorItem = configuringIndicatorComponent.createObject(main.panelBg, {
+                    "z": 999
+                });
+            }
         } else if (!Plasmoid.userConfiguring && configuringIndicatorItem !== null) {
             configuringIndicatorItem.destroy();
             configuringIndicatorItem = null;
@@ -728,14 +729,19 @@ PlasmoidItem {
     }
 
     function updateCurrentWidgets() {
+        if (!Plasmoid.userConfiguring)
+            return;
         panelWidgets = [];
         panelWidgets = Utils.findWidgets(panelLayout, panelWidgets);
         if (trayGridView) {
             panelWidgets = Utils.findWidgetsTray(trayGridView, panelWidgets);
             panelWidgets = Utils.findWidgetsTray(trayGridView.parent, panelWidgets);
         }
-        Plasmoid.configuration.panelWidgets = JSON.stringify(panelWidgets, null, null);
-        Plasmoid.configuration.writeConfig();
+        const newPanelWidgets = JSON.stringify(panelWidgets, null, null);
+        if (Plasmoid.configuration.panelWidgets !== newPanelWidgets) {
+            Plasmoid.configuration.panelWidgets = newPanelWidgets;
+            Plasmoid.configuration.writeConfig();
+        }
     }
 
     PlasmaCore.Action {
