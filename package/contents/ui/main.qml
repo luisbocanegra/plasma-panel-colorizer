@@ -679,7 +679,6 @@ PlasmoidItem {
         if (trayGridView && trayGridViewCount !== 0) {
             Utils.showTrayAreas(trayGridView, backgroundComponent);
         }
-        updateCurrentWidgets();
     }
 
     DBusMethodCall {
