@@ -913,7 +913,7 @@ msgid "Fallback:"
 msgstr "Fallback:"
 
 #: ../contents/ui/configGlobalWidgetOverrides.qml
-msgid "Fallback to the Global/Preset widget settings for disabled options, except for <b>Enable</b> and <b>Blur</>."
+msgid "Fallback to the Global/Preset widget settings for disabled options, except for <b>Enable</b> and <b>Blur</b>."
 msgstr "Usar como fallback la configuración Global/Preestablecida del widget para las opciones deshabilitadas, excepto <b>Activar</b> y <b>Desenfoque</b>."
 
 #: ../contents/ui/configGlobalWidgetOverrides.qml ../contents/ui/configPresetWidgetOverrides.qml
@@ -1503,9 +1503,6 @@ msgstr "Se requiere reiniciar Plasmashell para eliminar todas las modificaciones
 
 #~ msgid "A Plasmashell restart is required to remove all the modifications made by %1. Run journalctl restart --user plasma-plasmashell or log out and log back in."
 #~ msgstr "Se requiere reiniciar Plasmashell para eliminar todas las modificaciones hechas por %1. Ejecute journalctl restart --user plasma-plasmashell o cierre sesión y vuelva a ingresar."
-
-#~ msgid "Fallback to the Global/Preset widget settings for disabled options, except for <b>Enable</b> and <b>Blur</b>."
-#~ msgstr "Recurrir a los ajustes de widget Globales/Preestablecidos para las opciones desactivadas, excepto para <b>Activar</b> y <b>Desenfoque</b>."
 
 #~ msgid ""
 #~ "Fix text and icon colors/font for widgets where the normal method doesn't work or is reset by the widget.<br> - <strong>Mask</strong>: Force color on SVG icons, useful for symbolic icons.<br> - <strong>Color Effect</strong>: Force color on text and icons using post-processing effect, useful for non-symbolic icons.<br> - <strong>Refresh</strong>: Re-apply color/font at a fixed interval, "

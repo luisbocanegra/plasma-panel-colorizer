@@ -914,7 +914,7 @@ msgid "Fallback:"
 msgstr "Repli :"
 
 #: ../contents/ui/configGlobalWidgetOverrides.qml
-msgid "Fallback to the Global/Preset widget settings for disabled options, except for <b>Enable</b> and <b>Blur</>."
+msgid "Fallback to the Global/Preset widget settings for disabled options, except for <b>Enable</b> and <b>Blur</b>."
 msgstr "Utiliser les réglages de widget globaux ou du préréglage pour les options désactivées, sauf <b>Activer</b> et <b>Flou</b>."
 
 #: ../contents/ui/configGlobalWidgetOverrides.qml ../contents/ui/configPresetWidgetOverrides.qml

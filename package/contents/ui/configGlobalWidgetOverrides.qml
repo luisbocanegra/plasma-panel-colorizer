@@ -235,7 +235,7 @@ KCM.SimpleKCM {
                         }
                     }
                     Kirigami.ContextualHelpButton {
-                        toolTipText: i18n("Fallback to the Global/Preset widget settings for disabled options, except for <b>Enable</b> and <b>Blur</>.")
+                        toolTipText: i18n("Fallback to the Global/Preset widget settings for disabled options, except for <b>Enable</b> and <b>Blur</b>.")
                     }
                 }
             }

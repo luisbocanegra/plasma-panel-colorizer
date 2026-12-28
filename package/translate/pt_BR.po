@@ -913,8 +913,8 @@ msgid "Fallback:"
 msgstr "Reserva:"
 
 #: ../contents/ui/configGlobalWidgetOverrides.qml
-msgid "Fallback to the Global/Preset widget settings for disabled options, except for <b>Enable</b> and <b>Blur</>."
-msgstr "Recorre às configurações globais/da predefinição do widget para as opções desativadas, exceto <b>Ativar</b> e <b>Desfoque</>."
+msgid "Fallback to the Global/Preset widget settings for disabled options, except for <b>Enable</b> and <b>Blur</b>."
+msgstr "Recorre às configurações globais/da predefinição do widget para as opções desativadas, exceto <b>Ativar</b> e <b>Desfoque</b>."
 
 #: ../contents/ui/configGlobalWidgetOverrides.qml ../contents/ui/configPresetWidgetOverrides.qml
 msgid "Overrides are applied from top to bottom, if two or more configuration overrides share the same option, the last occurence replaces the value of the previous one."

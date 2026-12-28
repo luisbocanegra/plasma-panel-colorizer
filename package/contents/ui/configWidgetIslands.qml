@@ -142,7 +142,7 @@ KCM.SimpleKCM {
                 }
 
                 Kirigami.ContextualHelpButton {
-                    toolTipText: i18n("Always require two separators for a group of widgets to become an island. By default, an arrangement of<br>%1 creates two islands.<br><br>Enabling this option makes it so that islands do not share separators, so for example an arrangement of<br>%2 is required to create two islands.<br><br>Enable this if your islands separator is not a panel spacer and you want to explicitly define the start and end of each island.", "<strong>widgets|separator|widgets</strong>", "<strong>separator|widgets|separator|separator|widgets|separator</strong>")
+                    toolTipText: i18n("Always require two separators for a group of widgets to become an island. By default, an arrangement of<br>%1 creates two islands.<br><br>Enabling this option makes it so that islands do not share separators, so for example an arrangement of<br>%2 is required to create two islands.<br><br>Enable this if your islands separator is not a panel spacer and you want to explicitly define the start and end of each island.", "<strong>" + i18n("widgets|separator|widgets") + "</strong>", "<strong>" + i18n("separator|widgets|separator|separator|widgets|separator") + "</strong>")
                 }
             }
             RowLayout {
