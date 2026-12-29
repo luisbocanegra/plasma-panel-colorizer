@@ -911,8 +911,8 @@ msgid "Fallback:"
 msgstr "Резервне значення:"
 
 #: ../contents/ui/configGlobalWidgetOverrides.qml
-msgid "Fallback to the Global/Preset widget settings for disabled options, except for <b>Enable</b> and <b>Blur</>."
-msgstr ""
+msgid "Fallback to the Global/Preset widget settings for disabled options, except for <b>Enable</b> and <b>Blur</b>."
+msgstr "Повертатися до глобальних/профільних налаштувань віджета для вимкнених параметрів, окрім <b>Увімкнути</b> та <b>Розмиття</b>."
 
 #: ../contents/ui/configGlobalWidgetOverrides.qml ../contents/ui/configPresetWidgetOverrides.qml
 msgid "Overrides are applied from top to bottom, if two or more configuration overrides share the same option, the last occurence replaces the value of the previous one."
@@ -1430,9 +1430,6 @@ msgstr "Для вилучення всіх змін, внесених %1, пот
 #~ msgstr ""
 #~ "Починаючи з версії 6.4.0, у Plasma з'явився вбудований параметр <b>Рухома панель та аплети</b>; увімкнення цієї функції перевизначає його.\n"
 #~ "⚠️ Зміна параметра <b>Рухома</b> в налаштуваннях панелі не працюватиме, доки це увімкнено!"
-
-#~ msgid "Fallback to the Global/Preset widget settings for disabled options, except for <b>Enable</b> and <b>Blur</b>."
-#~ msgstr "Повертатися до глобальних/профільних налаштувань віджета для вимкнених параметрів, окрім <b>Увімкнути</b> та <b>Розмиття</b>."
 
 #~ msgid ""
 #~ "Most widgets will follow the configured foreground color. If a widget doesn't, or keeps changing them back, choose a fix below.<br><strong>Force text/icon</strong>: Overrides widget's static custom colors.<br><strong>Mask</strong>: Force color on SVG icons, fills the icon with a solid color, recommended only for symbolic icons.<br><strong>Color Effect</strong>: Force color on icons using a "

@@ -1044,7 +1044,7 @@ msgstr "Fallback:"
 #: ../contents/ui/configGlobalWidgetOverrides.qml
 msgid ""
 "Fallback to the Global/Preset widget settings for disabled options, except "
-"for <b>Enable</b> and <b>Blur</>."
+"for <b>Enable</b> and <b>Blur</b>."
 msgstr ""
 "Fallback do ustawień widżetu Globalnego/Presetu dla wyłączonych opcji, z "
 "wyjątkiem <b>Włącz</b> i <b>Rozmycie</b>."
