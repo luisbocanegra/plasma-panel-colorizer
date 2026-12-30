@@ -500,6 +500,38 @@ PlasmoidItem {
         return null;
     }
 
+    // The popup uses separate delegates, with layout and backgrounds managed by Plasma.
+    Instantiator {
+        id: hiddenIcons
+        active: main.isEnabled && main.systemTrayIconsReplacementEnabled
+        readonly property GridView grid: {
+            const tray = main.trayWidgetBgItem?.target?.applet;
+            return tray?.hiddenLayout ?? tray?.internalSystray?.hiddenLayout ?? null;
+        }
+        readonly property var items: {
+            const result = {};
+            if (!active || !grid) {
+                return result;
+            }
+            // A new delegate can appear in children before itemAtIndex() finds it.
+            for (const child of grid.contentItem.children) {
+                if (child.item?.model?.itemType === "StatusNotifier") {
+                    result[child.index] = child;
+                }
+            }
+            return result;
+        }
+
+        model: grid?.model ?? null
+        delegate: Components.TrayIconReplacement {
+            required property int index
+
+            controller: main
+            trayItem: hiddenIcons.items[index]
+            widgetProperties: trayItem ? Utils.getWidgetProperties(trayItem, PlasmaCore.Types, false, main.plasmaVersion, true, main.panelColorizer) : null
+        }
+    }
+
     property QtObject trayExpandArrow: {
         if (trayGridView?.parent) {
             return Utils.findTrayExpandArrow(trayGridView.parent);

@@ -91,7 +91,7 @@ Help/Support/Discussion about my projects
   - Border
   - Shadow
 - Blur behind custom background ([requires building and installing the C++ plugin](#build-from-source-with-c-plugin))
-- Replace applications system tray icons (requires the C++ plugin)
+- Replace application icons in the system tray and its hidden items popup (requires the C++ plugin)
 - Hide widgets
 
 **Text/Icons color**

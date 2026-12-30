@@ -10,7 +10,6 @@ import org.kde.plasma.plasmoid
 import "../code/utils.js" as Utils
 import "../code/enum.js" as Enum
 import "../code/globals.js" as Globals
-import "../code/statusNotifierItemIconRules.js" as SNIIconRules
 import "../"
 
 Rectangle {
@@ -74,26 +73,12 @@ Rectangle {
 
     onIconNameChanged: Qt.callLater(logTrayIcon)
 
-    property string customIcon: {
-        if (!main.systemTrayIconsReplacementEnabled || !main.isEnabled) {
-            return "";
-        }
-        let icon = "";
-        if (Plasmoid.configuration.systemTrayIconBuiltinReplacementsEnabled) {
-            icon = Utils.getTrayIconFromRules(SNIIconRules.rules, rect.widgetProperties);
-        }
-        const iconFromUerRule = Utils.getTrayIconFromRules(main.systemTrayIconUserReplacements, rect.widgetProperties);
-        if (iconFromUerRule) {
-            icon = iconFromUerRule;
-        }
-        return icon;
-    }
-    Binding {
-        // https://github.com/KDE/plasma-workspace/blob/fd4e840e7c270b79d35e6978e44d1fe7bdaaa6e7/applets/systemtray/qml/StatusNotifierItem.qml#L25
-        target: rect.target?.item?.iconContainer?.children[0] ?? null
-        property: "source"
-        value: rect.customIcon
-        when: rect.customIcon !== ""
+    readonly property alias customIcon: iconReplacement.customIcon
+    TrayIconReplacement {
+        id: iconReplacement
+        controller: rect.main
+        trayItem: rect.target
+        widgetProperties: rect.widgetProperties
     }
     property var wRecolorCfg: Utils.getForceFgWidgetConfig(widgetId, widgetName, main.forceRecolorList)
     property bool requiresRefresh: (wRecolorCfg?.reload ?? false) && !(wRecolorCfg?.keepOriginal ?? false)
