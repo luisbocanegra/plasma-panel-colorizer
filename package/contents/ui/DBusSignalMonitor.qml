@@ -31,8 +31,21 @@ Item {
         id: runCommand
     }
 
+    // Older Plasma versions can still use gdbus without the QML D-Bus module.
+    Loader {
+        id: watcher
+        active: root.enabled && !root.shuttingDown
+        source: "DBusNameWatcher.qml"
+        onLoaded: {
+            item.systemBus = Qt.binding(() => root.busType === "system");
+            item.watchedService = Qt.binding(() => root.service);
+        }
+    }
+
+    readonly property bool canMonitor: enabled && !shuttingDown && (watcher.status === Loader.Error || watcher.item?.registered === true)
+
     function start() {
-        if (!enabled || shuttingDown || runCommand.connectedSources.includes(monitorCmd))
+        if (!canMonitor || runCommand.connectedSources.includes(monitorCmd))
             return;
 
         runCommand.exec(monitorCmd, output => {
@@ -50,7 +63,7 @@ Item {
 
     Component.onCompleted: {
         start();
-        root.enabledChanged.connect(() => root.start());
+        root.canMonitorChanged.connect(() => root.start());
     }
 
     Connections {
