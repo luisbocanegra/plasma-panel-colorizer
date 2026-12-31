@@ -12,14 +12,13 @@ Item {
     property string path: ""
     property string iface: service
     property string method: ""
-    property string instanceId
+    property bool shuttingDown: false
 
     readonly property string toolsDir: Qt.resolvedUrl("./tools").toString().substring(7) + "/"
     readonly property string dbusMessageTool: toolsDir + "gdbus_get_signal.sh"
-    readonly property string monitorCmd: `"${dbusMessageTool}" ${busType} ${service} ${iface} ${path} ${method} id=${instanceId}`
+    readonly property string monitorCmd: `"${dbusMessageTool}" ${busType} ${service} ${iface} ${path} ${method}`
 
     signal signalReceived(message: string)
-    signal disabled
 
     function getMessage(rawOutput) {
         let [path, interfaceAndMember, ...message] = rawOutput.split(" ");
@@ -32,49 +31,32 @@ Item {
         id: runCommand
     }
 
-    function cleanup() {
-        if (instanceId) {
-            runCommand.exec(`ps -axo pid,cmd | grep '${root.monitorCmd.replace(/"/g, '')}$' | grep -v grep | awk '{print $1}' | xargs kill`, () => {
-                root.disabled();
-            });
-        }
-    }
-
-    function toggleMonitor() {
-        if (enabled) {
-            start();
-        } else {
-            cleanup();
-        }
-    }
-
     function start() {
-        runCommand.exec(root.monitorCmd, o => {
-            if (o.exitCode === 0) {
-                root.signalReceived(root.getMessage(o.stdout.trim()));
-                // restart for the next signal
-                // for some reason it won't restart without a delay???
-                Utils.delay(50, () => {
-                    root.start();
-                }, root);
-            }
+        if (!enabled || shuttingDown || runCommand.connectedSources.includes(monitorCmd))
+            return;
+
+        runCommand.exec(monitorCmd, output => {
+            if (!root.enabled || root.shuttingDown)
+                return;
+
+            if (output.exitCode === 0)
+                root.signalReceived(root.getMessage(output.stdout.trim()));
+
+            // Let RunCommand disconnect the previous source before restarting.
+            if (output.exitCode === 0 || output.exitCode === 2)
+                Utils.delay(50, () => root.start(), root);
         });
     }
 
     Component.onCompleted: {
-        if (enabled) {
-            start();
-        }
-        root.enabledChanged.connect(() => {
-            root.toggleMonitor();
-        });
+        start();
+        root.enabledChanged.connect(() => root.start());
     }
 
-    Component.onDestruction: cleanup()
     Connections {
         target: Qt.application
         function onAboutToQuit() {
-            root.cleanup();
+            root.shuttingDown = true;
         }
     }
 }
