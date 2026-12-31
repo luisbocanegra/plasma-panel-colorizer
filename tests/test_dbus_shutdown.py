@@ -15,6 +15,7 @@ import os
 from pathlib import Path
 import signal
 import sys
+import time
 
 def terminate(*args):
     Path(os.environ["FAKE_GDBUS_STOPPED"]).touch()
@@ -24,10 +25,14 @@ signal.signal(signal.SIGTERM, terminate)
 name = sys.argv[-1]
 print(f"The name {name} does not have an owner", flush=True)
 scenario = os.environ["FAKE_GDBUS_SCENARIO"]
+Path(os.environ["FAKE_GDBUS_READY"]).touch()
+if scenario == "delayed":
+    registration = Path(os.environ["FAKE_GDBUS_REGISTER"])
+    while not registration.exists():
+        time.sleep(0.01)
 if scenario != "no-owner":
     print(f"The name {name} is owned by :1.23", flush=True)
-Path(os.environ["FAKE_GDBUS_READY"]).touch()
-if scenario == "signal":
+if scenario in ("signal", "delayed"):
     print(f"/preset: {name}.preset_changed ('Özel \\033[31m preset',)", flush=True)
 elif scenario == "exit":
     print(f"The name {name} does not have an owner", flush=True)
@@ -44,7 +49,7 @@ class SignalMonitorTests(unittest.TestCase):
         fake_gdbus.write_text(FAKE_GDBUS)
         fake_gdbus.chmod(0o700)
 
-    def start_monitor(self, name, scenario):
+    def start_monitor(self, name, scenario, *options):
         env = os.environ.copy()
         env["DBUS_SESSION_BUS_ADDRESS"] = "unix:path=" + str(self.directory / "no-bus")
         env["PATH"] = str(self.directory) + os.pathsep + env["PATH"]
@@ -52,8 +57,9 @@ class SignalMonitorTests(unittest.TestCase):
         env["PYTHONIOENCODING"] = "utf-8"
         env["FAKE_GDBUS_READY"] = str(self.directory / (name + ".ready"))
         env["FAKE_GDBUS_STOPPED"] = str(self.directory / (name + ".stopped"))
+        env["FAKE_GDBUS_REGISTER"] = str(self.directory / (name + ".register"))
         monitor = subprocess.Popen(
-            [str(MONITOR), "session", name, name, "preset", "preset_changed"],
+            [str(MONITOR), "session", name, name, "preset", "preset_changed", *options],
             env=env,
             stdout=subprocess.PIPE,
             stderr=subprocess.PIPE,
@@ -105,6 +111,25 @@ class SignalMonitorTests(unittest.TestCase):
         self.assertTrue((self.directory / (name + ".stopped")).exists())
         self.assertIsNone(other_monitor.poll())
         self.assertFalse((self.directory / (other + ".stopped")).exists())
+
+    def test_required_owner_disappears_before_monitor_attaches(self):
+        name = "org.example.First"
+        monitor = self.start_monitor(name, "no-owner", "--require-owner")
+        stdout, stderr = monitor.communicate(timeout=2)
+        self.assertEqual(monitor.returncode, 2, stderr)
+        self.assertEqual(stdout, "")
+        self.assertTrue((self.directory / (name + ".stopped")).exists())
+
+    def test_fallback_accepts_a_delayed_first_owner(self):
+        name = "org.example.First"
+        monitor = self.start_monitor(name, "delayed")
+        self.assert_ready(name)
+        self.assertIsNone(monitor.poll())
+        (self.directory / (name + ".register")).touch()
+        stdout, stderr = monitor.communicate(timeout=2)
+        self.assertEqual(monitor.returncode, 0, stderr)
+        self.assertIn(f"/preset: {name}.preset_changed", stdout)
+        self.assertTrue((self.directory / (name + ".stopped")).exists())
 
     def test_killing_wrapper_stops_child_even_without_a_service_owner(self):
         name = "org.example.First"

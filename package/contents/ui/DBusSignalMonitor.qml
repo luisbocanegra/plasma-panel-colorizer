@@ -31,6 +31,20 @@ Item {
         id: runCommand
     }
 
+    Timer {
+        // Let the service release its name before forcing a still-running source to stop.
+        interval: 250
+        running: !root.enabled && !root.shuttingDown && runCommand.connectedSources.length > 0
+        onTriggered: {
+            if (root.enabled || root.shuttingDown)
+                return;
+
+            const commands = [...runCommand.connectedSources];
+            for (const command of commands)
+                runCommand.exit(command);
+        }
+    }
+
     // Older Plasma versions can still use gdbus without the QML D-Bus module.
     Loader {
         id: watcher
@@ -45,10 +59,11 @@ Item {
     readonly property bool canMonitor: enabled && !shuttingDown && (watcher.status === Loader.Error || watcher.item?.registered === true)
 
     function start() {
-        if (!canMonitor || runCommand.connectedSources.includes(monitorCmd))
+        if (!canMonitor || runCommand.connectedSources.length > 0)
             return;
 
-        runCommand.exec(monitorCmd, output => {
+        const command = watcher.status === Loader.Error ? monitorCmd : `${monitorCmd} --require-owner`;
+        runCommand.exec(command, output => {
             if (!root.enabled || root.shuttingDown)
                 return;
 

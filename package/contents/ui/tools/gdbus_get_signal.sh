@@ -7,6 +7,7 @@ SERVICE=${2}
 INTERFACE=${3}
 DBUS_PATH=${4}
 METHOD=${5}
+REQUIRE_OWNER=${6:-}
 
 coproc MONITOR {
     gdbus monitor --"${BUS_TYPE}" --dest "${SERVICE}" </dev/null &
@@ -32,7 +33,8 @@ owner_seen=false
 while IFS= read -r line <&"$monitor_fd"; do
     if [[ "$line" == "The name ${SERVICE} is owned by "* ]]; then
         owner_seen=true
-    elif [[ "$owner_seen" == true && "$line" == "The name ${SERVICE} does not have an owner" ]]; then
+    elif [[ "$line" == "The name ${SERVICE} does not have an owner" ]] &&
+        [[ "$owner_seen" == true || "$REQUIRE_OWNER" == "--require-owner" ]]; then
         exit 2
     elif [[ "$line" == *"${INTERFACE}.${METHOD}"* && "$line" == *"${DBUS_PATH}"* ]]; then
         printf '%s\n' "$line"
