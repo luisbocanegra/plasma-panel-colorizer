@@ -12,14 +12,14 @@ Item {
     property string path: ""
     property string iface: service
     property string method: ""
-    property string instanceId
+    property bool shuttingDown: false
+    property string controlId: ""
 
     readonly property string toolsDir: Qt.resolvedUrl("./tools").toString().substring(7) + "/"
     readonly property string dbusMessageTool: toolsDir + "gdbus_get_signal.sh"
-    readonly property string monitorCmd: `"${dbusMessageTool}" ${busType} ${service} ${iface} ${path} ${method} id=${instanceId}`
+    readonly property string monitorCmd: `"${dbusMessageTool}" ${busType} ${service} ${iface} ${path} ${method}`
 
     signal signalReceived(message: string)
-    signal disabled
 
     function getMessage(rawOutput) {
         let [path, interfaceAndMember, ...message] = rawOutput.split(" ");
@@ -32,49 +32,77 @@ Item {
         id: runCommand
     }
 
-    function cleanup() {
-        if (instanceId) {
-            runCommand.exec(`ps -axo pid,cmd | grep '${root.monitorCmd.replace(/"/g, '')}$' | grep -v grep | awk '{print $1}' | xargs kill`, () => {
-                root.disabled();
-            });
+    RunCommand {
+        id: stopCommand
+    }
+
+    Timer {
+        // Give the service a chance to release its name first.
+        interval: 250
+        running: !root.enabled && !root.shuttingDown && runCommand.connectedSources.length > 0
+        onTriggered: {
+            if (root.enabled || root.shuttingDown)
+                return;
+
+            if (root.controlId) {
+                const idToStop = root.controlId;
+                stopCommand.exec(`"${root.dbusMessageTool}" --stop ${idToStop}`, output => {
+                    if (output.exitCode !== 0 && !root.enabled && root.controlId === idToStop)
+                        root.disconnectMonitor();
+                });
+                return;
+            }
+            root.disconnectMonitor();
         }
     }
 
-    function toggleMonitor() {
-        if (enabled) {
-            start();
-        } else {
-            cleanup();
+    function disconnectMonitor() {
+        const commands = [...runCommand.connectedSources];
+        for (const command of commands)
+            runCommand.exit(command);
+    }
+
+    // Older Plasma versions can still use gdbus without the QML D-Bus module.
+    Loader {
+        id: watcher
+        active: root.enabled && !root.shuttingDown
+        source: "DBusNameWatcher.qml"
+        onLoaded: {
+            item.systemBus = Qt.binding(() => root.busType === "system");
+            item.watchedService = Qt.binding(() => root.service);
         }
     }
+
+    readonly property bool canMonitor: enabled && !shuttingDown && (watcher.status === Loader.Error || watcher.item?.registered === true)
 
     function start() {
-        runCommand.exec(root.monitorCmd, o => {
-            if (o.exitCode === 0) {
-                root.signalReceived(root.getMessage(o.stdout.trim()));
-                // restart for the next signal
-                // for some reason it won't restart without a delay???
-                Utils.delay(50, () => {
-                    root.start();
-                }, root);
-            }
+        if (!canMonitor || runCommand.connectedSources.length > 0)
+            return;
+
+        controlId = watcher.status === Loader.Error ? Date.now().toString(36) + Math.random().toString(36).slice(2) : "";
+        const command = controlId ? `${monitorCmd} --control ${controlId}` : `${monitorCmd} --require-owner`;
+        runCommand.exec(command, output => {
+            if (!root.enabled || root.shuttingDown)
+                return;
+
+            if (output.exitCode === 0)
+                root.signalReceived(root.getMessage(output.stdout.trim()));
+
+            // Let RunCommand disconnect the previous source before restarting.
+            if (output.exitCode === 0 || output.exitCode === 2)
+                Utils.delay(50, () => root.start(), root);
         });
     }
 
     Component.onCompleted: {
-        if (enabled) {
-            start();
-        }
-        root.enabledChanged.connect(() => {
-            root.toggleMonitor();
-        });
+        start();
+        root.canMonitorChanged.connect(() => root.start());
     }
 
-    Component.onDestruction: cleanup()
     Connections {
         target: Qt.application
         function onAboutToQuit() {
-            root.cleanup();
+            root.shuttingDown = true;
         }
     }
 }
