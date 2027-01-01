@@ -13,6 +13,7 @@ Item {
     property string iface: service
     property string method: ""
     property bool shuttingDown: false
+    property string controlId: ""
 
     readonly property string toolsDir: Qt.resolvedUrl("./tools").toString().substring(7) + "/"
     readonly property string dbusMessageTool: toolsDir + "gdbus_get_signal.sh"
@@ -31,18 +32,34 @@ Item {
         id: runCommand
     }
 
+    RunCommand {
+        id: stopCommand
+    }
+
     Timer {
-        // Let the service release its name before forcing a still-running source to stop.
+        // Give the service a chance to release its name first.
         interval: 250
         running: !root.enabled && !root.shuttingDown && runCommand.connectedSources.length > 0
         onTriggered: {
             if (root.enabled || root.shuttingDown)
                 return;
 
-            const commands = [...runCommand.connectedSources];
-            for (const command of commands)
-                runCommand.exit(command);
+            if (root.controlId) {
+                const idToStop = root.controlId;
+                stopCommand.exec(`"${root.dbusMessageTool}" --stop ${idToStop}`, output => {
+                    if (output.exitCode !== 0 && !root.enabled && root.controlId === idToStop)
+                        root.disconnectMonitor();
+                });
+                return;
+            }
+            root.disconnectMonitor();
         }
+    }
+
+    function disconnectMonitor() {
+        const commands = [...runCommand.connectedSources];
+        for (const command of commands)
+            runCommand.exit(command);
     }
 
     // Older Plasma versions can still use gdbus without the QML D-Bus module.
@@ -62,7 +79,8 @@ Item {
         if (!canMonitor || runCommand.connectedSources.length > 0)
             return;
 
-        const command = watcher.status === Loader.Error ? monitorCmd : `${monitorCmd} --require-owner`;
+        controlId = watcher.status === Loader.Error ? Date.now().toString(36) + Math.random().toString(36).slice(2) : "";
+        const command = controlId ? `${monitorCmd} --control ${controlId}` : `${monitorCmd} --require-owner`;
         runCommand.exec(command, output => {
             if (!root.enabled || root.shuttingDown)
                 return;

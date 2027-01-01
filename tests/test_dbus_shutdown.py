@@ -51,6 +51,7 @@ class SignalMonitorTests(unittest.TestCase):
 
     def start_monitor(self, name, scenario, *options):
         env = os.environ.copy()
+        env["XDG_RUNTIME_DIR"] = str(self.directory)
         env["DBUS_SESSION_BUS_ADDRESS"] = "unix:path=" + str(self.directory / "no-bus")
         env["PATH"] = str(self.directory) + os.pathsep + env["PATH"]
         env["FAKE_GDBUS_SCENARIO"] = scenario
@@ -120,9 +121,42 @@ class SignalMonitorTests(unittest.TestCase):
         self.assertEqual(stdout, "")
         self.assertTrue((self.directory / (name + ".stopped")).exists())
 
+    def request_stop(self, token):
+        return subprocess.run(
+            [str(MONITOR), "--stop", token],
+            env={**os.environ, "XDG_RUNTIME_DIR": str(self.directory)},
+            capture_output=True,
+            timeout=2,
+        )
+
+    def test_stop_does_not_wait_for_a_reader_or_recreate_a_missing_pipe(self):
+        pipe = self.directory / "panel-colorizer-early"
+        os.mkfifo(pipe)
+        self.assertNotEqual(self.request_stop("early").returncode, 0)
+        pipe.unlink()
+        self.assertNotEqual(self.request_stop("early").returncode, 0)
+        self.assertFalse(pipe.exists())
+
+    def test_stop_only_reaps_the_requested_fallback_listener(self):
+        first = self.start_monitor("org.example.First", "no-owner", "--control", "first")
+        other = self.start_monitor("org.example.Other", "no-owner", "--control", "other")
+        self.assert_ready("org.example.First")
+        self.assert_ready("org.example.Other")
+        for token, child in (("first", first), ("other", other)):
+            result = self.request_stop(token)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            stdout, stderr = child.communicate(timeout=2)
+            self.assertEqual(child.returncode, 2, stderr)
+            self.assertEqual(stdout, "")
+            self.assertFalse((self.directory / ("panel-colorizer-" + token)).exists())
+            if child is first:
+                self.assertIsNone(other.poll())
+        for name in ("First", "Other"):
+            self.assertTrue((self.directory / ("org.example." + name + ".stopped")).exists())
+
     def test_fallback_accepts_a_delayed_first_owner(self):
         name = "org.example.First"
-        monitor = self.start_monitor(name, "delayed")
+        monitor = self.start_monitor(name, "delayed", "--control", "late")
         self.assert_ready(name)
         self.assertIsNone(monitor.poll())
         (self.directory / (name + ".register")).touch()
@@ -133,10 +167,11 @@ class SignalMonitorTests(unittest.TestCase):
 
     def test_killing_wrapper_stops_child_even_without_a_service_owner(self):
         name = "org.example.First"
-        monitor = self.start_monitor(name, "no-owner")
+        monitor = self.start_monitor(name, "no-owner", "--control", "abrupt")
         self.assert_ready(name)
         monitor.kill()
         monitor.communicate(timeout=2)
+        self.assertFalse((self.directory / "panel-colorizer-abrupt").exists())
         self.assertTrue((self.directory / (name + ".stopped")).exists())
 
 
